@@ -18,6 +18,7 @@ const navItems = [
     { name: "Why Logistics", href: "/why-logistics" },
     { name: "ERP Logistics", href: "/erp-logistics" },
     { name: "Listing Plans", href: "/mapping-plans" },
+    { name: "About Us", href: "/about" },
 ];
 
 // "Features" menu: the Logistics ERP features, two columns
