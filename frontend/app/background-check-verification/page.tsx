@@ -7,7 +7,7 @@ import { fetchPublicData } from "@/lib/server-data";
 export const metadata: Metadata = {
     title: "Background Check Verification",
     description:
-        "In an era where remote work, digital transactions, and freelance partnerships are the norm, trust cannot be assumed—it must be proven. Our Background Check V...",
+        "Background Check Verification: NCRB, license and identity screening for drivers, fleet partners and vendors before they join your network.",
     alternates: { canonical: `${SITE_URL}/background-check-verification` },
 };
 

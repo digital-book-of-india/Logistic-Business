@@ -7,7 +7,7 @@ import { fetchPublicData } from "@/lib/server-data";
 export const metadata: Metadata = {
     title: "Instant Customer Connection",
     description:
-        "In the fast-moving markets of Delhi , the distance between a customer’s curiosity and their purchase should be measured in seconds, not minutes. Instant Cust...",
+        "Instant Shipper Connection: click-to-WhatsApp, callback requests, video yard walkthroughs and live-status indicators that connect shippers to your fleet in seconds, not hours.",
     alternates: { canonical: `${SITE_URL}/instant-customer-connection` },
 };
 

@@ -7,7 +7,7 @@ import { fetchPublicData } from "@/lib/server-data";
 export const metadata: Metadata = {
     title: "Verified Listings(basic)",
     description:
-        "Verified Listings (Basic): The Foundation of Digital Trust In a crowded market, visibility is good, but Verified Visibility is better. As part of our Digital...",
+        "Verified Listings (Basic): your fleet's document-verified Digital ID Card, mapped and discoverable by shippers searching your service zone.",
     alternates: { canonical: `${SITE_URL}/verified-listings-basic` },
 };
 

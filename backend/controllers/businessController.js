@@ -1125,7 +1125,9 @@ const matchesSearchWords = (b, words) =>
 // @access  Public
 exports.searchBusinesses = async (req, res, next) => {
     try {
-        const { q, lat, lng, category, radius = 50 } = req.query; // radius in km
+        const { q, lat, lng, radius = 50 } = req.query; // radius in km
+        // This site only ever lists logistics businesses, regardless of what a caller passes.
+        const category = 'Logistics & Transportation';
         // Optional: callers that only show a short list (map search box) pass ?limit=25 and get
         // just that many rows with the lighter field set. Without it nothing changes.
         const limit = Math.min(Math.max(parseInt(req.query.limit, 10) || 0, 0), 100);

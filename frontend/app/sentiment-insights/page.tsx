@@ -7,7 +7,7 @@ import { fetchPublicData } from "@/lib/server-data";
 export const metadata: Metadata = {
     title: "Sentiment Insights",
     description:
-        "In the competitive landscape of local commerce, knowing what people are buying is good, but knowing why they feel the way they do is better. Sentiment Insigh...",
+        "Sentiment Insights: AI-powered emotional analytics that reveal why shippers rate you the way they do, beyond the star score.",
     alternates: { canonical: `${SITE_URL}/sentiment-insights` },
 };
 

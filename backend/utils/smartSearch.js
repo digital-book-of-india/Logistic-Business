@@ -77,7 +77,7 @@ function parseQuery(q) {
 }
 
 const SEARCH_FIELDS = ['businessName', 'brandName', 'description', 'keywords', 'subcategory', 'businessCategory',
-    'natureOfBusiness', 'city', 'state', 'area', 'locality', 'landmark', 'fullAddress'];
+    'natureOfBusiness', 'city', 'state', 'area', 'locality', 'landmark', 'fullAddress', 'pincode', 'serviceAreas'];
 
 // Synonyms only count in these fields; in the description and address only the exact word the user typed counts,
 // so a restaurant whose description mentions "rooms" does not show up for a hotel search.

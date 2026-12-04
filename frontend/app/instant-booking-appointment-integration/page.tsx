@@ -7,7 +7,7 @@ import { fetchPublicData } from "@/lib/server-data";
 export const metadata: Metadata = {
     title: "Instant Booking/Appointment Integration",
     description:
-        "In the fast-moving economy of 2026, the gap between \"I want this\" and \"I have this\" must be zero. Instant Booking & Appointment Integration turns your digita...",
+        "Instant Booking & Appointment Integration: live dock-slot calendars and one-click reservations that turn your listing into a dispatch terminal.",
     alternates: { canonical: `${SITE_URL}/instant-booking-appointment-integration` },
 };
 

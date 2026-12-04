@@ -7,7 +7,7 @@ import { fetchPublicData } from "@/lib/server-data";
 export const metadata: Metadata = {
     title: "Bulk Listing Management",
     description:
-        "Directory API Access In a world of interconnected software, your data shouldn't live on an island. Directory API Access is the \"digital gateway\" that allows ...",
+        "Bulk Listing Management: update rates, capacity and branch details across hundreds of depots from one dashboard, built for multi-branch fleet networks.",
     alternates: { canonical: `${SITE_URL}/bulk-listing-management` },
 };
 

@@ -7,7 +7,7 @@ import { fetchPublicData } from "@/lib/server-data";
 export const metadata: Metadata = {
     title: "Voice Search Optimization",
     description:
-        "In the fast-paced world of 2026, nobody wants to stop and type a long query while carrying shopping bags through Sarojini Nagar . The future of search is han...",
+        "Voice Search Optimization: get recommended out loud when shippers and drivers ask Google Assistant, Siri or Alexa for a carrier nearby.",
     alternates: { canonical: `${SITE_URL}/voice-search-optimization` },
 };
 

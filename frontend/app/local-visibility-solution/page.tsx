@@ -7,7 +7,7 @@ import { fetchPublicData } from "@/lib/server-data";
 export const metadata: Metadata = {
     title: "Local Visibility Solution",
     description:
-        "Local Visibility Solution In a sprawling marketplace like Delhi, being \"somewhere\" on the map isn't enough—you need to be the local landmark. Our Local Visib...",
+        "Local Logistics Visibility Solution: dominate near-me transporter searches in your service zone with map authority and zero-distance geo-fenced marketing.",
     alternates: { canonical: `${SITE_URL}/local-visibility-solution` },
 };
 

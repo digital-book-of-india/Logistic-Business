@@ -1,5 +1,4 @@
 
-import { POPULAR_CATEGORIES } from "@/lib/categoryCuration";
 import React from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Building2, Mic, Globe, MapPin, Map, Plus, Search, X, CheckCircle2, Loader2, Users } from "lucide-react";
@@ -10,6 +9,18 @@ import { Badge } from "@/components/ui/badge";
 import { Textarea } from "@/components/ui/textarea";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { RegistrationFormData, Language } from "./types";
+
+// This site only onboards logistics & transportation businesses, so the
+// category picker below only ever suggests logistics subcategories.
+const POPULAR_CATEGORIES: string[] = [
+    "Packers & Movers", "Truck Transportation", "Full Truck Load (FTL)", "LTL",
+    "Supply Chain Management", "Multimodal Logistics", "Road Cargo Transportation",
+    "Freight Forwarding", "International Shipping", "Cold Storage", "Warehouse & Storage",
+    "Mini Truck Rental", "Industrial Goods Transportation", "Courier & Parcel",
+    "Express Delivery", "Air Cargo", "Customs Clearance", "Railway Freight",
+    "Container Transportation", "Last-Mile Delivery", "E-commerce Logistics",
+    "Loading & Unloading", "Fleet Management",
+];
 
 interface IdentityStepProps {
     formData: RegistrationFormData;

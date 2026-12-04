@@ -7,7 +7,7 @@ import { fetchPublicData } from "@/lib/server-data";
 export const metadata: Metadata = {
     title: "Lead Capture Chatbots",
     description:
-        "While lead-gen forms are excellent for structured data, Lead Capture Chatbots are the dynamic, conversational engines that engage customers in real-time. Thi...",
+        "Lead Capture Chatbots: multilingual bots that qualify freight RFQs in real time and hand off hot leads straight to your dispatch desk.",
     alternates: { canonical: `${SITE_URL}/lead-capture-chatbots` },
 };
 

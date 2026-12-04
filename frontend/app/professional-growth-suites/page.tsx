@@ -6,7 +6,7 @@ import { SITE_URL } from "@/lib/schema";
 export const metadata: Metadata = {
     title: "Professional Growth Suites",
     description:
-        "This next level of service is the \"super Engine\" for your ecosystem. While the Directory and Badges give a business a face, the Professional Growth Suites gi...",
+        "Professional Growth Suites: an all-in-one fleet operating system for shipper acquisition, RFQ CRM, capacity cataloging and billing.",
     alternates: { canonical: `${SITE_URL}/professional-growth-suites` },
 };
 

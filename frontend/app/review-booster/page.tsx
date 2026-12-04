@@ -7,7 +7,7 @@ import { fetchPublicData } from "@/lib/server-data";
 export const metadata: Metadata = {
     title: "Review Booster",
     description:
-        "Sentiment Insights In the competitive landscape of local commerce, knowing what people are buying is good, but knowing why they feel the way they do is bette...",
+        "Review Booster: automated post-delivery prompts and one-tap QR reviews that turn satisfied shippers into verified, public proof of reliability.",
     alternates: { canonical: `${SITE_URL}/review-booster` },
 };
 

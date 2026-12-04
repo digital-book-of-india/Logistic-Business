@@ -1786,7 +1786,6 @@ import Link from "next/link";
 import LatestListingsSection from "@/components/LatestListingsSection";
 import MapplsPlaces from "@/components/MapplsPlaces";
 import { useMapplsSuggest, type MapplsPlace } from "@/lib/useMapplsSuggest";
-import { POPULAR_CATEGORIES } from "@/lib/categoryCuration";
 import { seededShuffle, useShuffleSeed } from "@/lib/shuffle";
 import { reverseGeocode, geocodeToCoords } from "@/lib/mappls-client";
 import { isLocationGranted } from "@/lib/geoPermission";
@@ -1794,6 +1793,17 @@ import { isAllDaySlot } from "@/lib/openStatus";
 
 const IMAGE_BASE = (process.env.NEXT_PUBLIC_API_URL || "").replace("/api", "");
 const PAGE_SIZE = 12;
+// This site lists only logistics & transportation businesses, so the quick-search
+// chips are the real subcategories logistics companies on this directory use.
+const POPULAR_CATEGORIES: string[] = [
+  "Packers & Movers", "Truck Transportation", "Full Truck Load (FTL)", "LTL",
+  "Supply Chain Management", "Multimodal Logistics", "Road Cargo Transportation",
+  "Freight Forwarding", "International Shipping", "Cold Storage", "Warehouse & Storage",
+  "Mini Truck Rental", "Industrial Goods Transportation", "Courier & Parcel",
+  "Express Delivery", "Air Cargo", "Customs Clearance", "Railway Freight",
+  "Container Transportation", "Last-Mile Delivery", "E-commerce Logistics",
+  "Loading & Unloading", "Fleet Management",
+];
 const POPULAR_SEARCHES = POPULAR_CATEGORIES.slice(0, 10);
 const MORE_SEARCHES = POPULAR_CATEGORIES.slice(10, 34);
 const RATING_OPTIONS = [4.5, 4.0, 3.5, 3.0];

@@ -6,7 +6,7 @@ import { SITE_URL } from "@/lib/schema";
 export const metadata: Metadata = {
     title: "Elite Visibility Tier",
     description:
-        "The Elite Visibility Tier is DBI's highest, invitation-only level — designed for businesses that want to become the landmark of their zone.",
+        "Elite Visibility Tier: invitation-only corridor dominance with banner takeovers, 360° yard tours and AI-first recommendation priority.",
     alternates: { canonical: `${SITE_URL}/elite-visibility-tier` },
 };
 

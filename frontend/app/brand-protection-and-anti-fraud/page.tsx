@@ -7,7 +7,7 @@ import { fetchPublicData } from "@/lib/server-data";
 export const metadata: Metadata = {
     title: "Brand Protection & Anti-Fraud",
     description:
-        "In the dense digital ecosystem of 2026, your brand’s reputation is its most valuable currency. Brand Protection & Anti-Fraud is our high-tech security layer ...",
+        "Logistics Brand Protection & Anti-Fraud: stop fake carrier listings, review bombing, lead scraping and payment fraud with AI-powered brand defense.",
     alternates: { canonical: `${SITE_URL}/brand-protection-and-anti-fraud` },
 };
 

@@ -7,7 +7,7 @@ import { fetchPublicData } from "@/lib/server-data";
 export const metadata: Metadata = {
     title: "Customer Trust & Reputation",
     description:
-        "In the hyper-competitive markets of Delhi, from the upscale boutiques of Vasant Vihar to the bustling wholesale hubs of Sadar Bazaar , a business lives or di...",
+        "Shipper Trust & Reputation: build a verified, delivery-backed reputation with trust tags, sentiment transparency and a Trust Score that wins freight bookings.",
     alternates: { canonical: `${SITE_URL}/customer-trust-and-reputation` },
 };
 

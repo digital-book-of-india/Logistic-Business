@@ -7,7 +7,7 @@ import { fetchPublicData } from "@/lib/server-data";
 export const metadata: Metadata = {
     title: "Directory API Access",
     description:
-        "In a world of interconnected software, your data shouldn't live on an island. Directory API Access is the \"digital gateway\" that allows your existing busines...",
+        "Directory API Access: connect your TMS or ERP directly to the Logistics Directory for real-time capacity sync and automated bulk updates.",
     alternates: { canonical: `${SITE_URL}/directory-api-access` },
 };
 

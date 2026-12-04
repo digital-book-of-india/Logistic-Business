@@ -811,10 +811,14 @@ export default function RegisterPageContent() {
                 const res = await fetch(`${API_URL}/google-categories?search=${encodeURIComponent(catSearchTerm)}&limit=15`);
                 const data = await res.json();
                 if (data.success) {
-                    setGoogleCategories(data.data);
+                    // This site only onboards logistics & transportation businesses,
+                    // so keep only categories relevant to that industry.
+                    const LOGISTICS_KEYWORDS = ["transport", "logistic", "freight", "courier", "shipping", "cargo", "fleet", "delivery", "warehous", "trucking", "mover", "haulage", "supply chain", "container", "parcel", "cold storage", "clearance"];
+                    const filtered = data.data.filter((c: any) => LOGISTICS_KEYWORDS.some(k => c.name.toLowerCase().includes(k)));
+                    setGoogleCategories(filtered);
                     // Trigger auto-translation for google categories if Hindi
                     if (language === 'hi') {
-                        autoTranslateCategories(data.data.map((c: any) => c.name));
+                        autoTranslateCategories(filtered.map((c: any) => c.name));
                     }
                 }
             } catch (err) {
@@ -968,7 +972,8 @@ export default function RegisterPageContent() {
             try {
                 const res = await fetch(`${API_URL}/main-categories?limit=100`);
                 const data = await res.json();
-                if (data.success) setMainCategories(data.data);
+                // This site only onboards logistics & transportation businesses.
+                if (data.success) setMainCategories(data.data.filter((c: any) => c.name === "Logistics & Transportation"));
             } catch (err) { }
         };
         fetchMainCats();
@@ -1845,7 +1850,8 @@ export default function RegisterPageContent() {
                 const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL}/main-categories?limit=100`);
                 const data = await res.json();
                 if (data.success && data.data) {
-                    const activeCats = data.data.filter((c: any) => c.isActive);
+                    // This site only onboards logistics & transportation businesses.
+                    const activeCats = data.data.filter((c: any) => c.isActive && c.name === "Logistics & Transportation");
                     setMainCategories(activeCats);
                     // Trigger auto-translation for main categories if Hindi
                     if (language === 'hi') {

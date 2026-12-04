@@ -7,7 +7,7 @@ import { fetchPublicData } from "@/lib/server-data";
 export const metadata: Metadata = {
     title: "AI Lead Scoring",
     description:
-        "Instant Booking/Appointment Integration In the fast-moving economy of 2026, the gap between \"I want this\" and \"I have this\" must be zero. Instant Booking & A...",
+        "AI Lead Scoring for Enterprise & Bulk Freight: prioritizes high-volume tenders and recurring lane contracts ahead of single-load enquiries.",
     alternates: { canonical: `${SITE_URL}/ai-lead-scoring-2` },
 };
 

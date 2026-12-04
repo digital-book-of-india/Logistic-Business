@@ -7,7 +7,7 @@ import { fetchPublicData } from "@/lib/server-data";
 export const metadata: Metadata = {
     title: "The Accuracy Shield",
     description:
-        "In a digital world full of outdated information, fake profiles, and \"ghost\" listings, The Accuracy Shield is our ironclad commitment to the truth. It is the ...",
+        "The Accuracy Shield: triple-point document, location and visual verification that keeps every carrier listing on the map 100% current.",
     alternates: { canonical: `${SITE_URL}/the-accuracy-shield` },
 };
 

@@ -7,7 +7,7 @@ import { fetchPublicData } from "@/lib/server-data";
 export const metadata: Metadata = {
     title: "Category Takeovers",
     description:
-        "Lead-Gen Forms In a world of \"likes\" and \"views,\" Lead-Gen Forms are the bridge that turns a casual browser into a committed buyer. Our forms aren't just emp...",
+        "Category Takeovers: own 100% share-of-voice for a logistics category on your corridor, with search monopoly and branded map dominance.",
     alternates: { canonical: `${SITE_URL}/category-takeovers` },
 };
 

@@ -7,7 +7,7 @@ import { fetchPublicData } from "@/lib/server-data";
 export const metadata: Metadata = {
     title: "Real-Time Sync Hub",
     description:
-        "Background Check Verification In an era where remote work, digital transactions, and freelance partnerships are the norm, trust cannot be assumed—it must be ...",
+        "Real-Time Sync Hub: live truck availability, backhaul capacity flashes and dynamic lane rates synced to the map the moment they change.",
     alternates: { canonical: `${SITE_URL}/real-time-sync-hub` },
 };
 

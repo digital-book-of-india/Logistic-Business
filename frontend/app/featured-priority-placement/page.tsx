@@ -7,7 +7,7 @@ import { fetchPublicData } from "@/lib/server-data";
 export const metadata: Metadata = {
     title: "Featured-Priority Placement",
     description:
-        "Search Optimization In the fast-paced world of 2026, nobody Voice wants to stop and type a long query while carrying shopping bags through Sarojini Nagar . T...",
+        "Featured & Priority Placement: pin your fleet at the top of category search results and the map, ahead of every competing carrier on the lane.",
     alternates: { canonical: `${SITE_URL}/featured-priority-placement` },
 };
 

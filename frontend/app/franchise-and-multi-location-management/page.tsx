@@ -7,7 +7,7 @@ import { fetchPublicData } from "@/lib/server-data";
 export const metadata: Metadata = {
     title: "Franchise & Multi-Location Management",
     description:
-        "Franchise & Multi-Location Management For brands that have expanded across multiple neighborhoods or cities, maintaining a consistent identity is the biggest...",
+        "Fleet & Multi-Branch Management: centralized brand control, regional capacity campaigns and a live network status map for multi-depot logistics operators.",
     alternates: { canonical: `${SITE_URL}/franchise-and-multi-location-management` },
 };
 

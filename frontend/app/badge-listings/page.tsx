@@ -8,7 +8,7 @@ import { CUSTOM_PAGE_IDS } from "@/lib/page-routes";
 export const metadata: Metadata = {
     title: "Badge Listings",
     description:
-        "Badge Listing is for businesses that want to stand out, perform and lead in their local market — authority badge, top-of-map priority and trust score.",
+        "Badge Listings: a premium authority badge and top-of-search priority for carriers with a proven on-time delivery track record.",
     alternates: { canonical: `${SITE_URL}/badge-listings` },
 };
 

@@ -7,7 +7,7 @@ import { fetchPublicData } from "@/lib/server-data";
 export const metadata: Metadata = {
     title: "Competitive Conquetting",
     description:
-        "Competitive Conquesting is the boldest marketing strategy in our ecosystem. It is a high-precision, \"stealth-mode\" tactic designed to intercept customers who...",
+        "Competitive Conquesting: geo-fenced ads and search takeovers that intercept shippers already engaging with a rival carrier.",
     alternates: { canonical: `${SITE_URL}/competitive-conquetting` },
 };
 
