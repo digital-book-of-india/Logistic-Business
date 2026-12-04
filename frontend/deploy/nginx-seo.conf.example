@@ -1,0 +1,35 @@
+# Example nginx settings for the SEO/performance items that live on the server, not in the Next.js code.
+# Copy the parts you need into the real site config (server { ... } for digitalbookofindia.com),
+# test with `nginx -t`, then `systemctl reload nginx`. Paths/ports below are examples.
+
+# 1) Hide the nginx version (http { ... } or server { ... } level)
+server_tokens off;
+
+# 2) HTTP/2 (+ HTTP/3 if built with it) on the TLS listener
+#    listen 443 ssl http2;
+#    # listen 443 quic reuseport;  add_header Alt-Svc 'h3=":443"; ma=86400';
+
+# 3) Compression: gzip is on; Brotli needs the ngx_brotli module
+#    brotli on;
+#    brotli_types text/html text/css application/javascript application/json image/svg+xml;
+
+# 4) Long-lived caching for hashed Next.js assets and the static About assets
+location /_next/static/ {
+    proxy_pass http://127.0.0.1:3000;
+    add_header Cache-Control "public, max-age=31536000, immutable";
+}
+location /about-assets/ {
+    proxy_pass http://127.0.0.1:3000;
+    add_header Cache-Control "public, max-age=2592000";
+}
+
+# 5) Old About subdomain -> main site (301). Put this in its own server block for about.digitalbookofindia.com
+# server {
+#     listen 443 ssl http2;
+#     server_name about.digitalbookofindia.com;
+#     # ssl_certificate ...; ssl_certificate_key ...;
+#     return 301 https://digitalbookofindia.com/about;
+# }
+
+# 6) A CDN (e.g. Cloudflare) in front of the origin is the real fix for the ~1.4s connection time
+#    seen from far away: it terminates TLS near the visitor and caches static files.

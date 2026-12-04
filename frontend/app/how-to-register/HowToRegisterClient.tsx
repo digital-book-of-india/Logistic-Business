@@ -1,0 +1,376 @@
+
+
+
+
+"use client";
+
+import { useRef, useState, useEffect } from "react";
+import Navbar from "@/components/Navbar";
+import Footer from "@/components/Footer";
+import { motion, useMotionValue, useSpring, useTransform } from "framer-motion";
+import { 
+    UserPlus, ShieldCheck, MapPin, Upload, 
+    CheckCircle2, ArrowRight, Building2, Sparkles, AlertTriangle, FileText
+} from "lucide-react";
+import Link from "next/link";
+import { Button } from "@/components/ui/button";
+
+// True 3D Interactive Perspective Tilt Card
+function PerspectiveTiltCard({ 
+    children, 
+    className = "", 
+    glowClass = "bg-blue-300/40" 
+}: { 
+    children: React.ReactNode; 
+    className?: string; 
+    glowClass?: string;
+}) {
+    const cardRef = useRef<HTMLDivElement>(null);
+    const x = useMotionValue(0);
+    const y = useMotionValue(0);
+
+    const mouseXSpring = useSpring(x, { stiffness: 350, damping: 25 });
+    const mouseYSpring = useSpring(y, { stiffness: 350, damping: 25 });
+
+    const rotateX = useTransform(mouseYSpring, [-0.5, 0.5], ["9deg", "-9deg"]);
+    const rotateY = useTransform(mouseXSpring, [-0.5, 0.5], ["-9deg", "9deg"]);
+
+    const handleMouseMove = (e: React.MouseEvent<HTMLDivElement>) => {
+        if (!cardRef.current) return;
+        const rect = cardRef.current.getBoundingClientRect();
+        const width = rect.width;
+        const height = rect.height;
+        const mouseX = e.clientX - rect.left;
+        const mouseY = e.clientY - rect.top;
+        const xPct = mouseX / width - 0.5;
+        const yPct = mouseY / height - 0.5;
+        x.set(xPct);
+        y.set(yPct);
+    };
+
+    const handleMouseLeave = () => {
+        x.set(0);
+        y.set(0);
+    };
+
+    return (
+        <motion.div
+            ref={cardRef}
+            onMouseMove={handleMouseMove}
+            onMouseLeave={handleMouseLeave}
+            style={{
+                rotateX,
+                rotateY,
+                transformStyle: "preserve-3d",
+            }}
+            className={`relative group ${className}`}
+        >
+            <div style={{ transform: "translateZ(26px)" }} className="h-full w-full">
+                {children}
+            </div>
+            
+            {/* Ambient Radial Hover Glow */}
+            <div className={`absolute -right-6 -top-6 w-32 h-32 ${glowClass} rounded-full blur-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none -z-10`} />
+            
+            {/* Dynamic Glass Sheen on Hover */}
+            <div className="absolute inset-0 -translate-x-full group-hover:translate-x-full bg-gradient-to-r from-transparent via-white/50 to-transparent transition-transform duration-1000 ease-in-out pointer-events-none z-20" />
+        </motion.div>
+    );
+}
+
+const STEPS = [
+    {
+        num: "01",
+        title: "Create Account",
+        desc: "Provide basic founder details, phone number, and verify your email and identity to anchor your official digital presence.",
+        icon: UserPlus,
+        accent: "text-blue-600",
+        numColor: "text-slate-400 group-hover:text-blue-600 group-hover:drop-shadow-[0_4px_12px_rgba(37,99,235,0.25)]",
+        iconBg: "bg-blue-50 border-blue-200 group-hover:bg-[#2563eb] group-hover:text-white group-hover:border-blue-500",
+        cardBg: "hover:bg-gradient-to-b hover:from-white hover:to-blue-50/50 hover:border-blue-400 hover:shadow-[0_20px_45px_rgba(37,99,235,0.14)]",
+        glow: "bg-blue-300/40",
+        badge: "STEP 1",
+        badgeClass: "text-[#2563eb] bg-blue-50 border-blue-200/80 group-hover:bg-blue-100"
+    },
+    {
+        num: "02",
+        title: "Business Identity",
+        desc: "Submit your trade name, commercial category, and upload your GSTIN, Udyam MSME, or Shop Act certificate for legal authentication.",
+        icon: Building2,
+        accent: "text-purple-600",
+        numColor: "text-slate-400 group-hover:text-purple-600 group-hover:drop-shadow-[0_4px_12px_rgba(147,51,234,0.25)]",
+        iconBg: "bg-purple-50 border-purple-200 group-hover:bg-purple-600 group-hover:text-white group-hover:border-purple-500",
+        cardBg: "hover:bg-gradient-to-b hover:from-white hover:to-purple-50/50 hover:border-purple-400 hover:shadow-[0_20px_45px_rgba(147,51,234,0.14)]",
+        glow: "bg-purple-300/40",
+        badge: "STEP 2",
+        badgeClass: "text-purple-600 bg-purple-50 border-purple-200/80 group-hover:bg-purple-100"
+    },
+    {
+        num: "03",
+        title: "Location Coordinates",
+        desc: "Pin your storefront on the interactive map. We verify your pin code and GPS coordinates so nearby buyers can navigate directly.",
+        icon: MapPin,
+        accent: "text-emerald-600",
+        numColor: "text-slate-400 group-hover:text-emerald-600 group-hover:drop-shadow-[0_4px_12px_rgba(16,185,129,0.25)]",
+        iconBg: "bg-emerald-50 border-emerald-200 group-hover:bg-emerald-600 group-hover:text-white group-hover:border-emerald-500",
+        cardBg: "hover:bg-gradient-to-b hover:from-white hover:to-emerald-50/50 hover:border-emerald-400 hover:shadow-[0_20px_45px_rgba(16,185,129,0.14)]",
+        glow: "bg-emerald-300/40",
+        badge: "STEP 3",
+        badgeClass: "text-emerald-600 bg-emerald-50 border-emerald-200/80 group-hover:bg-emerald-100"
+    },
+    {
+        num: "04",
+        title: "Catalog & Gallery",
+        desc: "Upload high-resolution storefront photos, product catalogs, pricing, and operating hours to attract high-intent local footfall.",
+        icon: Upload,
+        accent: "text-amber-600",
+        numColor: "text-slate-400 group-hover:text-amber-600 group-hover:drop-shadow-[0_4px_12px_rgba(217,119,6,0.25)]",
+        iconBg: "bg-amber-50 border-amber-200 group-hover:bg-amber-600 group-hover:text-white group-hover:border-amber-500",
+        cardBg: "hover:bg-gradient-to-b hover:from-white hover:to-amber-50/50 hover:border-amber-400 hover:shadow-[0_20px_45px_rgba(217,119,6,0.14)]",
+        glow: "bg-amber-300/40",
+        badge: "STEP 4",
+        badgeClass: "text-amber-600 bg-amber-50 border-amber-200/80 group-hover:bg-amber-100"
+    }
+];
+
+export default function HowToRegisterClient() {
+    const [mounted, setMounted] = useState(false);
+
+    useEffect(() => {
+        setMounted(true);
+    }, []);
+
+    return (
+        <div className="min-h-screen bg-white text-[#0b192c] selection:bg-blue-100 selection:text-[#2563eb] relative overflow-hidden">
+            <Navbar />
+
+            {/* Multi-layer Ambient Geometric Floating Discs */}
+            {mounted && (
+                <>
+                    <motion.div 
+                        animate={{ y: [0, -12, 0], scale: [1, 1.03, 1] }}
+                        transition={{ duration: 9, repeat: Infinity, ease: "easeInOut" }}
+                        className="absolute top-20 -right-12 w-64 sm:w-80 h-64 sm:h-80 rounded-full bg-[#cadbec]/55 pointer-events-none -z-0 blur-sm" 
+                    />
+                    <motion.div 
+                        animate={{ y: [0, 15, 0], scale: [1, 1.04, 1] }}
+                        transition={{ duration: 11, repeat: Infinity, ease: "easeInOut", delay: 1 }}
+                        className="absolute top-[35%] -left-16 w-68 sm:w-88 h-68 sm:h-88 rounded-full bg-[#d2e2f0]/50 pointer-events-none -z-0 blur-sm" 
+                    />
+                    <motion.div 
+                        animate={{ y: [0, -14, 0], x: [0, 10, 0] }}
+                        transition={{ duration: 12, repeat: Infinity, ease: "easeInOut", delay: 2 }}
+                        className="absolute bottom-40 -right-16 w-64 sm:w-80 h-64 sm:h-80 rounded-full bg-[#d6e5f3]/45 pointer-events-none -z-0 blur-sm" 
+                    />
+                </>
+            )}
+
+            <main className="pt-28 sm:pt-36 pb-24 relative z-10">
+                <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-[1360px]">
+                    
+                    {/* Header Section */}
+                    <div className="max-w-4xl mx-auto text-center mb-16 sm:mb-20">
+                        <motion.div
+                            initial={{ opacity: 0, scale: 0.94 }}
+                            animate={{ opacity: 1, scale: 1 }}
+                            className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-blue-50 border border-blue-200/80 text-[10.5px] font-black uppercase tracking-[0.22em] text-[#1d4ed8] shadow-xs mb-5"
+                        >
+                            <ShieldCheck size={13} className="text-[#2563eb]" />
+                            <span>OFFICIAL ONBOARDING GUIDE</span>
+                        </motion.div>
+                        
+                        <motion.h1 
+                            initial={{ opacity: 0, y: 18 }}
+                            animate={{ opacity: 1, y: 0 }}
+                            transition={{ duration: 0.5 }}
+                            className="text-3xl sm:text-5xl lg:text-6xl font-display font-black text-[#0b192c] uppercase tracking-tight leading-[1.1] mb-5"
+                        >
+                            How to List Your <br className="hidden sm:inline" />
+                            <span className="text-[#2563eb] font-serif italic normal-case font-bold tracking-normal">Business Establishment</span>
+                        </motion.h1>
+                        
+                        <motion.p 
+                            initial={{ opacity: 0, y: 16 }}
+                            animate={{ opacity: 1, y: 0 }}
+                            transition={{ duration: 0.5, delay: 0.1 }}
+                            className="text-sm sm:text-base lg:text-lg text-slate-600 max-w-2xl mx-auto leading-relaxed font-medium"
+                        >
+                            Join India&apos;s most trusted digital directory in 4 simple steps. Empower your local establishment with verified Swadeshi digital authenticity.
+                        </motion.p>
+                    </div>
+
+                    {/* 4 Steps 3D Quadrant */}
+                    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-20 sm:mb-28">
+                        {STEPS.map((step, i) => (
+                            <motion.div
+                                key={step.num}
+                                initial={{ opacity: 0, y: 18 }}
+                                whileInView={{ opacity: 1, y: 0 }}
+                                viewport={{ once: true }}
+                                transition={{ duration: 0.45, delay: i * 0.08 }}
+                                className="h-full"
+                            >
+                                <PerspectiveTiltCard
+                                    glowClass={step.glow}
+                                    className={`h-full p-7 sm:p-8 rounded-[2.2rem] bg-white border border-slate-200/90 shadow-[0_8px_24px_rgba(15,23,42,0.04)] ${step.cardBg} transition-all duration-500 flex flex-col justify-between cursor-pointer`}
+                                >
+                                    <div>
+                                        <div className="flex items-center justify-between mb-6">
+                                            <div className={`w-13 h-13 rounded-2xl flex items-center justify-center border shadow-xs transition-all duration-300 group-hover:scale-110 ${step.iconBg} ${step.accent}`}>
+                                                <step.icon size={24} strokeWidth={2.4} />
+                                            </div>
+                                            <span className={`text-4xl font-display font-black transition-all duration-300 tracking-tight ${step.numColor}`}>
+                                                {step.num}
+                                            </span>
+                                        </div>
+
+                                        <span className={`inline-block text-[10px] font-black uppercase tracking-wider px-2.5 py-0.5 rounded-full border mb-2 transition-colors ${step.badgeClass}`}>
+                                            {step.badge}
+                                        </span>
+
+                                        <h2 className="text-xl font-display font-black text-[#0b192c] mb-2.5 group-hover:text-[#2563eb] transition-colors tracking-tight">
+                                            {step.title}
+                                        </h2>
+                                        <p className="text-xs sm:text-[13px] text-slate-600 leading-[1.7] font-medium">
+                                            {step.desc}
+                                        </p>
+                                    </div>
+
+                                    <div className="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between text-[10.5px] font-black uppercase tracking-wider text-[#2563eb]">
+                                        <span>EST. TIME: ~2 MIN</span>
+                                        <CheckCircle2 size={13} className="text-emerald-500" />
+                                    </div>
+                                </PerspectiveTiltCard>
+                            </motion.div>
+                        ))}
+                    </div>
+
+                    {/* Checklist vs Common Mistakes */}
+                    <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-10 mb-20 sm:mb-28 items-stretch">
+                        
+                        {/* Checklist Before You Begin */}
+                        <PerspectiveTiltCard
+                            glowClass="bg-blue-300/40"
+                            className="h-full p-8 sm:p-10 rounded-[2.8rem] bg-gradient-to-b from-white via-white to-blue-50/50 border border-slate-200/90 shadow-[0_12px_32px_rgba(15,23,42,0.05)] hover:border-blue-400 hover:shadow-[0_20px_48px_rgba(37,99,235,0.12)] transition-all duration-300 cursor-pointer"
+                        >
+                            <div className="space-y-6">
+                                <div>
+                                    <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-50 border border-blue-200 text-[10px] font-black uppercase tracking-widest text-[#2563eb] mb-3">
+                                        <FileText size={11} />
+                                        <span>PREREQUISITES</span>
+                                    </div>
+                                    <h2 className="text-2xl sm:text-3xl font-display font-black text-[#0b192c] uppercase tracking-tight">
+                                        Checklist <span className="text-[#2563eb] font-serif italic normal-case font-bold tracking-normal">Before You Begin</span>
+                                    </h2>
+                                    <p className="text-xs sm:text-sm text-slate-600 font-medium mt-1">
+                                        Keep these documents and credentials ready for instant e-verification:
+                                    </p>
+                                </div>
+
+                                <div className="space-y-4 pt-2">
+                                    {[
+                                        { title: "Verification-Linked Phone", desc: "For instant founder e-KYC verification and dynamic authentication via OTP." },
+                                        { title: "Legal Business Name & GSTIN/MSME", desc: "Matching exactly with your official trade documentation and bank records." },
+                                        { title: "High-Res Storefront Photos", desc: "Clear, authentic photographs of your entrance board and active premises." },
+                                        { title: "Accurate GPS Coordinates", desc: "Your exact pin location to enable seamless nearby customer discovery." }
+                                    ].map((item, i) => (
+                                        <div key={i} className="flex items-start gap-4 p-3.5 rounded-2xl bg-white border border-slate-200/80 shadow-xs">
+                                            <div className="w-9 h-9 rounded-xl bg-blue-50 border border-blue-200 flex items-center justify-center shrink-0 text-[#2563eb]">
+                                                <Sparkles size={16} />
+                                            </div>
+                                            <div>
+                                                <h4 className="font-display font-black text-sm text-[#0b192c] mb-0.5">{item.title}</h4>
+                                                <p className="text-xs text-slate-600 font-medium leading-relaxed">{item.desc}</p>
+                                            </div>
+                                        </div>
+                                    ))}
+                                </div>
+                            </div>
+                        </PerspectiveTiltCard>
+
+                        {/* Avoid Common Mistakes */}
+                        <PerspectiveTiltCard
+                            glowClass="bg-rose-200/50"
+                            className="h-full p-8 sm:p-10 rounded-[2.8rem] bg-gradient-to-b from-white via-white to-rose-50/40 border border-slate-200/90 shadow-[0_12px_32px_rgba(15,23,42,0.05)] hover:border-rose-400 hover:shadow-[0_20px_48px_rgba(244,63,94,0.12)] transition-all duration-300 cursor-pointer"
+                        >
+                            <div className="space-y-6">
+                                <div>
+                                    <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-rose-50 border border-rose-200 text-[10px] font-black uppercase tracking-widest text-rose-600 mb-3">
+                                        <AlertTriangle size={11} />
+                                        <span>QUALITY GUIDELINES</span>
+                                    </div>
+                                    <h2 className="text-2xl sm:text-3xl font-display font-black text-[#0b192c] uppercase tracking-tight">
+                                        Avoid <span className="text-rose-600 font-serif italic normal-case font-bold tracking-normal">Common Mistakes</span>
+                                    </h2>
+                                    <p className="text-xs sm:text-sm text-slate-600 font-medium mt-1">
+                                        Avoid these common application errors to prevent verification rejection:
+                                    </p>
+                                </div>
+
+                                <div className="space-y-4 pt-2">
+                                    {[
+                                        { title: "Incorrect Pin Location", desc: "Do not pin residential coordinates if your store is commercial. GPS radius is strictly validated." },
+                                        { title: "Blurry or Dark Photography", desc: "Unreadable signboards or stock internet images will lead to immediate rejection." },
+                                        { title: "Mismatched Trade Entity Name", desc: "Ensure your DBI profile title aligns character-by-character with government records." },
+                                        { title: "Irrelevant Category Selection", desc: "Listing in unrelated industry categories harms SEO and risks account suspension." }
+                                    ].map((item, i) => (
+                                        <div key={i} className="flex items-start gap-4 p-3.5 rounded-2xl bg-white border border-slate-200/80 shadow-xs">
+                                            <div className="w-9 h-9 rounded-xl bg-rose-50 border border-rose-200 flex items-center justify-center shrink-0 text-rose-600">
+                                                <div className="w-2 h-2 rounded-full bg-rose-500" />
+                                            </div>
+                                            <div>
+                                                <h4 className="font-display font-black text-sm text-[#0b192c] mb-0.5">{item.title}</h4>
+                                                <p className="text-xs text-slate-600 font-medium leading-relaxed">{item.desc}</p>
+                                            </div>
+                                        </div>
+                                    ))}
+                                </div>
+                            </div>
+                        </PerspectiveTiltCard>
+
+                    </div>
+
+                    {/* Final 3D Call to Action Dock */}
+                    <motion.div 
+                        initial={{ opacity: 0, y: 24 }}
+                        whileInView={{ opacity: 1, y: 0 }}
+                        viewport={{ once: true }}
+                        className="p-8 sm:p-14 rounded-[3rem] bg-gradient-to-r from-blue-50/90 via-white to-indigo-50/90 border border-slate-200/90 shadow-[0_18px_48px_rgba(15,23,42,0.06)] text-center relative overflow-hidden"
+                    >
+                        <div className="max-w-2xl mx-auto space-y-5 relative z-10">
+                            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white border border-blue-200 text-[10px] font-black uppercase tracking-widest text-[#2563eb] shadow-xs">
+                                <Sparkles size={11} className="text-amber-500 fill-amber-500" />
+                                <span>JOIN THOUSANDS OF MERCHANTS</span>
+                            </span>
+                            
+                            <h2 className="text-3xl sm:text-5xl font-display font-black text-[#0b192c] uppercase tracking-tight leading-tight">
+                                Ready to Build Your <br />
+                                <span className="text-[#2563eb] font-serif italic normal-case font-bold tracking-normal">Digital Identity?</span>
+                            </h2>
+                            
+                            <p className="text-xs sm:text-sm text-slate-600 font-medium max-w-xl mx-auto leading-relaxed">
+                                Join verified business owners across Bharat. Digital Book of India is more than a directory; it&apos;s your growth partner in the local discovery ecosystem.
+                            </p>
+                            
+                            <div className="pt-3">
+                                <Button 
+                                    size="lg" 
+                                    className="rounded-2xl h-14 px-10 font-display font-black text-xs sm:text-sm uppercase tracking-wider bg-[#2563eb] hover:bg-blue-700 text-white shadow-[0_12px_28px_rgba(37,99,235,0.28)] hover:shadow-[0_16px_36px_rgba(37,99,235,0.38)] hover:-translate-y-0.5 active:translate-y-0 transition-all border border-blue-400/40" 
+                                    asChild
+                                >
+                                    <Link href="/community/register">
+                                        <span>Start Registration Now</span>
+                                        <ArrowRight size={16} className="ml-2" />
+                                    </Link>
+                                </Button>
+                            </div>
+                        </div>
+                    </motion.div>
+
+                </div>
+            </main>
+
+            <Footer />
+        </div>
+    );
+}

@@ -1,0 +1,66 @@
+// Keeps the bot (and the paid AI behind it) on topic. A message that is not about DBI, businesses / listings, DBI products,
+// plans or the website never reaches the AI: the bot politely says what it can help with instead (no AI cost).
+//
+// This is deliberately a keyword check, not another AI call:
+//   STRONG words: clearly about DBI -> always allowed.
+//   DENY words:   clearly something else (crypto, cricket, recipes, code ...) -> blocked, unless a STRONG word is also there.
+//   WEAK words:   could be about DBI (price, plan, hotel, search ...) -> allowed.
+// If a real DBI question is ever blocked by mistake, add its word to STRONG or WEAK (blocked messages are saved in the chat
+// log, so they can be reviewed).
+
+const { fixCommonTypos } = require("./textNormalize");
+
+const re = (words) => new RegExp("\\b(" + words.join("|") + ")", "i");
+
+const STRONG = re([
+    "dbi", "digital book", "digitalbook", "listing", "listed", "list my", "list your", "business", "dukan", "vyapar", "vyapari",
+    "regist", "sign ?up", "kyc", "verif", "certificate", "visiting card", "digilocker", "razorpay", "invoice", "approv",
+    "franchis", "partner", "staffypie", "staffy", "hrms", "payroll", "attendance", "counter ?guard", "watch ?guard", "cctv",
+    "rakshak", "her ?care", "medi ?mate", "trip ?khata", "yaad ?dilao", "marketplace", "market place", "creator", "collab",
+    "everyday app", "dbi app", "voice search", "ai search", "near me", "around me", "nearby",
+]);
+
+const DENY = re([
+    "bitcoin", "crypto", "ethereum", "stock market", "sensex", "nifty", "share price", "mutual fund", "forex", "lottery", "horoscope", "rashifal",
+    "cricket", "ipl", "football", "fifa", "match score", "world cup", "movie", "film", "song", "lyrics", "web series", "netflix", "actor", "actress",
+    "recipe", "weather", "temperature today", "joke", "poem", "kahani", "story", "shayari", "riddle",
+    "python", "javascript", "java ", "html", "css", "react", "sql", "c\\+\\+", "write a code", "write code", "program for", "algorithm", "debug",
+    "translate", "grammar", "essay", "homework", "assignment", "solve", "equation", "calculate", "maths", "math problem",
+    "capital of", "president of", "prime minister", "chief minister", "election", "war between", "history of", "who invented", "who is the",
+    "quantum", "physics", "chemistry", "biology", "calories", "lose weight", "diet plan", "workout", "dating", "girlfriend", "boyfriend",
+    "chatgpt", "openai", "gemini", "grok", "write a", "tell me about yourself",
+]);
+
+const WEAK = re([
+    "bharat", "shop", "store", "company", "firm", "account", "password", "otp", "login", "log ?in", "sign ?in", "dashboard", "gallery", "catalog",
+    "gst", "aadhaar", "aadhar", "pan card", "plan", "pricing", "price", "prices", "rate", "fee", "fees", "charge", "payment", "pay ", "refund",
+    "cancel", "discount", "offer", "sale", "diwali", "subscription", "monthly", "quarterly", "yearly", "annual", "free", "trial", "paisa", "rupee", "rs ",
+    "search", "find ", "category", "categories", "map", "route", "direction", "location",
+    "community", "event", "summit", "news", "android", "play store", "website", "platform", "scan", "camera",
+    "support", "contact", "email", "customer care", "complaint", "report error", "enquiry", "inquiry", "advert", "promot", "boost", "visibility", "badge", "lead",
+    "hotel", "restaurant", "cafe", "hospital", "clinic", "doctor", "dentist", "school", "college", "gym", "salon", "spa", "pharmacy", "medical", "mechanic",
+    "plumber", "electrician", "taxi", "cab", "bank", "atm", "petrol", "repair", "tutor", "coaching", "wedding", "catering", "furniture", "jewel", "grocery",
+    "kirana", "boutique", "travel", "tour", "lawyer", "advocate", "ca ", "accountant", "contractor", "courier", "builder", "interior",
+    // logistics / goods-transport domain words — "courier" alone missed real customer phrasing
+    // like "door-to-door delivery", "parcel", "truck rental", "packers and movers".
+    "delivery", "parcel", "shipment", "shipping", "cargo", "freight", "logistic", "transport", "relocation", "shifting",
+    "packer", "mover", "warehous", "consignment", "pickup", "door", "trucking", "fleet",
+]);
+
+const wordCount = (s) => String(s || "").trim().split(" ").filter(Boolean).length;
+
+// A short follow-up that carries no topic of its own ("why?", "tell me more", "and the price?", "kaise?") —
+// stays in the running conversation. Deliberately a tight, closed list: anything with an actual new topic
+// or name in it (e.g. "Amazon Prime?") does NOT match this and falls through to the normal STRONG/DENY/WEAK
+// checks below, so conversation history can never by itself excuse an otherwise out-of-scope question.
+const CONTINUATION = /^(why|how|more|and|then|ok|okay|really|seriously|explain|go on|go ahead|kyun|kyu|aur|kaise|kitna|kitne|kitni|kab|kahan|konsa|kaunsa|price|and the price|iske baad|uske baad|phir)\??$/i;
+
+// true: the message may go on (bank / search / AI). false: it is outside DBI.
+exports.isInScope = (message, history) => {
+    const text = fixCommonTypos(String(message || ""));
+    if (STRONG.test(text)) return true;
+    if (DENY.test(text)) return false;
+    if (WEAK.test(text)) return true;
+    if (Array.isArray(history) && history.length > 0 && wordCount(text) <= 3 && CONTINUATION.test(text.trim())) return true;
+    return false;
+};

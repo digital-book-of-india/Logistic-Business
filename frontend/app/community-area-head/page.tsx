@@ -1,0 +1,25 @@
+import Navbar from "@/components/Navbar";
+import Footer from "@/components/Footer";
+import AreaHeadProposal from "@/components/AreaHeadProposal";
+
+
+export const metadata = {
+    title: "Community Area Head Program",
+    description: "Join the DBI Leadership Layer. Become an Area Head for your specific category and region, building a powerful business lobby.",
+    alternates: { canonical: "https://digitalbookofindia.com/community-area-head" },
+};
+
+export default function CommunityAreaHeadPage() {
+    return (
+        <div className="min-h-screen bg-white">
+          
+            <Navbar />
+            
+            <main className="relative z-10">
+                <AreaHeadProposal />
+            </main>
+
+            <Footer />
+        </div>
+    );
+}

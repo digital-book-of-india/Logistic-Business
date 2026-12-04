@@ -1,0 +1,178 @@
+[
+  {
+    "id": "6ac4dfc26e1055482517aaf8",
+    "name": "ITC Maurya",
+    "cat": "Hotels",
+    "url": "https://content.dam.itchotels.in/umbrella/itc/hotels/itcmaurya-new-delhi/images/overview-landing-page/headmast/desktop/exterior-night.png",
+    "status": "ERR",
+    "ct": "ENOTFOUND"
+  },
+  {
+    "id": "6ac4dfc26e1055482517aafb",
+    "name": "Bukhara",
+    "cat": "Restaurants",
+    "url": "https://content.dam.itchotels.in/umbrella/itc/hotels/itcmaurya-new-delhi/images/overview-landing-page/headmast/desktop/exterior-night.png",
+    "status": "ERR",
+    "ct": "ENOTFOUND"
+  },
+  {
+    "id": "6ac4dfc26e1055482517ab09",
+    "name": "Saravana Bhavan",
+    "cat": "Restaurants",
+    "url": "https://imgmediagumlet.lbb.in/media/2019/01/5c40e433be7e1e7f850cd909_1547756595801.jpg",
+    "status": "ERR",
+    "ct": "ERR_SSL_SSLV3_ALERT_HANDSHAKE_FAILURE"
+  },
+  {
+    "id": "6ac60d9f6e1055482517df45",
+    "name": "Wooden Street - Kirti Nagar",
+    "cat": "Home & Garden",
+    "url": "https://images.woodenstreet.de/image/data/store%20page/new/exterior%20im/kirti-nagar.jpg",
+    "status": 200,
+    "ct": "application/octet-stream"
+  },
+  {
+    "id": "6ac60de16e1055482517e14f",
+    "name": "Lock N Load Paintball",
+    "cat": "More Activities",
+    "url": "https://imgmediagumlet.lbb.in/media/2019/06/5d09fab7851a993abf9c7c84_1560935095014.jpg",
+    "status": "ERR",
+    "ct": "ERR_SSL_SSLV3_ALERT_HANDSHAKE_FAILURE"
+  },
+  {
+    "id": "6ac60de16e1055482517e153",
+    "name": "Fun N Food Village",
+    "cat": "More Activities",
+    "url": "https://imgmediagumlet.lbb.in/12568351_444100229126666_1007609502_n_1574754308130.jpg",
+    "status": "ERR",
+    "ct": "ERR_SSL_SSLV3_ALERT_HANDSHAKE_FAILURE"
+  },
+  {
+    "id": "6ac60de16e1055482517e161",
+    "name": "NIIT Ltd (Connaught Place)",
+    "cat": "Education",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/NIIT_logo.svg",
+    "status": 200,
+    "ct": "image/svg+xml"
+  },
+  {
+    "id": "6ac60deb6e1055482517e1a0",
+    "name": "Syndicate Bank – Delhi South Block Branch",
+    "cat": "Financial Services",
+    "url": "https://upload.wikimedia.org/wikipedia/en/9/9f/Canara_bank_logo.svg",
+    "status": 200,
+    "ct": "image/svg+xml"
+  },
+  {
+    "id": "6ac60deb6e1055482517e1a1",
+    "name": "Syndicate Bank – Mohan Co-operative Industrial Estate Branch",
+    "cat": "Financial Services",
+    "url": "https://upload.wikimedia.org/wikipedia/en/9/9f/Canara_bank_logo.svg",
+    "status": 200,
+    "ct": "image/svg+xml"
+  },
+  {
+    "id": "6ac60deb6e1055482517e1c9",
+    "name": "Indira Gandhi Memorial Museum",
+    "cat": "Arts & Entertainment",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Indira_Gandhi_Memorial_near_Safdarjung%2C_New_Delhi_32.jpg/250px-Indira_Gandhi_Memorial_near_Safdarjung%2C_New_Delhi_32.jpg",
+    "status": 404,
+    "ct": "text/html; charset=utf-8"
+  },
+  {
+    "id": "6ac60dee6e1055482517e1f7",
+    "name": "Blue Dart Express - Jasola",
+    "cat": "Local Services Mix",
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/22/Blue_dart_logo.svg",
+    "status": 200,
+    "ct": "image/svg+xml"
+  },
+  {
+    "id": "6ac60dee6e1055482517e1fb",
+    "name": "NDTV",
+    "cat": "Mass Media",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/NDTV_logo.svg",
+    "status": 200,
+    "ct": "image/svg+xml"
+  },
+  {
+    "id": "6ac60dee6e1055482517e1fc",
+    "name": "Hindustan Times (HT Media)",
+    "cat": "Mass Media",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Hindustan_Times_logo.svg",
+    "status": 200,
+    "ct": "image/svg+xml"
+  },
+  {
+    "id": "6ac60deb6e1055482517e1e1",
+    "name": "The Hans",
+    "cat": "Hotels & Travel",
+    "url": "https://assets.simplotel.com/simplotel/image/upload/f_auto,q_auto,w_1920/the-hans-hotels/the-hans-new-delhi-building.jpg",
+    "status": 404,
+    "ct": "text/plain"
+  },
+  {
+    "id": "6ac60dee6e1055482517e1fd",
+    "name": "The Indian Express",
+    "cat": "Mass Media",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/The_Indian_Express_logo.svg",
+    "status": 200,
+    "ct": "image/svg+xml"
+  },
+  {
+    "id": "6ac60dee6e1055482517e1fe",
+    "name": "The Times of India",
+    "cat": "Mass Media",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/The_times_of_india.svg",
+    "status": 200,
+    "ct": "image/svg+xml"
+  },
+  {
+    "id": "6ac60dee6e1055482517e200",
+    "name": "National Herald",
+    "cat": "Mass Media",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/National_Herald_India_logo.svg",
+    "status": 200,
+    "ct": "image/svg+xml"
+  },
+  {
+    "id": "6ac60dee6e1055482517e201",
+    "name": "Press Trust of India (PTI)",
+    "cat": "Mass Media",
+    "url": "https://upload.wikimedia.org/wikipedia/en/5/5c/Press_Trust_of_India_logo.svg",
+    "status": 200,
+    "ct": "image/svg+xml"
+  },
+  {
+    "id": "6ac60dee6e1055482517e202",
+    "name": "Asian News International (ANI)",
+    "cat": "Mass Media",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Logo_Asian_News_International.svg",
+    "status": 200,
+    "ct": "image/svg+xml"
+  },
+  {
+    "id": "6ac60dee6e1055482517e203",
+    "name": "Doordarshan (Prasar Bharati)",
+    "cat": "Mass Media",
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/d5/DD_Logo.svg",
+    "status": 200,
+    "ct": "image/svg+xml"
+  },
+  {
+    "id": "6ac60dee6e1055482517e206",
+    "name": "The Statesman - Delhi Office",
+    "cat": "Mass Media",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/TheStatesman.svg",
+    "status": 200,
+    "ct": "image/svg+xml"
+  },
+  {
+    "id": "6ac60dee6e1055482517e20f",
+    "name": "Toy Room Delhi",
+    "cat": "All Nightlife",
+    "url": "https://imgmediagumlet.lbb.in/media/2018/12/5c138e406b2e5c3f8eae1af5_1544785472542.jpg",
+    "status": "ERR",
+    "ct": "ERR_SSL_SSLV3_ALERT_HANDSHAKE_FAILURE"
+  }
+]

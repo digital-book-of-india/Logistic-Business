@@ -1,0 +1,60 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "nodemonConfig": {
+    "ignore": [
+      "uptime-status.json",
+      "uploads/*",
+      "nodemon.json"
+    ]
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.1171.0",
+    "@getbrevo/brevo": "^5.0.3",
+    "@vladmandic/face-api": "^1.7.15",
+    "axios": "^1.16.0",
+    "bcryptjs": "^3.0.3",
+    "canvas": "^3.2.3",
+    "cheerio": "^1.2.0",
+    "compression": "^1.8.1",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "fast-xml-parser": "^5.7.3",
+    "firebase-admin": "^13.7.0",
+    "form-data": "^4.0.5",
+    "google-auth-library": "^10.6.2",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.3",
+    "mammoth": "^1.13.0",
+    "mongoose": "^9.2.4",
+    "morgan": "^1.10.1",
+    "multer": "^2.1.1",
+    "node-cron": "^4.2.1",
+    "nodemailer": "^8.0.4",
+    "nodemon": "^3.1.14",
+    "openai": "^7.32.0",
+    "pdf-parse": "^2.4.5",
+    "pdfkit": "^0.18.0",
+    "qrcode": "^1.5.4",
+    "qs": "^6.15.1",
+    "razorpay": "^2.9.6",
+    "redis": "^5.12.1",
+    "rss-parser": "^3.13.0",
+    "sharp": "^0.35.2",
+    "speakeasy": "^2.0.0",
+    "tesseract.js": "^7.0.0",
+    "xml2js": "^0.6.2"
+  }
+}

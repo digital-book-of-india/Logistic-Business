@@ -1,0 +1,4006 @@
+[
+  {
+    "_id": "6ac4dfc26e1055482517aae1",
+    "name": "The Taj Mahal Hotel",
+    "category": "Hotels",
+    "coverImage": {
+      "old": "https://ak-d.tripcdn.com/images/0223h12000cjrb7lt4978_R_960_274_R5_Q10.webp",
+      "ok": true,
+      "localPath": "uploads/listing-fb2e029c39dc43fb.webp",
+      "bytes": 21666,
+      "contentType": "image/webp",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-fb2e029c39dc43fb.webp"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac4dfc26e1055482517aae2",
+    "name": "The Imperial",
+    "category": "Hotels",
+    "coverImage": {
+      "old": "https://tablecells.com/api/v1/files/public/01M33R4BW0FQMXPYRVKQBV7EFB-imperial-images-2-.png?quality=80&width=1920",
+      "ok": true,
+      "localPath": "uploads/listing-bc58c7792681e6f3.jpg",
+      "bytes": 267261,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-bc58c7792681e6f3.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac4dfc26e1055482517aae3",
+    "name": "The Lalit New Delhi",
+    "category": "Hotels",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/1_Hotel_Exterior_View.JPG/960px-1_Hotel_Exterior_View.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-e8f33a91ab75593c.jpg",
+      "bytes": 123652,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-e8f33a91ab75593c.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac4dfc26e1055482517aae4",
+    "name": "Le Meridien New Delhi",
+    "category": "Hotels",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/10_Theme_Atrium_-_Top.JPG/960px-10_Theme_Atrium_-_Top.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-07b1552b09e00311.jpg",
+      "bytes": 152092,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-07b1552b09e00311.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac4dfc26e1055482517aae5",
+    "name": "The Park New Delhi",
+    "category": "Hotels",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/201026-D-BN624-0509_%2850533358303%29.jpg/960px-201026-D-BN624-0509_%2850533358303%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-f7904210143b480e.jpg",
+      "bytes": 155176,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-f7904210143b480e.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac4dfc26e1055482517aae6",
+    "name": "JW Marriott Hotel New Delhi Aerocity",
+    "category": "Hotels",
+    "coverImage": {
+      "old": "/assets/listing-photos/jw-marriott-aerocity.webp",
+      "ok": false,
+      "localPath": "/assets/listing-photos/jw-marriott-aerocity.webp",
+      "reason": "known-broken own-server path (confirmed 404 earlier)"
+    },
+    "gallery": [],
+    "allImagesOk": false
+  },
+  {
+    "_id": "6ac4dfc26e1055482517aae7",
+    "name": "Roseate House New Delhi",
+    "category": "Hotels",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/4_Executive_Suite.JPG/960px-4_Executive_Suite.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-56ff3fe6776f8a47.jpg",
+      "bytes": 111128,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-56ff3fe6776f8a47.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac4dfc26e1055482517aae9",
+    "name": "Radisson Blu Plaza Delhi Airport",
+    "category": "Hotels",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/9_Ballroom_-_Banquet_Hall.JPG/960px-9_Ballroom_-_Banquet_Hall.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-c926c13f89c13b72.jpg",
+      "bytes": 112452,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-c926c13f89c13b72.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac4dfc26e1055482517aaea",
+    "name": "Taj Palace, New Delhi",
+    "category": "Hotels",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/9_Ballroom_-_Banquet_Prefunction.JPG/960px-9_Ballroom_-_Banquet_Prefunction.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-41ad54c036735773.jpg",
+      "bytes": 93395,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-41ad54c036735773.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac4dfc26e1055482517aaed",
+    "name": "The Oberoi, New Delhi",
+    "category": "Hotels",
+    "coverImage": {
+      "old": "https://ak-d.tripcdn.com/images/220j10000000oxys3ABA0_R_960_660_R5_D.jpg",
+      "ok": true,
+      "localPath": "uploads/listing-b53fa02e3cbfb14c.jpg",
+      "bytes": 174041,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-b53fa02e3cbfb14c.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac4dfc26e1055482517aaee",
+    "name": "The Grand New Delhi",
+    "category": "Hotels",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Andaz_Delhi.jpg/960px-Andaz_Delhi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-bcbed62ea7707d38.jpg",
+      "bytes": 114769,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-bcbed62ea7707d38.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac4dfc26e1055482517aaf1",
+    "name": "Vivanta New Delhi Dwarka",
+    "category": "Hotels",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Delhi_and_sarroundings_aerial_photo_08-2016_img9.jpg/960px-Delhi_and_sarroundings_aerial_photo_08-2016_img9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-ed76acf42b1e3c3e.jpg",
+      "bytes": 191249,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-ed76acf42b1e3c3e.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac4dfc26e1055482517aaf2",
+    "name": "Radisson Blu Dwarka",
+    "category": "Hotels",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Hotel_Radisson_Blu%2C_Dwarka.jpg/960px-Hotel_Radisson_Blu%2C_Dwarka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-4007999d59cd2271.jpg",
+      "bytes": 133831,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-4007999d59cd2271.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac4dfc26e1055482517aaf5",
+    "name": "Hilton Garden Inn New Delhi/Saket",
+    "category": "Hotels",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Delhi_hotel_with_flowers.jpg/960px-Delhi_hotel_with_flowers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-ff7a5f81bfecacd5.jpg",
+      "bytes": 142312,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-ff7a5f81bfecacd5.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac4dfc26e1055482517aaf9",
+    "name": "Hotel Maidens",
+    "category": "Hotels",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Oberoi_Maidens_Hotel%2C_Delhi.jpg/960px-Oberoi_Maidens_Hotel%2C_Delhi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-2cd43aa242966305.jpg",
+      "bytes": 237239,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-2cd43aa242966305.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac4dfc26e1055482517aafb",
+    "name": "Bukhara",
+    "category": "Restaurants",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Changezi_Chicken.jpg/960px-Changezi_Chicken.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-0221bcc7c63c5737.jpg",
+      "bytes": 126966,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-0221bcc7c63c5737.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac4dfc26e1055482517aafc",
+    "name": "Dum Pukht",
+    "category": "Restaurants",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/%22A%22_restaurant_in_Hauz_Khas_Village%2C_New_Delhi_India_2013.jpg/960px-%22A%22_restaurant_in_Hauz_Khas_Village%2C_New_Delhi_India_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-03008f655efba3bf.jpg",
+      "bytes": 164569,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-03008f655efba3bf.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac4dfc26e1055482517aafd",
+    "name": "Indian Accent",
+    "category": "Restaurants",
+    "coverImage": {
+      "old": "https://static.wixstatic.com/media/bbc2f7_95e7d6788a2642b6adc1a6b200b647d6~mv2.jpg",
+      "ok": true,
+      "localPath": "uploads/listing-be72c8adcb829e2e.jpg",
+      "bytes": 910469,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-be72c8adcb829e2e.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac4dfc26e1055482517aafe",
+    "name": "Varq",
+    "category": "Restaurants",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/%22A%22_table_and_decoration_inside_a_restaurant%2C_Delhi_India_2012.jpg/960px-%22A%22_table_and_decoration_inside_a_restaurant%2C_Delhi_India_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-8b92abbd97855b9e.jpg",
+      "bytes": 115432,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-8b92abbd97855b9e.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac4dfc26e1055482517aaff",
+    "name": "Wasabi by Morimoto",
+    "category": "Restaurants",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/0285_New_Delhi_-_Connought_Place_2006-02-10_15-20-35_%2810542560745%29.jpg/960px-0285_New_Delhi_-_Connought_Place_2006-02-10_15-20-35_%2810542560745%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-1f2bc4d2e9f0eb45.jpg",
+      "bytes": 243227,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-1f2bc4d2e9f0eb45.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac4dfc26e1055482517ab00",
+    "name": "Karim's",
+    "category": "Restaurants",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/20181103_105936832_iOS.jpg/960px-20181103_105936832_iOS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-71ad0f60a3c1d1df.jpg",
+      "bytes": 220716,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-71ad0f60a3c1d1df.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac4dfc26e1055482517ab01",
+    "name": "Al Jawahar",
+    "category": "Restaurants",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/32nd_Avenue_2.jpg/960px-32nd_Avenue_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-ccd9901e080e8242.jpg",
+      "bytes": 309186,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-ccd9901e080e8242.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac4dfc26e1055482517ab02",
+    "name": "Moti Mahal",
+    "category": "Restaurants",
+    "coverImage": {
+      "old": "https://motimahal.in/wp-content/uploads/2020/12/Banner-1-Moti-Mahal-.jpg",
+      "ok": true,
+      "localPath": "uploads/listing-07e984563e677066.jpg",
+      "bytes": 361209,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-07e984563e677066.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac4dfc26e1055482517ab03",
+    "name": "The Leela Palace New Delhi",
+    "category": "Hotels",
+    "coverImage": {
+      "old": "https://www.theleela.com/prod/content/assets/2026-01/Hero-image-leela-new-delhi.webp?VersionId=eaYoYPgYfN3pXpnWsT4AIhQ8UnOw7OkY",
+      "ok": true,
+      "localPath": "uploads/listing-5b194defcacb8019.webp",
+      "bytes": 202158,
+      "contentType": "image/webp",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-5b194defcacb8019.webp"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac4dfc26e1055482517ab04",
+    "name": "Chor Bizarre",
+    "category": "Restaurants",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/32nd_Avenue_3.jpg/960px-32nd_Avenue_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-a6bd5607808b0485.jpg",
+      "bytes": 204377,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-a6bd5607808b0485.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac4dfc26e1055482517ab05",
+    "name": "Old Famous Jalebi Wala",
+    "category": "Restaurants",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/32nd_Avenue_4.jpg/960px-32nd_Avenue_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-282995a36e6756a2.jpg",
+      "bytes": 184802,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-282995a36e6756a2.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac4dfc26e1055482517ab06",
+    "name": "Ghantewala Sweets",
+    "category": "Restaurants",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/32nd_Avenue.jpg/960px-32nd_Avenue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-da50152ccae946fb.jpg",
+      "bytes": 147504,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-da50152ccae946fb.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac4dfc26e1055482517ab07",
+    "name": "Natraj Dahi Bhalle",
+    "category": "Restaurants",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/A_falafel_platter_at_Agasi%2C_Lajpat_Nagar%2C_Delhi.jpg/960px-A_falafel_platter_at_Agasi%2C_Lajpat_Nagar%2C_Delhi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-10ea10bd64e3235f.jpg",
+      "bytes": 223166,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-10ea10bd64e3235f.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac4dfc26e1055482517ab09",
+    "name": "Saravana Bhavan",
+    "category": "Restaurants",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Indian_veg_restaurant_at_Delhi%2C_India.jpg/960px-Indian_veg_restaurant_at_Delhi%2C_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-3c6562b9f8284554.jpg",
+      "bytes": 99385,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-3c6562b9f8284554.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac4dfc26e1055482517ab0a",
+    "name": "Sagar Ratna",
+    "category": "Restaurants",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Vada_at_Sagar_Ratna_restaurant%2C_New_Delhi.jpg/960px-Vada_at_Sagar_Ratna_restaurant%2C_New_Delhi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-b015b5e139e8dbc1.jpg",
+      "bytes": 155642,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-b015b5e139e8dbc1.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac4dfc26e1055482517ab0b",
+    "name": "Farzi Cafe",
+    "category": "Restaurants",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Ahhhh_%285297737346%29.jpg/960px-Ahhhh_%285297737346%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-b4c27120a672645c.jpg",
+      "bytes": 70714,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-b4c27120a672645c.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac4dfc26e1055482517ab0c",
+    "name": "Indian Coffee House",
+    "category": "Restaurants",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Albaba_shot_%28cold%29_at_Agasi%2C_Lajpat_Nagar%2C_Delhi_%282025-10-04%29.jpg/960px-Albaba_shot_%28cold%29_at_Agasi%2C_Lajpat_Nagar%2C_Delhi_%282025-10-04%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-6fefd294451540bc.jpg",
+      "bytes": 123010,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-6fefd294451540bc.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac4dfc26e1055482517ab0d",
+    "name": "Kwality Restaurant",
+    "category": "Restaurants",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Ama%27s_Black_coffee.jpg/960px-Ama%27s_Black_coffee.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-5d94c11afdd5fb33.jpg",
+      "bytes": 363667,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-5d94c11afdd5fb33.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac4dfc26e1055482517ab0f",
+    "name": "Nirula's",
+    "category": "Restaurants",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Appetizers_at_Kalandak_Rooftop%2C_Tibetan_Colony%2C_New_Aruna_Nagar%2C_Delhi_%282023%29.jpg/960px-Appetizers_at_Kalandak_Rooftop%2C_Tibetan_Colony%2C_New_Aruna_Nagar%2C_Delhi_%282023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-7da82276fe99ed1e.jpg",
+      "bytes": 157592,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-7da82276fe99ed1e.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac4dfc26e1055482517ab10",
+    "name": "Dhaba by Claridges",
+    "category": "Restaurants",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Baklava_at_Agasi%2C_Lajpat_Nagar%2C_Delhi_%282025-08-13%29.jpg/960px-Baklava_at_Agasi%2C_Lajpat_Nagar%2C_Delhi_%282025-08-13%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-79c6e31ac2015091.jpg",
+      "bytes": 193254,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-79c6e31ac2015091.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac4dfc26e1055482517ab11",
+    "name": "Smoke House Deli",
+    "category": "Restaurants",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Balcony_of_Tara_Bhutanese_Restaurant_%282%29.jpg/960px-Balcony_of_Tara_Bhutanese_Restaurant_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-893c875ca3aec42c.jpg",
+      "bytes": 244141,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-893c875ca3aec42c.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac4dfc26e1055482517ab12",
+    "name": "Social",
+    "category": "Restaurants",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Balcony_of_Tara_Bhutanese_Restaurant.jpg/960px-Balcony_of_Tara_Bhutanese_Restaurant.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-bf0c66d77d347511.jpg",
+      "bytes": 251976,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-bf0c66d77d347511.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac4dfc26e1055482517ab13",
+    "name": "Olive Bar & Kitchen",
+    "category": "Restaurants",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Bowl_of_noodles_at_Kalandak_Rooftop%2C_Tibetan_Colony%2C_New_Aruna_Nagar%2C_Delhi_%282023%29_%282%29.jpg/960px-Bowl_of_noodles_at_Kalandak_Rooftop%2C_Tibetan_Colony%2C_New_Aruna_Nagar%2C_Delhi_%282023%29_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-0b8751cc017e6770.jpg",
+      "bytes": 112674,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-0b8751cc017e6770.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac4dfc26e1055482517ab14",
+    "name": "The Big Chill Cafe",
+    "category": "Restaurants",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Bobachee_Restaurant.jpg/960px-Bobachee_Restaurant.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-11e4c9b6543ae354.jpg",
+      "bytes": 163572,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-11e4c9b6543ae354.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac4dfc26e1055482517ab15",
+    "name": "Pind Balluchi",
+    "category": "Restaurants",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Bengali_dishes%2C_Gagan_Assam_Bengal_Restaurant_%2801%29.jpg/960px-Bengali_dishes%2C_Gagan_Assam_Bengal_Restaurant_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-ee529e4f8e2bc706.jpg",
+      "bytes": 186428,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-ee529e4f8e2bc706.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac4dfc26e1055482517ab16",
+    "name": "Lodi",
+    "category": "Restaurants",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Bowl_of_noodles_at_Kalandak_Rooftop%2C_Tibetan_Colony%2C_New_Aruna_Nagar%2C_Delhi_%282023%29.jpg/960px-Bowl_of_noodles_at_Kalandak_Rooftop%2C_Tibetan_Colony%2C_New_Aruna_Nagar%2C_Delhi_%282023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-52fd2f3542bf08c7.jpg",
+      "bytes": 102837,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-52fd2f3542bf08c7.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac4dfc26e1055482517ab17",
+    "name": "Andhra Bhavan Canteen",
+    "category": "Restaurants",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Burger%2C_french_fries%2C_and_fried_onions_in_Caffe_Tonino%2C_Connaught_Place%2C_Delhi%2C_India.jpg/960px-Burger%2C_french_fries%2C_and_fried_onions_in_Caffe_Tonino%2C_Connaught_Place%2C_Delhi%2C_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-ec67951a435d2559.jpg",
+      "bytes": 112991,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-ec67951a435d2559.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac4dfc26e1055482517ab18",
+    "name": "Gulati Restaurant",
+    "category": "Restaurants",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Cake_Cutting_%285297879266%29.jpg/960px-Cake_Cutting_%285297879266%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-fcc07d964c5e0369.jpg",
+      "bytes": 246066,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-fcc07d964c5e0369.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac4dfc26e1055482517ab1b",
+    "name": "Hyatt Regency Delhi",
+    "category": "Hotels",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Hyatt_Regency_Hotel_-_New_Delhi_%2849157036501%29.jpg/960px-Hyatt_Regency_Hotel_-_New_Delhi_%2849157036501%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-8ba25e11af7587f1.jpg",
+      "bytes": 132464,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-8ba25e11af7587f1.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60d9f6e1055482517df45",
+    "name": "Wooden Street - Kirti Nagar",
+    "category": "Home & Garden",
+    "coverImage": {
+      "old": "https://images.woodenstreet.de/image/data/store%20page/website-store-images-2026/Delhi/kirti-nagar/5.jpg",
+      "ok": true,
+      "reason": "not an image (application/octet-stream)",
+      "localPath": "uploads/listing-04868046ee9e8266.jpg",
+      "bytes": 317419,
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-04868046ee9e8266.jpg"
+    },
+    "gallery": [
+      {
+        "old": "https://images.woodenstreet.de/image/data/store%20page/website-store-images-2026/Delhi/kirti-nagar/5.jpg",
+        "ok": true,
+        "reason": "not an image (application/octet-stream)",
+        "localPath": "uploads/listing-04868046ee9e8266.jpg",
+        "bytes": 317419,
+        "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-04868046ee9e8266.jpg"
+      },
+      {
+        "old": "https://images.woodenstreet.de/image/data/store%20page/new/kirti%20nagar/new/11.jpg",
+        "ok": true,
+        "reason": "not an image (application/octet-stream)",
+        "localPath": "uploads/listing-2d88fbb3d8d646c7.jpg",
+        "bytes": 100605,
+        "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-2d88fbb3d8d646c7.jpg"
+      }
+    ],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60ddd6e1055482517e109",
+    "name": "Timothy Oulton (Tarun Vadehra Interiors)",
+    "category": "Home & Garden",
+    "coverImage": {
+      "old": "https://imgstaticcontent.lbb.in/lbbnew/wp-content/uploads/sites/1/2016/09/Timothy_Oulton_Living_Room_furniture_20__1.jpg",
+      "ok": true,
+      "localPath": "uploads/listing-11cfeadee267411b.jpg",
+      "bytes": 136617,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-11cfeadee267411b.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60ddd6e1055482517e140",
+    "name": "Rimadesio Showroom",
+    "category": "Home & Garden",
+    "coverImage": {
+      "old": "https://static.rimadesio.it/media/2018/09/rimadesio-showroom-new-dehli-04.jpg",
+      "ok": true,
+      "localPath": "uploads/listing-b1c70c0bcc934b1a.jpg",
+      "bytes": 85002,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-b1c70c0bcc934b1a.jpg"
+    },
+    "gallery": [
+      {
+        "old": "https://static.rimadesio.it/media/2018/09/3-1024x683.jpg",
+        "ok": true,
+        "localPath": "uploads/listing-f6f9b8f9f4eb6229.jpg",
+        "bytes": 100925,
+        "contentType": "image/jpeg",
+        "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-f6f9b8f9f4eb6229.jpg"
+      },
+      {
+        "old": "https://static.rimadesio.it/media/2018/09/4-1024x683.jpg",
+        "ok": true,
+        "localPath": "uploads/listing-5471dd31c1c512cd.jpg",
+        "bytes": 82850,
+        "contentType": "image/jpeg",
+        "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-5471dd31c1c512cd.jpg"
+      }
+    ],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60ddd6e1055482517e145",
+    "name": "Indian Mountaineering Foundation",
+    "category": "Travel & Active Life",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Rock_Climbing_Practice_On_Artificial_Rock_Wall_at_Indian_Mountaineering_Foundation%2CDelhi.jpg/960px-Rock_Climbing_Practice_On_Artificial_Rock_Wall_at_Indian_Mountaineering_Foundation%2CDelhi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-2e08d3a97e4f7dfd.jpg",
+      "bytes": 588802,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-2e08d3a97e4f7dfd.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60ddd6e1055482517e146",
+    "name": "Delhi Gymkhana Club",
+    "category": "Travel & Active Life",
+    "coverImage": {
+      "old": "https://delhigymkhana.org.in/wp-content/uploads/2022/03/about-gymkhana.jpg",
+      "ok": true,
+      "localPath": "uploads/listing-fb14fdd6bc9a208b.jpg",
+      "bytes": 214361,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-fb14fdd6bc9a208b.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60ddd6e1055482517e148",
+    "name": "Delhi Golf Club",
+    "category": "Travel & Active Life",
+    "coverImage": {
+      "old": "https://delhigolfclub.org/wp-content/uploads/2021/12/about-delhi-golf-course.webp",
+      "ok": true,
+      "localPath": "uploads/listing-f555a725f5349199.webp",
+      "bytes": 145030,
+      "contentType": "image/webp",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-f555a725f5349199.webp"
+    },
+    "gallery": [
+      {
+        "old": "https://delhigolfclub.org/wp-content/uploads/2022/01/hole4-1024x576.webp",
+        "ok": true,
+        "localPath": "uploads/listing-5512be2fe83ba842.webp",
+        "bytes": 171910,
+        "contentType": "image/webp",
+        "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-5512be2fe83ba842.webp"
+      }
+    ],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60de16e1055482517e152",
+    "name": "Adventure Island",
+    "category": "More Activities",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Adventure_Island%2C_Rohini_-_panoramio.jpg/960px-Adventure_Island%2C_Rohini_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-14abdd7175588173.jpg",
+      "bytes": 51425,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-14abdd7175588173.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60de16e1055482517e154",
+    "name": "Ice Skating Association Of India",
+    "category": "More Activities",
+    "coverImage": {
+      "old": "https://upload.wikimedia.org/wikipedia/en/3/3d/Ice_Skating_India_Logo.png",
+      "ok": true,
+      "localPath": "uploads/listing-4611bf4759e19a49.png",
+      "bytes": 81881,
+      "contentType": "image/png",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-4611bf4759e19a49.png"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60de16e1055482517e159",
+    "name": "Elite IAS Academy",
+    "category": "Education",
+    "coverImage": {
+      "old": "https://eliteias.in/wp-content/uploads/2025/05/cropped-eliteias-logo20.jpg",
+      "ok": true,
+      "localPath": "uploads/listing-7c300fd29d3f7e25.jpg",
+      "bytes": 20197,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-7c300fd29d3f7e25.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60de16e1055482517e15a",
+    "name": "Vajiram & Ravi",
+    "category": "Education",
+    "coverImage": {
+      "old": "https://vajiramandravi.com/_next/static/media/full_size_logo.35b80c22.svg",
+      "ok": true,
+      "reason": "not an image (image/svg+xml)",
+      "localPath": "uploads/listing-7130411d753c7f2c.png",
+      "bytes": 1355,
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-7130411d753c7f2c.png"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60de16e1055482517e15b",
+    "name": "Drishti IAS",
+    "category": "Education",
+    "coverImage": {
+      "old": "https://www.drishtiias.com/frontend/img/drishti_logo_new.png",
+      "ok": true,
+      "localPath": "uploads/listing-650dca5d6a171de6.png",
+      "bytes": 25368,
+      "contentType": "image/png",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-650dca5d6a171de6.png"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60de16e1055482517e15e",
+    "name": "FIITJEE",
+    "category": "Education",
+    "coverImage": {
+      "old": "https://upload.wikimedia.org/wikipedia/commons/b/b3/FIITJEE_Logo.svg",
+      "ok": false,
+      "reason": "HTTP 429"
+    },
+    "gallery": [],
+    "allImagesOk": false
+  },
+  {
+    "_id": "6ac60de16e1055482517e15f",
+    "name": "Aakash Institute",
+    "category": "Education",
+    "coverImage": {
+      "old": "https://aakash.ac.in/images/AakashLogo.webp",
+      "ok": true,
+      "localPath": "uploads/listing-d3c2c08de0292e25.webp",
+      "bytes": 39350,
+      "contentType": "image/webp",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-d3c2c08de0292e25.webp"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60de16e1055482517e161",
+    "name": "NIIT Ltd (Connaught Place)",
+    "category": "Education",
+    "coverImage": {
+      "old": "https://upload.wikimedia.org/wikipedia/commons/d/d2/NIIT_logo.svg",
+      "ok": true,
+      "reason": "not an image (image/svg+xml)",
+      "localPath": "uploads/listing-aab9d3f071e6561b.png",
+      "bytes": 21167,
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-aab9d3f071e6561b.png"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60de16e1055482517e164",
+    "name": "Goethe-Institut / Max Mueller Bhavan",
+    "category": "Education",
+    "coverImage": {
+      "old": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Logo_GoetheInstitut_2011.svg",
+      "ok": true,
+      "reason": "not an image (image/svg+xml)",
+      "localPath": "uploads/listing-e1f62af1960421bd.png",
+      "bytes": 46212,
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-e1f62af1960421bd.png"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60de16e1055482517e165",
+    "name": "British Council New Delhi",
+    "category": "Education",
+    "coverImage": {
+      "old": "https://upload.wikimedia.org/wikipedia/commons/c/c4/British_Council_logo_2020.svg",
+      "ok": true,
+      "reason": "not an image (image/svg+xml)",
+      "localPath": "uploads/listing-e76e9b6e38c74164.png",
+      "bytes": 11658,
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-e76e9b6e38c74164.png"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60de16e1055482517e166",
+    "name": "Alliance Française de Delhi",
+    "category": "Education",
+    "coverImage": {
+      "old": "https://upload.wikimedia.org/wikipedia/en/0/03/Alliancefrancaiselogo.png",
+      "ok": false,
+      "reason": "HTTP 429"
+    },
+    "gallery": [],
+    "allImagesOk": false
+  },
+  {
+    "_id": "6ac60de16e1055482517e169",
+    "name": "Made Easy (GATE Coaching)",
+    "category": "Education",
+    "coverImage": {
+      "old": "https://www.madeeasy.in/assets/images/MADE-EASY-NEW-LOGO.png",
+      "ok": true,
+      "localPath": "uploads/listing-e4e71a6b52e867e4.png",
+      "bytes": 5134,
+      "contentType": "image/png",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-e4e71a6b52e867e4.png"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60de16e1055482517e16a",
+    "name": "Vidyamandir Classes (Pitampura)",
+    "category": "Education",
+    "coverImage": {
+      "old": "https://vidyamandir.com/assets/images/logo/VMC-Logo.png",
+      "ok": true,
+      "localPath": "uploads/listing-8de7aa6d4d348076.png",
+      "bytes": 31207,
+      "contentType": "image/png",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-8de7aa6d4d348076.png"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60de16e1055482517e16e",
+    "name": "X Pins Down",
+    "category": "More Activities",
+    "coverImage": {
+      "old": "https://imgstaticcontent.lbb.in/lbbnew/wp-content/uploads/sites/1/2018/06/19162351/190618_Xpinsdown_011.jpg",
+      "ok": true,
+      "localPath": "uploads/listing-0675f2ad6b8abe96.jpg",
+      "bytes": 65427,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-0675f2ad6b8abe96.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60de16e1055482517e16f",
+    "name": "Ernst & Young (EY) Worldmark Aerocity",
+    "category": "Professional Services",
+    "coverImage": {
+      "old": "https://upload.wikimedia.org/wikipedia/commons/3/34/EY_logo_2019.svg",
+      "ok": true,
+      "reason": "not an image (image/svg+xml)",
+      "localPath": "uploads/listing-8a0315dfefc97957.png",
+      "bytes": 4777,
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-8a0315dfefc97957.png"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60de16e1055482517e173",
+    "name": "IndiaLaw LLP (Delhi Office)",
+    "category": "Professional Services",
+    "coverImage": {
+      "old": "https://www.indialaw.in/wp-content/uploads/IL.svg",
+      "ok": true,
+      "reason": "not an image (image/svg+xml)",
+      "localPath": "uploads/listing-b9088936164b85f4.png",
+      "bytes": 663,
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-b9088936164b85f4.png"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60de16e1055482517e177",
+    "name": "CP Kukreja Architects",
+    "category": "Professional Services",
+    "coverImage": {
+      "old": "https://www.cpkukreja.com/img/logow.png",
+      "ok": true,
+      "localPath": "uploads/listing-24f4c92ee3b12a21.png",
+      "bytes": 183103,
+      "contentType": "image/png",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-24f4c92ee3b12a21.png"
+    },
+    "gallery": [
+      {
+        "old": "https://www.cpkukreja.com/img/work/Yashobhoomi.jpg",
+        "ok": true,
+        "localPath": "uploads/listing-4f936bf65cb3dc70.jpg",
+        "bytes": 2533943,
+        "contentType": "image/jpeg",
+        "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-4f936bf65cb3dc70.jpg"
+      }
+    ],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60de16e1055482517e17a",
+    "name": "Leewayarch Private Limited",
+    "category": "Professional Services",
+    "coverImage": {
+      "old": "https://3.imimg.com/data3/HE/ES/MY-6377879/images-projects-residences-thum3-125x125.jpg",
+      "ok": true,
+      "localPath": "uploads/listing-f51c7230f595cc64.jpg",
+      "bytes": 2816,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-f51c7230f595cc64.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60de16e1055482517e17b",
+    "name": "Team Computers Pvt. Ltd.",
+    "category": "Professional Services",
+    "coverImage": {
+      "old": "https://teamcomputers.com/wp-content/uploads/2026/07/Team-computers-logo-white.png",
+      "ok": true,
+      "localPath": "uploads/listing-04d6b7072fbc03b2.png",
+      "bytes": 38896,
+      "contentType": "image/png",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-04d6b7072fbc03b2.png"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60de16e1055482517e17c",
+    "name": "WalkingTree Technologies (Dwarka)",
+    "category": "Professional Services",
+    "coverImage": {
+      "old": "https://walkingtree.tech/wp-content/uploads/2026/01/Walkingtree-1.png",
+      "ok": true,
+      "localPath": "uploads/listing-f433d748ef302556.png",
+      "bytes": 16608,
+      "contentType": "image/png",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-f433d748ef302556.png"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60de16e1055482517e17d",
+    "name": "Grant Thornton Bharat (Aerocity)",
+    "category": "Professional Services",
+    "coverImage": {
+      "old": "https://upload.wikimedia.org/wikipedia/en/thumb/f/f5/Grant_Thornton_International_logo.svg/250px-Grant_Thornton_International_logo.svg.png",
+      "ok": false,
+      "reason": "HTTP 429"
+    },
+    "gallery": [],
+    "allImagesOk": false
+  },
+  {
+    "_id": "6ac60de16e1055482517e17f",
+    "name": "ABC Consultants (Nehru Place)",
+    "category": "Professional Services",
+    "coverImage": {
+      "old": "https://www.abcconsultants.in/wp-content/uploads/2025/07/logo.png",
+      "ok": true,
+      "localPath": "uploads/listing-af4f9abaee6e0694.png",
+      "bytes": 6203,
+      "contentType": "image/png",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-af4f9abaee6e0694.png"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60de16e1055482517e184",
+    "name": "Sky Jumper Trampoline Park (Rohini)",
+    "category": "More Activities",
+    "coverImage": {
+      "old": "https://cdn.skyjumper.in/images/57656bc8-5089-4bc5-8dcd-eb158b3c9bbf-SkyJumper%20Logo%20A%20Happy%20Place%20to%20be.webp",
+      "ok": true,
+      "localPath": "uploads/listing-47b181055837287e.webp",
+      "bytes": 11030,
+      "contentType": "image/webp",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-47b181055837287e.webp"
+    },
+    "gallery": [
+      {
+        "old": "https://cdn.skyjumper.in/images/1a53bc45-ff17-4c0f-9664-e35c9f6ffd71-Indoor%20Amusement%20Park%20for%20Kids%20in%20Monsoon.webp",
+        "ok": true,
+        "reason": "not an image (application/octet-stream)",
+        "localPath": "uploads/listing-9a36e9bb16ffe9ae.webp",
+        "bytes": 286294,
+        "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-9a36e9bb16ffe9ae.webp"
+      }
+    ],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60de16e1055482517e185",
+    "name": "Armaans Event and Entertainment",
+    "category": "Event Planning & Services",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Chowry_Decoration.JPG/960px-Chowry_Decoration.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-31661531aca34674.jpg",
+      "bytes": 269692,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-31661531aca34674.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60de16e1055482517e186",
+    "name": "X-Plosiv Event & Promotions Pvt. Ltd.",
+    "category": "Event Planning & Services",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Dinning_tables.jpg/960px-Dinning_tables.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-eed938ecae8ab35e.jpg",
+      "bytes": 144240,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-eed938ecae8ab35e.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60de16e1055482517e187",
+    "name": "Allure Events and Weddings Pvt. Ltd.",
+    "category": "Event Planning & Services",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/EntryPassage_Lighting.jpg/960px-EntryPassage_Lighting.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-5d2fc7802b580721.jpg",
+      "bytes": 190772,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-5d2fc7802b580721.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60de16e1055482517e188",
+    "name": "Suraj Batra Associates",
+    "category": "Event Planning & Services",
+    "coverImage": {
+      "old": "https://2.imimg.com/data2/HE/JK/IMFCP-2808588/fashion-shows-125x125.png",
+      "ok": true,
+      "localPath": "uploads/listing-ec835f918940dbbf.png",
+      "bytes": 26868,
+      "contentType": "image/png",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-ec835f918940dbbf.png"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60de16e1055482517e189",
+    "name": "Wedding Mantras",
+    "category": "Event Planning & Services",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Hindu_Wedding_Pavillion_-_Fagu_2014-05-08_1646-1649_Compress.JPG/960px-Hindu_Wedding_Pavillion_-_Fagu_2014-05-08_1646-1649_Compress.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-b684827738e53f46.jpg",
+      "bytes": 154866,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-b684827738e53f46.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60de16e1055482517e18a",
+    "name": "Imperial Weddings",
+    "category": "Event Planning & Services",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Hindu_Wedding_Pavillion_-_Fagu_2014-05-08_1645.JPG/960px-Hindu_Wedding_Pavillion_-_Fagu_2014-05-08_1645.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-06726ef1f16e90fe.jpg",
+      "bytes": 207341,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-06726ef1f16e90fe.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60de16e1055482517e18b",
+    "name": "Ram Singh Catering",
+    "category": "Event Planning & Services",
+    "coverImage": {
+      "old": "https://3.imimg.com/data3/CG/ER/MY-12052608/ram-singh-catering-logo-90x90.png",
+      "ok": true,
+      "localPath": "uploads/listing-a55456c480638d64.png",
+      "bytes": 7766,
+      "contentType": "image/png",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-a55456c480638d64.png"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60de16e1055482517e18c",
+    "name": "Debnath Caterers",
+    "category": "Event Planning & Services",
+    "coverImage": {
+      "old": "https://3.imimg.com/data3/RL/NR/MY-8929065/events-catering-services-125x125.jpg",
+      "ok": true,
+      "localPath": "uploads/listing-8d276e62923cbcfc.jpg",
+      "bytes": 3860,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-8d276e62923cbcfc.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60de16e1055482517e18d",
+    "name": "Salt & Pepper Hospitality",
+    "category": "Event Planning & Services",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Mocktail_tables.jpg/960px-Mocktail_tables.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-0b83b8d11de1a20a.jpg",
+      "bytes": 193839,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-0b83b8d11de1a20a.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60de16e1055482517e18f",
+    "name": "The Game Palacio",
+    "category": "More Activities",
+    "coverImage": {
+      "old": "https://media.timeout.com/images/106347093/750/422/image.jpg",
+      "ok": true,
+      "localPath": "uploads/listing-c811132a7899d59d.jpg",
+      "bytes": 74216,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-c811132a7899d59d.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60de16e1055482517e190",
+    "name": "Variety Caterers",
+    "category": "Event Planning & Services",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Reception_Stage.jpg/960px-Reception_Stage.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-222741945f926deb.jpg",
+      "bytes": 209963,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-222741945f926deb.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60de16e1055482517e191",
+    "name": "Shreejee Decorators",
+    "category": "Event Planning & Services",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Wedding_in_India_%287707382358%29.jpg/960px-Wedding_in_India_%287707382358%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-0d755dced7effdb1.jpg",
+      "bytes": 134827,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-0d755dced7effdb1.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60de16e1055482517e192",
+    "name": "Inventif Events",
+    "category": "Event Planning & Services",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/%40My_sisters_wedding_pic3.jpg/960px-%40My_sisters_wedding_pic3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-dedda8a0837c378d.jpg",
+      "bytes": 193107,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-dedda8a0837c378d.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60de16e1055482517e194",
+    "name": "Hyve India",
+    "category": "Event Planning & Services",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/0143_Kanpur_-_Hochzeit_2006-02-07_23-05-56_%2810542375815%29.jpg/960px-0143_Kanpur_-_Hochzeit_2006-02-07_23-05-56_%2810542375815%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-329c37960f6804bb.jpg",
+      "bytes": 459209,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-329c37960f6804bb.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60de16e1055482517e195",
+    "name": "Maxposure Media Group India",
+    "category": "Event Planning & Services",
+    "coverImage": {
+      "old": "https://maxposuremedia.com/wp-content/uploads/2023/10/maxposure.png",
+      "ok": true,
+      "localPath": "uploads/listing-d2733967195742df.png",
+      "bytes": 5037,
+      "contentType": "image/png",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-d2733967195742df.png"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60de16e1055482517e196",
+    "name": "Being Posh Event Management",
+    "category": "Event Planning & Services",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/2008-03-23_a_Rajasthan_Wedding_at_Umaid_Bhawan_Palace.jpg/960px-2008-03-23_a_Rajasthan_Wedding_at_Umaid_Bhawan_Palace.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-568afb7eb76815b9.jpg",
+      "bytes": 259314,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-568afb7eb76815b9.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60de16e1055482517e197",
+    "name": "Ferns N Petals Events & Décor (Greater Kailash)",
+    "category": "Event Planning & Services",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/A_Bridegroom_dress_for_Indian_wedding.jpg/960px-A_Bridegroom_dress_for_Indian_wedding.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-a00483bb0fb68103.jpg",
+      "bytes": 219575,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-a00483bb0fb68103.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60de16e1055482517e198",
+    "name": "Raindrop EventCraft",
+    "category": "Event Planning & Services",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/A_bridegroom_getting_reading_for_his_wedding.jpg/960px-A_bridegroom_getting_reading_for_his_wedding.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-0ed6428a76f5e8ba.jpg",
+      "bytes": 91074,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-0ed6428a76f5e8ba.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60de16e1055482517e199",
+    "name": "Sethi Caterers",
+    "category": "Event Planning & Services",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/A_bridegroom_outfit_for_Indian_wedding.jpg/960px-A_bridegroom_outfit_for_Indian_wedding.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-5266d40b09599242.jpg",
+      "bytes": 267523,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-5266d40b09599242.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60de16e1055482517e19a",
+    "name": "72 Mad Street (Fun Zone)",
+    "category": "More Activities",
+    "coverImage": {
+      "old": "https://72madstreet.in/wp-content/uploads/2025/03/72MS_Web_1.png",
+      "ok": true,
+      "localPath": "uploads/listing-ab01891a8070d22e.png",
+      "bytes": 16129,
+      "contentType": "image/png",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-ab01891a8070d22e.png"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60deb6e1055482517e19d",
+    "name": "CSB Bank – Connaught Place Branch",
+    "category": "Financial Services",
+    "coverImage": {
+      "old": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/CSB_Bank_New_Logo-02.svg/250px-CSB_Bank_New_Logo-02.svg.png",
+      "ok": false,
+      "reason": "HTTP 429"
+    },
+    "gallery": [],
+    "allImagesOk": false
+  },
+  {
+    "_id": "6ac60deb6e1055482517e19e",
+    "name": "CSB Bank – Daryaganj Branch",
+    "category": "Financial Services",
+    "coverImage": {
+      "old": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/CSB_Bank_New_Logo-02.svg/250px-CSB_Bank_New_Logo-02.svg.png",
+      "ok": false,
+      "reason": "HTTP 429"
+    },
+    "gallery": [],
+    "allImagesOk": false
+  },
+  {
+    "_id": "6ac60deb6e1055482517e19f",
+    "name": "Shinhan Bank – South Extension Branch",
+    "category": "Financial Services",
+    "coverImage": {
+      "old": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Shinhan_Bank_Logo_%28ENG%29.svg/250px-Shinhan_Bank_Logo_%28ENG%29.svg.png",
+      "ok": false,
+      "reason": "HTTP 429"
+    },
+    "gallery": [],
+    "allImagesOk": false
+  },
+  {
+    "_id": "6ac60deb6e1055482517e1a0",
+    "name": "Syndicate Bank – Delhi South Block Branch",
+    "category": "Financial Services",
+    "coverImage": {
+      "old": "https://upload.wikimedia.org/wikipedia/en/9/9f/Canara_bank_logo.svg",
+      "ok": false,
+      "reason": "HTTP 429"
+    },
+    "gallery": [],
+    "allImagesOk": false
+  },
+  {
+    "_id": "6ac60deb6e1055482517e1a1",
+    "name": "Syndicate Bank – Mohan Co-operative Industrial Estate Branch",
+    "category": "Financial Services",
+    "coverImage": {
+      "old": "https://upload.wikimedia.org/wikipedia/en/9/9f/Canara_bank_logo.svg",
+      "ok": false,
+      "reason": "HTTP 429"
+    },
+    "gallery": [],
+    "allImagesOk": false
+  },
+  {
+    "_id": "6ac60deb6e1055482517e1a2",
+    "name": "Bajaj Allianz General Insurance – Nehru Place Office",
+    "category": "Financial Services",
+    "coverImage": {
+      "old": "https://www.bajajgeneralinsurance.com/content/dam/revampbagic/homepage/BGIL-logo.gif",
+      "ok": true,
+      "localPath": "uploads/listing-ba6aa4e7024dd28c.gif",
+      "bytes": 4985,
+      "contentType": "image/gif",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-ba6aa4e7024dd28c.gif"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60deb6e1055482517e1a3",
+    "name": "Bajaj Allianz General Insurance – Connaught Place Office",
+    "category": "Financial Services",
+    "coverImage": {
+      "old": "https://www.bajajgeneralinsurance.com/content/dam/revampbagic/homepage/BGIL-logo.gif",
+      "ok": true,
+      "localPath": "uploads/listing-ba6aa4e7024dd28c.gif",
+      "bytes": 4985,
+      "contentType": "image/gif",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-ba6aa4e7024dd28c.gif"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60deb6e1055482517e1a4",
+    "name": "TATA AIG General Insurance – New Friends Colony Office",
+    "category": "Financial Services",
+    "coverImage": {
+      "old": "https://upload.wikimedia.org/wikipedia/commons/0/03/TATA_AIG_logo.png",
+      "ok": true,
+      "localPath": "uploads/listing-5268c0a275ed6683.png",
+      "bytes": 4349,
+      "contentType": "image/png",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-5268c0a275ed6683.png"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60deb6e1055482517e1a5",
+    "name": "TATA AIG General Insurance – Kirti Nagar Office",
+    "category": "Financial Services",
+    "coverImage": {
+      "old": "https://upload.wikimedia.org/wikipedia/commons/0/03/TATA_AIG_logo.png",
+      "ok": true,
+      "localPath": "uploads/listing-5268c0a275ed6683.png",
+      "bytes": 4349,
+      "contentType": "image/png",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-5268c0a275ed6683.png"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60deb6e1055482517e1a6",
+    "name": "Birla Sun Life Insurance – Karol Bagh Office",
+    "category": "Financial Services",
+    "coverImage": {
+      "old": "https://lifeinsurance.adityabirlacapital.com/uploads/LOB_Logo_6808a9002e_50f7457db2.webp",
+      "ok": true,
+      "localPath": "uploads/listing-761179647ecaeb7e.webp",
+      "bytes": 7486,
+      "contentType": "image/webp",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-761179647ecaeb7e.webp"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60deb6e1055482517e1a8",
+    "name": "RR Finance – Connaught Place Branch",
+    "category": "Financial Services",
+    "coverImage": {
+      "old": "https://www.rrfinance.com/NewImage/logo.png",
+      "ok": true,
+      "localPath": "uploads/listing-314004bb477979b7.png",
+      "bytes": 150330,
+      "contentType": "image/png",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-314004bb477979b7.png"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60deb6e1055482517e1a9",
+    "name": "CSB Bank – Karol Bagh Branch",
+    "category": "Financial Services",
+    "coverImage": {
+      "old": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/CSB_Bank_New_Logo-02.svg/250px-CSB_Bank_New_Logo-02.svg.png",
+      "ok": false,
+      "reason": "HTTP 429"
+    },
+    "gallery": [],
+    "allImagesOk": false
+  },
+  {
+    "_id": "6ac60deb6e1055482517e1aa",
+    "name": "Akbar Travels",
+    "category": "Reservations",
+    "coverImage": {
+      "old": "https://dhiz4uvf5rpaq.cloudfront.net/in/V10/assets/svg/ATLogo.svg",
+      "ok": true,
+      "reason": "not an image (image/svg+xml)",
+      "localPath": "uploads/listing-dab9f1d128be483d.png",
+      "bytes": 46869,
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-dab9f1d128be483d.png"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60deb6e1055482517e1ad",
+    "name": "Lotus India Holidays",
+    "category": "Reservations",
+    "coverImage": {
+      "old": "https://lotusindiaholidays.com/wp-content/uploads/2024/02/logo-1_bb33a849fcbc690aa2337a00c08ddee2.png",
+      "ok": true,
+      "localPath": "uploads/listing-01a2d64f8d2bf9f4.png",
+      "bytes": 6460,
+      "contentType": "image/png",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-01a2d64f8d2bf9f4.png"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60deb6e1055482517e1ae",
+    "name": "K2 Events & Promotions",
+    "category": "Reservations",
+    "coverImage": {
+      "old": "https://3.imimg.com/data3/XB/VQ/MY-3080675/road-shows-in-shop-activity-500x500.jpg",
+      "ok": true,
+      "localPath": "uploads/listing-4d680b857c32d5a0.jpg",
+      "bytes": 36335,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-4d680b857c32d5a0.jpg"
+    },
+    "gallery": [
+      {
+        "old": "https://2.imimg.com/data2/DX/UH/MY-3080675/100_2315-500x500.jpg",
+        "ok": true,
+        "localPath": "uploads/listing-20fcd7c290f31aaa.jpg",
+        "bytes": 43131,
+        "contentType": "image/jpeg",
+        "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-20fcd7c290f31aaa.jpg"
+      }
+    ],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60deb6e1055482517e1b0",
+    "name": "DTTDC Central Reservation Office",
+    "category": "Reservations",
+    "coverImage": {
+      "old": "https://www.delhitourism.gov.in/images/logo.png",
+      "ok": true,
+      "localPath": "uploads/listing-af9b32c061efd5eb.png",
+      "bytes": 13701,
+      "contentType": "image/png",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-af9b32c061efd5eb.png"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60deb6e1055482517e1b2",
+    "name": "Ashok Travels & Tours (ITDC)",
+    "category": "Reservations",
+    "coverImage": {
+      "old": "https://itdc.co.in/wp-content/uploads/2026/07/ITDC-Logo-2.webp",
+      "ok": true,
+      "localPath": "uploads/listing-de8a1ac60a370faf.webp",
+      "bytes": 14748,
+      "contentType": "image/webp",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-de8a1ac60a370faf.webp"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60deb6e1055482517e1b3",
+    "name": "Adventurescape",
+    "category": "Reservations",
+    "coverImage": {
+      "old": "https://files.yappe.in/place/full/adventurescape-9890960.webp",
+      "ok": true,
+      "localPath": "uploads/listing-c76385a13b0bb9f8.webp",
+      "bytes": 152494,
+      "contentType": "image/webp",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-c76385a13b0bb9f8.webp"
+    },
+    "gallery": [
+      {
+        "old": "https://files.yappe.in/place/full/adventurescape-9890961.webp",
+        "ok": true,
+        "localPath": "uploads/listing-7c263e8017482660.webp",
+        "bytes": 148504,
+        "contentType": "image/webp",
+        "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-7c263e8017482660.webp"
+      },
+      {
+        "old": "https://files.yappe.in/place/full/adventurescape-9890962.webp",
+        "ok": true,
+        "localPath": "uploads/listing-501654c6a22ab091.webp",
+        "bytes": 85088,
+        "contentType": "image/webp",
+        "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-501654c6a22ab091.webp"
+      }
+    ],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60deb6e1055482517e1b4",
+    "name": "CSB Bank – Kamla Nagar Branch",
+    "category": "Financial Services",
+    "coverImage": {
+      "old": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/CSB_Bank_New_Logo-02.svg/250px-CSB_Bank_New_Logo-02.svg.png",
+      "ok": false,
+      "reason": "HTTP 429"
+    },
+    "gallery": [],
+    "allImagesOk": false
+  },
+  {
+    "_id": "6ac60deb6e1055482517e1b5",
+    "name": "Paras Holidays",
+    "category": "Reservations",
+    "coverImage": {
+      "old": "https://files.yappe.in/place/full/paras-holidays-9860643.webp",
+      "ok": true,
+      "localPath": "uploads/listing-ee64d125a2896827.webp",
+      "bytes": 73742,
+      "contentType": "image/webp",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-ee64d125a2896827.webp"
+    },
+    "gallery": [
+      {
+        "old": "https://files.yappe.in/place/full/paras-holidays-9860644.webp",
+        "ok": true,
+        "localPath": "uploads/listing-633a472bbcc6a1af.webp",
+        "bytes": 143666,
+        "contentType": "image/webp",
+        "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-633a472bbcc6a1af.webp"
+      },
+      {
+        "old": "https://files.yappe.in/place/full/paras-holidays-9860645.webp",
+        "ok": true,
+        "localPath": "uploads/listing-d0d2124a7dc4c6db.webp",
+        "bytes": 176770,
+        "contentType": "image/webp",
+        "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-d0d2124a7dc4c6db.webp"
+      }
+    ],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60deb6e1055482517e1b7",
+    "name": "Riya Travel & Tours (India) Pvt Ltd",
+    "category": "Reservations",
+    "coverImage": {
+      "old": "https://riya.travel/wp-content/themes/RiyaTravels/assets/images/riya-logo.png",
+      "ok": true,
+      "localPath": "uploads/listing-cd8670d99c4bd731.png",
+      "bytes": 3924,
+      "contentType": "image/png",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-cd8670d99c4bd731.png"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60deb6e1055482517e1b9",
+    "name": "IRCTC Tourism Agent Cell",
+    "category": "Reservations",
+    "coverImage": {
+      "old": "https://www.irctctourism.com/assets/img/tourism-logo.webp",
+      "ok": true,
+      "localPath": "uploads/listing-12c0bfee4e6d879d.webp",
+      "bytes": 3162,
+      "contentType": "image/webp",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-12c0bfee4e6d879d.webp"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60deb6e1055482517e1ba",
+    "name": "Swan Tours",
+    "category": "Reservations",
+    "coverImage": {
+      "old": "https://www.swantour.com/sites/default/files/new-logo.jpg",
+      "ok": true,
+      "localPath": "uploads/listing-2da6d7165a8eae98.jpg",
+      "bytes": 4513,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-2da6d7165a8eae98.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60deb6e1055482517e1bd",
+    "name": "National Gallery of Modern Art",
+    "category": "Arts & Entertainment",
+    "coverImage": {
+      "old": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Jaipur_House_Delhi.jpg/330px-Jaipur_House_Delhi.jpg",
+      "ok": false,
+      "reason": "HTTP 429"
+    },
+    "gallery": [],
+    "allImagesOk": false
+  },
+  {
+    "_id": "6ac60deb6e1055482517e1be",
+    "name": "Lalit Kala Akademi",
+    "category": "Arts & Entertainment",
+    "coverImage": {
+      "old": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Lalit_Kala_Akademi.jpg/250px-Lalit_Kala_Akademi.jpg",
+      "ok": false,
+      "reason": "HTTP 429"
+    },
+    "gallery": [],
+    "allImagesOk": false
+  },
+  {
+    "_id": "6ac60deb6e1055482517e1bf",
+    "name": "CSB Bank – Patel Nagar Branch",
+    "category": "Financial Services",
+    "coverImage": {
+      "old": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/CSB_Bank_New_Logo-02.svg/250px-CSB_Bank_New_Logo-02.svg.png",
+      "ok": false,
+      "reason": "HTTP 429"
+    },
+    "gallery": [],
+    "allImagesOk": false
+  },
+  {
+    "_id": "6ac60deb6e1055482517e1c0",
+    "name": "Triveni Kala Sangam",
+    "category": "Arts & Entertainment",
+    "coverImage": {
+      "old": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Triveni_Kala_Sangam%2C_New_Delhi.jpg/250px-Triveni_Kala_Sangam%2C_New_Delhi.jpg",
+      "ok": false,
+      "reason": "HTTP 429"
+    },
+    "gallery": [],
+    "allImagesOk": false
+  },
+  {
+    "_id": "6ac60deb6e1055482517e1c2",
+    "name": "Art Heritage",
+    "category": "Arts & Entertainment",
+    "coverImage": {
+      "old": "https://www.artheritagegallery.com/wp-content/uploads/2022/10/Art-Heritage-logo-main.png",
+      "ok": true,
+      "localPath": "uploads/listing-685a3bb574d4a315.png",
+      "bytes": 7586,
+      "contentType": "image/png",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-685a3bb574d4a315.png"
+    },
+    "gallery": [
+      {
+        "old": "https://www.artheritagegallery.com/wp-content/uploads/2026/08/Carousel-Image-Website-1.jpg",
+        "ok": true,
+        "localPath": "uploads/listing-6e67366bee2b64a5.jpg",
+        "bytes": 877318,
+        "contentType": "image/jpeg",
+        "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-6e67366bee2b64a5.jpg"
+      }
+    ],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60deb6e1055482517e1c3",
+    "name": "Creativity Art Gallery",
+    "category": "Arts & Entertainment",
+    "coverImage": {
+      "old": "https://files.yappe.in/place/full/creativity-art-gallery-4745105.webp",
+      "ok": true,
+      "localPath": "uploads/listing-5419f746c46132a9.webp",
+      "bytes": 53852,
+      "contentType": "image/webp",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-5419f746c46132a9.webp"
+    },
+    "gallery": [
+      {
+        "old": "https://files.yappe.in/place/full/creativity-art-gallery-4745106.webp",
+        "ok": true,
+        "localPath": "uploads/listing-301e14432c695632.webp",
+        "bytes": 68442,
+        "contentType": "image/webp",
+        "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-301e14432c695632.webp"
+      },
+      {
+        "old": "https://files.yappe.in/place/full/creativity-art-gallery-4745107.webp",
+        "ok": true,
+        "localPath": "uploads/listing-323a9a7ba429e74b.webp",
+        "bytes": 55596,
+        "contentType": "image/webp",
+        "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-323a9a7ba429e74b.webp"
+      }
+    ],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60deb6e1055482517e1c4",
+    "name": "Rang Art Gallery",
+    "category": "Arts & Entertainment",
+    "coverImage": {
+      "old": "https://files.yappe.in/place/full/rang-art-gallery-6022369.webp",
+      "ok": true,
+      "localPath": "uploads/listing-a0833a45bed1f134.webp",
+      "bytes": 173018,
+      "contentType": "image/webp",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-a0833a45bed1f134.webp"
+    },
+    "gallery": [
+      {
+        "old": "https://files.yappe.in/place/full/rang-art-gallery-6022370.webp",
+        "ok": true,
+        "localPath": "uploads/listing-542c40edc772ce5e.webp",
+        "bytes": 161100,
+        "contentType": "image/webp",
+        "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-542c40edc772ce5e.webp"
+      },
+      {
+        "old": "https://files.yappe.in/place/full/rang-art-gallery-6022375.webp",
+        "ok": true,
+        "localPath": "uploads/listing-69cff519c1669f1c.webp",
+        "bytes": 123396,
+        "contentType": "image/webp",
+        "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-69cff519c1669f1c.webp"
+      }
+    ],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60deb6e1055482517e1c5",
+    "name": "Art Centrix Space",
+    "category": "Arts & Entertainment",
+    "coverImage": {
+      "old": "https://files.yappe.in/place/full/art-centrix-space-4717574.webp",
+      "ok": true,
+      "localPath": "uploads/listing-4821b0495a0fbd6b.webp",
+      "bytes": 67118,
+      "contentType": "image/webp",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-4821b0495a0fbd6b.webp"
+    },
+    "gallery": [
+      {
+        "old": "https://files.yappe.in/place/full/art-centrix-space-4717576.webp",
+        "ok": true,
+        "localPath": "uploads/listing-9319951db45e8c59.webp",
+        "bytes": 102950,
+        "contentType": "image/webp",
+        "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-9319951db45e8c59.webp"
+      },
+      {
+        "old": "https://files.yappe.in/place/full/art-centrix-space-4717578.webp",
+        "ok": true,
+        "localPath": "uploads/listing-6d10ee1534af8c89.webp",
+        "bytes": 358328,
+        "contentType": "image/webp",
+        "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-6d10ee1534af8c89.webp"
+      }
+    ],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60deb6e1055482517e1c7",
+    "name": "Shri Ram Centre for Performing Arts",
+    "category": "Arts & Entertainment",
+    "coverImage": {
+      "old": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Shri_Ram_Centre_for_Art_and_Culture%2C_Delhi.JPG/250px-Shri_Ram_Centre_for_Art_and_Culture%2C_Delhi.JPG",
+      "ok": false,
+      "reason": "HTTP 429"
+    },
+    "gallery": [],
+    "allImagesOk": false
+  },
+  {
+    "_id": "6ac60deb6e1055482517e1c8",
+    "name": "Crafts Museum",
+    "category": "Arts & Entertainment",
+    "coverImage": {
+      "old": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/%E0%A4%B6%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%AA_%E0%A4%B8%E0%A4%82%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A4%B9%E0%A4%BE%E0%A4%B2%E0%A4%AF_%E0%A4%95%E0%A4%BE_%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B5%E0%A5%85%E0%A4%B6_%E0%A4%A6%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0.jpg/330px-%E0%A4%B6%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%AA_%E0%A4%B8%E0%A4%82%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A4%B9%E0%A4%BE%E0%A4%B2%E0%A4%AF_%E0%A4%95%E0%A4%BE_%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B5%E0%A5%85%E0%A4%B6_%E0%A4%A6%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0.jpg",
+      "ok": false,
+      "reason": "HTTP 429"
+    },
+    "gallery": [],
+    "allImagesOk": false
+  },
+  {
+    "_id": "6ac60deb6e1055482517e1c9",
+    "name": "Indira Gandhi Memorial Museum",
+    "category": "Arts & Entertainment",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Museum_at_Indira_Gandhi_Memorial_at_Delhi.jpg/960px-Museum_at_Indira_Gandhi_Memorial_at_Delhi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-48fdee4faaf12e0d.jpg",
+      "bytes": 83844,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-48fdee4faaf12e0d.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60deb6e1055482517e1ca",
+    "name": "CSB Bank – Model Town Branch",
+    "category": "Financial Services",
+    "coverImage": {
+      "old": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/CSB_Bank_New_Logo-02.svg/250px-CSB_Bank_New_Logo-02.svg.png",
+      "ok": false,
+      "reason": "HTTP 429"
+    },
+    "gallery": [],
+    "allImagesOk": false
+  },
+  {
+    "_id": "6ac60deb6e1055482517e1cb",
+    "name": "National Museum",
+    "category": "Arts & Entertainment",
+    "coverImage": {
+      "old": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/India_national_museum_01.jpg/330px-India_national_museum_01.jpg",
+      "ok": false,
+      "reason": "HTTP 429"
+    },
+    "gallery": [],
+    "allImagesOk": false
+  },
+  {
+    "_id": "6ac60deb6e1055482517e1cc",
+    "name": "National Philatelic Museum",
+    "category": "Arts & Entertainment",
+    "coverImage": {
+      "old": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/National_philatelic_Museum%2C_New_Delhi.jpg/250px-National_philatelic_Museum%2C_New_Delhi.jpg",
+      "ok": false,
+      "reason": "HTTP 429"
+    },
+    "gallery": [],
+    "allImagesOk": false
+  },
+  {
+    "_id": "6ac60deb6e1055482517e1cd",
+    "name": "Gandhi Smriti Museum",
+    "category": "Arts & Entertainment",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Gandhi_Smriti_Museum%2C_New_Delhi.jpg/960px-Gandhi_Smriti_Museum%2C_New_Delhi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-9afa7c80349aad7a.jpg",
+      "bytes": 225035,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-9afa7c80349aad7a.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60deb6e1055482517e1ce",
+    "name": "National Rail Museum",
+    "category": "Arts & Entertainment",
+    "coverImage": {
+      "old": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/National-Rail-Museum-Entr%C3%A9e.JPG/330px-National-Rail-Museum-Entr%C3%A9e.JPG",
+      "ok": false,
+      "reason": "HTTP 429"
+    },
+    "gallery": [],
+    "allImagesOk": false
+  },
+  {
+    "_id": "6ac60deb6e1055482517e1cf",
+    "name": "India Habitat Centre",
+    "category": "Arts & Entertainment",
+    "coverImage": {
+      "old": "https://indiahabitat.org/uploads/1688374099_e0097c6d9d7e51af4a0d.jpg",
+      "ok": true,
+      "localPath": "uploads/listing-9874f80b1f3c623b.jpg",
+      "bytes": 505301,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-9874f80b1f3c623b.jpg"
+    },
+    "gallery": [
+      {
+        "old": "https://indiahabitat.org/uploads/1690174090_87b0854f415073d490c9.jpg",
+        "ok": true,
+        "localPath": "uploads/listing-755541944bbe504a.jpg",
+        "bytes": 380520,
+        "contentType": "image/jpeg",
+        "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-755541944bbe504a.jpg"
+      },
+      {
+        "old": "https://indiahabitat.org/uploads/1686928977_1ec7e30e773b596d4d12.jpg",
+        "ok": true,
+        "localPath": "uploads/listing-669ce060433e4a43.jpg",
+        "bytes": 247293,
+        "contentType": "image/jpeg",
+        "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-669ce060433e4a43.jpg"
+      }
+    ],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60deb6e1055482517e1d0",
+    "name": "Shankar's International Dolls Museum",
+    "category": "Arts & Entertainment",
+    "coverImage": {
+      "old": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/ShankarsInternationalDollsMuseum.jpg/330px-ShankarsInternationalDollsMuseum.jpg",
+      "ok": false,
+      "reason": "HTTP 429"
+    },
+    "gallery": [],
+    "allImagesOk": false
+  },
+  {
+    "_id": "6ac60deb6e1055482517e1d1",
+    "name": "Sangeet Natak Akademi",
+    "category": "Arts & Entertainment",
+    "coverImage": {
+      "old": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Rabindra_Bhawan%2C_Delhi.jpg/250px-Rabindra_Bhawan%2C_Delhi.jpg",
+      "ok": false,
+      "reason": "HTTP 429"
+    },
+    "gallery": [],
+    "allImagesOk": false
+  },
+  {
+    "_id": "6ac60deb6e1055482517e1d2",
+    "name": "Ghalib Auditorium (Aiwan-e-Ghalib)",
+    "category": "Arts & Entertainment",
+    "coverImage": {
+      "old": "https://ghalib-institute.com/wp-content/uploads/2022/01/slider1.jpg",
+      "ok": true,
+      "localPath": "uploads/listing-040090f180817301.jpg",
+      "bytes": 171058,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-040090f180817301.jpg"
+    },
+    "gallery": [
+      {
+        "old": "https://ghalib-institute.com/wp-content/uploads/2022/01/IMG_4891-1024x683.jpg",
+        "ok": true,
+        "localPath": "uploads/listing-93966be2429561a6.jpg",
+        "bytes": 132540,
+        "contentType": "image/jpeg",
+        "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-93966be2429561a6.jpg"
+      }
+    ],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60deb6e1055482517e1d3",
+    "name": "Hotel Hari Piorko",
+    "category": "Hotels & Travel",
+    "coverImage": {
+      "old": "https://ak-d.tripcdn.com/images/0223o12000kxz4hay1B31_R_960_660_R5_D.jpg",
+      "ok": true,
+      "localPath": "uploads/listing-9f44668855737ca5.jpg",
+      "bytes": 89014,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-9f44668855737ca5.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60deb6e1055482517e1d5",
+    "name": "HDFC Bank – Janpath Branch",
+    "category": "Financial Services",
+    "coverImage": {
+      "old": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/HDFC_Bank_Logo.svg/250px-HDFC_Bank_Logo.svg.png",
+      "ok": true,
+      "localPath": "uploads/listing-24b9ab8baecc6b5d.png",
+      "bytes": 2348,
+      "contentType": "image/png",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-24b9ab8baecc6b5d.png"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60deb6e1055482517e1d6",
+    "name": "The Pearl Hotel",
+    "category": "Hotels & Travel",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Hotel_Near_by_and_Greenery.jpg/960px-Hotel_Near_by_and_Greenery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-5a3202c15ee0d266.jpg",
+      "bytes": 139507,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-5a3202c15ee0d266.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60deb6e1055482517e1da",
+    "name": "Incredible Home Stay",
+    "category": "Hotels & Travel",
+    "coverImage": {
+      "old": "https://incrediblehomes.in/wp-content/uploads/2024/07/Incredible-Homes-Final.png",
+      "ok": true,
+      "localPath": "uploads/listing-9e2383eb974f9dd8.png",
+      "bytes": 80063,
+      "contentType": "image/png",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-9e2383eb974f9dd8.png"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60deb6e1055482517e1dc",
+    "name": "Hotel Kingston Park Karol Bagh",
+    "category": "Hotels & Travel",
+    "coverImage": {
+      "old": "https://hotelkingstonpark.com/wp-content/uploads/2019/08/s3.jpg",
+      "ok": true,
+      "localPath": "uploads/listing-9616004cd65c7d92.jpg",
+      "bytes": 216369,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-9616004cd65c7d92.jpg"
+    },
+    "gallery": [
+      {
+        "old": "https://hotelkingstonpark.com/wp-content/uploads/2019/08/s3.jpg",
+        "ok": true,
+        "localPath": "uploads/listing-9616004cd65c7d92.jpg",
+        "bytes": 216369,
+        "contentType": "image/jpeg",
+        "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-9616004cd65c7d92.jpg"
+      },
+      {
+        "old": "https://hotelkingstonpark.com/wp-content/uploads/2019/08/s1.jpg",
+        "ok": true,
+        "localPath": "uploads/listing-9dc3fb81d2855f7a.jpg",
+        "bytes": 196222,
+        "contentType": "image/jpeg",
+        "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-9dc3fb81d2855f7a.jpg"
+      },
+      {
+        "old": "https://hotelkingstonpark.com/wp-content/uploads/2019/08/s2.jpg",
+        "ok": true,
+        "localPath": "uploads/listing-1c71f46462fd773e.jpg",
+        "bytes": 218048,
+        "contentType": "image/jpeg",
+        "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-1c71f46462fd773e.jpg"
+      }
+    ],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60deb6e1055482517e1de",
+    "name": "Grand Central Delhi",
+    "category": "Hotels & Travel",
+    "coverImage": {
+      "old": "https://hotelgrandcentral.in/wp-content/uploads/2026/01/Hotel-Grand-Central-CUP-DORI.png",
+      "ok": true,
+      "localPath": "uploads/listing-1ac6343d0abda6f2.png",
+      "bytes": 286958,
+      "contentType": "image/png",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-1ac6343d0abda6f2.png"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60deb6e1055482517e1e0",
+    "name": "HDFC Bank – East of Kailash II Branch",
+    "category": "Financial Services",
+    "coverImage": {
+      "old": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/HDFC_Bank_Logo.svg/250px-HDFC_Bank_Logo.svg.png",
+      "ok": true,
+      "localPath": "uploads/listing-24b9ab8baecc6b5d.png",
+      "bytes": 2348,
+      "contentType": "image/png",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-24b9ab8baecc6b5d.png"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60deb6e1055482517e1e2",
+    "name": "Hotel The Class",
+    "category": "Hotels & Travel",
+    "coverImage": {
+      "old": "/assets/listing-photos/hotel-the-class.webp",
+      "ok": false,
+      "localPath": "/assets/listing-photos/hotel-the-class.webp",
+      "reason": "known-broken own-server path (confirmed 404 earlier)"
+    },
+    "gallery": [],
+    "allImagesOk": false
+  },
+  {
+    "_id": "6ac60deb6e1055482517e1e5",
+    "name": "Hotel Festival Mahipalpur at Delhi Airport",
+    "category": "Hotels & Travel",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Regency_Suite_King_-_Bedroom.jpg/960px-Regency_Suite_King_-_Bedroom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-1717876a2e19886a.jpg",
+      "bytes": 107345,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-1717876a2e19886a.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60deb6e1055482517e1e9",
+    "name": "State Bank of India – New Friends Colony Branch",
+    "category": "Financial Services",
+    "coverImage": {
+      "old": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/State_Bank_of_India.svg/250px-State_Bank_of_India.svg.png",
+      "ok": true,
+      "localPath": "uploads/listing-371edc1c47b8d04b.png",
+      "bytes": 6059,
+      "contentType": "image/png",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-371edc1c47b8d04b.png"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60deb6e1055482517e1ea",
+    "name": "State Bank of India – Friends Colony East Branch",
+    "category": "Financial Services",
+    "coverImage": {
+      "old": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/State_Bank_of_India.svg/250px-State_Bank_of_India.svg.png",
+      "ok": true,
+      "localPath": "uploads/listing-371edc1c47b8d04b.png",
+      "bytes": 6059,
+      "contentType": "image/png",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-371edc1c47b8d04b.png"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60dee6e1055482517e1ee",
+    "name": "Agarwal Packers and Movers Ltd",
+    "category": "Local Services Mix",
+    "coverImage": {
+      "old": "https://www.agarwalpackers.com/images/agarwal-packers-and-movers-office-relocation.webp",
+      "ok": true,
+      "localPath": "uploads/listing-7e9ca95a0c6d0125.webp",
+      "bytes": 32628,
+      "contentType": "image/webp",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-7e9ca95a0c6d0125.webp"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60dee6e1055482517e1f6",
+    "name": "DTDC Courier - Vasant Kunj",
+    "category": "Local Services Mix",
+    "coverImage": {
+      "old": "https://upload.wikimedia.org/wikipedia/commons/7/75/DTDC_logo.png",
+      "ok": false,
+      "reason": "HTTP 429"
+    },
+    "gallery": [],
+    "allImagesOk": false
+  },
+  {
+    "_id": "6ac60dee6e1055482517e1f7",
+    "name": "Blue Dart Express - Jasola",
+    "category": "Local Services Mix",
+    "coverImage": {
+      "old": "https://upload.wikimedia.org/wikipedia/en/2/22/Blue_dart_logo.svg",
+      "ok": false,
+      "reason": "HTTP 429"
+    },
+    "gallery": [],
+    "allImagesOk": false
+  },
+  {
+    "_id": "6ac60dee6e1055482517e1fa",
+    "name": "Ujjawal Packers and Movers",
+    "category": "Local Services Mix",
+    "coverImage": {
+      "old": "https://www.ujjawalpackers.in/images/ujjawal-packers-and-movers-logo.png",
+      "ok": true,
+      "localPath": "uploads/listing-f2b556a9f26a4b17.png",
+      "bytes": 50161,
+      "contentType": "image/png",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-f2b556a9f26a4b17.png"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60dee6e1055482517e1fb",
+    "name": "NDTV",
+    "category": "Mass Media",
+    "coverImage": {
+      "old": "https://upload.wikimedia.org/wikipedia/commons/c/c5/NDTV_logo.svg",
+      "ok": true,
+      "reason": "HTTP 429",
+      "localPath": "uploads/listing-11017fc2514bcf4a.png",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-11017fc2514bcf4a.png"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60dee6e1055482517e1fc",
+    "name": "Hindustan Times (HT Media)",
+    "category": "Mass Media",
+    "coverImage": {
+      "old": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Hindustan_Times_logo.svg",
+      "ok": true,
+      "reason": "HTTP 429",
+      "localPath": "uploads/listing-f0cde84ed689db6d.png",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-f0cde84ed689db6d.png"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60dee6e1055482517e1fd",
+    "name": "The Indian Express",
+    "category": "Mass Media",
+    "coverImage": {
+      "old": "https://upload.wikimedia.org/wikipedia/commons/2/24/The_Indian_Express_logo.svg",
+      "ok": false,
+      "reason": "HTTP 429"
+    },
+    "gallery": [],
+    "allImagesOk": false
+  },
+  {
+    "_id": "6ac60dee6e1055482517e1fe",
+    "name": "The Times of India",
+    "category": "Mass Media",
+    "coverImage": {
+      "old": "https://upload.wikimedia.org/wikipedia/commons/7/7a/The_times_of_india.svg",
+      "ok": true,
+      "reason": "not an image (image/svg+xml)",
+      "localPath": "uploads/listing-a2abfb2116e0db9f.png",
+      "bytes": 16830,
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-a2abfb2116e0db9f.png"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60dee6e1055482517e1ff",
+    "name": "Dainik Jagran",
+    "category": "Mass Media",
+    "coverImage": {
+      "old": "https://upload.wikimedia.org/wikipedia/en/9/9a/Dainik_Jagran_logo.png",
+      "ok": true,
+      "localPath": "uploads/listing-ba3760f15208ccd9.png",
+      "bytes": 6593,
+      "contentType": "image/png",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-ba3760f15208ccd9.png"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60dee6e1055482517e200",
+    "name": "National Herald",
+    "category": "Mass Media",
+    "coverImage": {
+      "old": "https://upload.wikimedia.org/wikipedia/commons/5/54/National_Herald_India_logo.svg",
+      "ok": true,
+      "reason": "HTTP 429",
+      "localPath": "uploads/listing-c21bdf2cd4a2c4a6.png",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-c21bdf2cd4a2c4a6.png"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60dee6e1055482517e201",
+    "name": "Press Trust of India (PTI)",
+    "category": "Mass Media",
+    "coverImage": {
+      "old": "https://upload.wikimedia.org/wikipedia/en/5/5c/Press_Trust_of_India_logo.svg",
+      "ok": true,
+      "reason": "HTTP 429",
+      "localPath": "uploads/listing-3808e0b030c6a497.png",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-3808e0b030c6a497.png"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60dee6e1055482517e202",
+    "name": "Asian News International (ANI)",
+    "category": "Mass Media",
+    "coverImage": {
+      "old": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Logo_Asian_News_International.svg",
+      "ok": true,
+      "reason": "HTTP 429",
+      "localPath": "uploads/listing-2f88dcc55f641a5e.png",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-2f88dcc55f641a5e.png"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60dee6e1055482517e203",
+    "name": "Doordarshan (Prasar Bharati)",
+    "category": "Mass Media",
+    "coverImage": {
+      "old": "https://upload.wikimedia.org/wikipedia/en/d/d5/DD_Logo.svg",
+      "ok": true,
+      "reason": "HTTP 429",
+      "localPath": "uploads/listing-bbd22b878532ee1e.png",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-bbd22b878532ee1e.png"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60dee6e1055482517e204",
+    "name": "All India Radio (Akashvani Bhawan)",
+    "category": "Mass Media",
+    "coverImage": {
+      "old": "https://upload.wikimedia.org/wikipedia/en/7/7b/Akhashvani_logo.png",
+      "ok": true,
+      "localPath": "uploads/listing-37e6657755cb20dc.png",
+      "bytes": 20760,
+      "contentType": "image/png",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-37e6657755cb20dc.png"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60dee6e1055482517e205",
+    "name": "Professional Packers and Movers",
+    "category": "Local Services Mix",
+    "coverImage": {
+      "old": "https://www.professionalpackersindia.com/assets/images/logo.png",
+      "ok": true,
+      "localPath": "uploads/listing-8a1bbcdd5397403b.png",
+      "bytes": 16649,
+      "contentType": "image/png",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-8a1bbcdd5397403b.png"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60dee6e1055482517e206",
+    "name": "The Statesman - Delhi Office",
+    "category": "Mass Media",
+    "coverImage": {
+      "old": "https://upload.wikimedia.org/wikipedia/commons/3/3c/TheStatesman.svg",
+      "ok": true,
+      "reason": "not an image (image/svg+xml)",
+      "localPath": "uploads/listing-8e8682e697c8de12.png",
+      "bytes": 41175,
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-8e8682e697c8de12.png"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60dee6e1055482517e207",
+    "name": "The Tribune - Delhi Office",
+    "category": "Mass Media",
+    "coverImage": {
+      "old": "https://upload.wikimedia.org/wikipedia/commons/0/02/The_Tribune_logo.jpg",
+      "ok": true,
+      "reason": "HTTP 429",
+      "localPath": "uploads/listing-f5d9bb087845ea00.jpg",
+      "bytes": 7217,
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-f5d9bb087845ea00.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60dee6e1055482517e20b",
+    "name": "Adfactors PR - Delhi Office",
+    "category": "Mass Media",
+    "coverImage": {
+      "old": "https://www.adfactorspr.com/hubfs/20240807AdfactorsApprovedID_SkColbrandlineH-svg.svg",
+      "ok": true,
+      "reason": "not an image (image/svg+xml)",
+      "localPath": "uploads/listing-410e98200597ae8e.png",
+      "bytes": 30762,
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-410e98200597ae8e.png"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60dee6e1055482517e20d",
+    "name": "Kitty Su",
+    "category": "All Nightlife",
+    "coverImage": {
+      "old": "https://imgmedia.lbb.in/media/2022/08/62fb2d3693483b5d44097ba0_1660628278751.jpg",
+      "ok": true,
+      "localPath": "uploads/listing-485e3a9ddf3fdbc4.jpg",
+      "bytes": 59379,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-485e3a9ddf3fdbc4.jpg"
+    },
+    "gallery": [
+      {
+        "old": "https://imgstaticcontent.lbb.in/lbbnew/wp-content/uploads/sites/1/2018/05/07124445/70418_KittySu_01.jpg",
+        "ok": true,
+        "localPath": "uploads/listing-dd6bdcac4a005010.jpg",
+        "bytes": 78743,
+        "contentType": "image/jpeg",
+        "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-dd6bdcac4a005010.jpg"
+      }
+    ],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60dee6e1055482517e20e",
+    "name": "Privee",
+    "category": "All Nightlife",
+    "coverImage": {
+      "old": "https://www.delhitourism.gov.in/dt/entertainment_%26_fun/images/privee.jpg",
+      "ok": true,
+      "localPath": "uploads/listing-1b0c4e264090a9f6.jpg",
+      "bytes": 490691,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-1b0c4e264090a9f6.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60dee6e1055482517e20f",
+    "name": "Toy Room Delhi",
+    "category": "All Nightlife",
+    "coverImage": {
+      "old": "https://imgmediagumlet.lbb.in/media/2018/12/5c135bf38dd9803ef1a2be14_1544772595465.jpg",
+      "ok": false,
+      "reason": "fetch failed"
+    },
+    "gallery": [
+      {
+        "old": "https://imgmediagumlet.lbb.in/media/2018/12/5c135bf38dd9803ef1a2be14_1544772595465.jpg",
+        "ok": false,
+        "reason": "fetch failed"
+      },
+      {
+        "old": "https://imgmediagumlet.lbb.in/media/2018/12/5c135bf5d5c4ad735fd04fa0_1544772597453.jpg",
+        "ok": false,
+        "reason": "fetch failed"
+      }
+    ],
+    "allImagesOk": false
+  },
+  {
+    "_id": "6ac60dee6e1055482517e211",
+    "name": "Lair",
+    "category": "All Nightlife",
+    "coverImage": {
+      "old": "https://files.yappe.in/place/full/lair-3239981.webp",
+      "ok": true,
+      "localPath": "uploads/listing-57dec1234ef64822.webp",
+      "bytes": 124178,
+      "contentType": "image/webp",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-57dec1234ef64822.webp"
+    },
+    "gallery": [
+      {
+        "old": "https://files.yappe.in/place/full/lair-3239982.webp",
+        "ok": true,
+        "localPath": "uploads/listing-20050cafb5a4bf01.webp",
+        "bytes": 55734,
+        "contentType": "image/webp",
+        "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-20050cafb5a4bf01.webp"
+      },
+      {
+        "old": "https://files.yappe.in/place/full/lair-3239983.webp",
+        "ok": true,
+        "localPath": "uploads/listing-cc3e36bd38403c20.webp",
+        "bytes": 56252,
+        "contentType": "image/webp",
+        "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-cc3e36bd38403c20.webp"
+      }
+    ],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60dee6e1055482517e212",
+    "name": "Sidecar",
+    "category": "All Nightlife",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Yangdup_Lama_in_his_new_bar_Sidecar%2C_Delhi.jpg/960px-Yangdup_Lama_in_his_new_bar_Sidecar%2C_Delhi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-55c9debc934cf59c.jpg",
+      "bytes": 172211,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-55c9debc934cf59c.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60dee6e1055482517e216",
+    "name": "Hard Rock Cafe",
+    "category": "All Nightlife",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Hard_Rock_Cafe%2C_New_Delhi.jpg/960px-Hard_Rock_Cafe%2C_New_Delhi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-4f719a48b6f5272e.jpg",
+      "bytes": 209358,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-4f719a48b6f5272e.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60dee6e1055482517e218",
+    "name": "Lord of the Drinks",
+    "category": "All Nightlife",
+    "coverImage": {
+      "old": "https://www.delhitourism.gov.in/dt/entertainment_%26_fun/images/lord_of_the_drinks.jpg",
+      "ok": true,
+      "localPath": "uploads/listing-a0b3c302116cce83.jpg",
+      "bytes": 532854,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-a0b3c302116cce83.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60dee6e1055482517e227",
+    "name": "Vetic Pet Clinic - Pitampura",
+    "category": "All Pets",
+    "coverImage": {
+      "old": "https://vetic-img.s3.ap-south-1.amazonaws.com/quick_commerce//misc/Pitampuranew+Faced+-+684X308.webp",
+      "ok": true,
+      "localPath": "uploads/listing-30174e6fe294dc07.webp",
+      "bytes": 25556,
+      "contentType": "image/webp",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-30174e6fe294dc07.webp"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60dee6e1055482517e22b",
+    "name": "Heads Up For Tails - Janakpuri",
+    "category": "All Pets",
+    "coverImage": {
+      "old": "https://lh3.googleusercontent.com/V8mxUtcdrhtN2-iQ-pYubLcx20d2HgAZ1hKbWD7PHsKWowrsRAGCKN3zee8nMWTYlG0SrC_zMLUdne0owA=s0",
+      "ok": true,
+      "localPath": "uploads/listing-a89fcbdf00f7d2e2.jpg",
+      "bytes": 163910,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-a89fcbdf00f7d2e2.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60dee6e1055482517e231",
+    "name": "DhobiLite",
+    "category": "Local Services Mix",
+    "coverImage": {
+      "old": "https://www.dhobilite.com/images-v2/logo.webp",
+      "ok": true,
+      "localPath": "uploads/listing-a7ec7dce0dc3da71.webp",
+      "bytes": 7374,
+      "contentType": "image/webp",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-a7ec7dce0dc3da71.webp"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60df06e1055482517e23f",
+    "name": "Lok Nayak Jai Prakash Narayan Hospital (LNJP Hospital)",
+    "category": "Public Services & Government",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Lok_Nayak_Hospital_in_New_Delhi_06.jpg/500px-Lok_Nayak_Hospital_in_New_Delhi_06.jpg",
+      "ok": true,
+      "localPath": "uploads/listing-05c22b2638bbdef3.jpg",
+      "bytes": 58069,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-05c22b2638bbdef3.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60df06e1055482517e25b",
+    "name": "Gurudwara Sis Ganj Sahib",
+    "category": "Religious Organizations",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Sisganj_GUrudwara_in_Old_Delhi.jpg4.jpg/960px-Sisganj_GUrudwara_in_Old_Delhi.jpg4.jpg",
+      "ok": true,
+      "localPath": "uploads/listing-8e2b6adf66ca8342.jpg",
+      "bytes": 202524,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-8e2b6adf66ca8342.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60df06e1055482517e25c",
+    "name": "Gurudwara Bangla Sahib",
+    "category": "Religious Organizations",
+    "coverImage": {
+      "old": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Front_view_of_Gurudwara_Bangla_Sahib%2C_Delhi.jpg/250px-Front_view_of_Gurudwara_Bangla_Sahib%2C_Delhi.jpg",
+      "ok": false,
+      "reason": "HTTP 429"
+    },
+    "gallery": [
+      {
+        "old": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Night_view_of_Gurdwara_Bangla_Sahib_and_the_Sarovar.jpg/120px-Night_view_of_Gurdwara_Bangla_Sahib_and_the_Sarovar.jpg",
+        "ok": false,
+        "reason": "HTTP 429"
+      }
+    ],
+    "allImagesOk": false
+  },
+  {
+    "_id": "6ac60df06e1055482517e25d",
+    "name": "Jama Masjid",
+    "category": "Religious Organizations",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Jama_Masjid_-_In_the_Noon.jpg/250px-Jama_Masjid_-_In_the_Noon.jpg",
+      "ok": true,
+      "localPath": "uploads/listing-e2bbf33db8918e9c.jpg",
+      "bytes": 17260,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-e2bbf33db8918e9c.jpg"
+    },
+    "gallery": [
+      {
+        "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Old_Delhi_market%2C_Jama_Masjid.jpg/250px-Old_Delhi_market%2C_Jama_Masjid.jpg",
+        "ok": true,
+        "localPath": "uploads/listing-22aaed38be7a564e.jpg",
+        "bytes": 17931,
+        "contentType": "image/jpeg",
+        "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-22aaed38be7a564e.jpg"
+      }
+    ],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60df06e1055482517e25e",
+    "name": "Fatehpuri Masjid",
+    "category": "Religious Organizations",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Fatehpuri_Masjid_in_Delhi_19.jpg/500px-Fatehpuri_Masjid_in_Delhi_19.jpg",
+      "ok": true,
+      "localPath": "uploads/listing-24b3cc8b5f58673d.jpg",
+      "bytes": 62746,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-24b3cc8b5f58673d.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60df06e1055482517e25f",
+    "name": "Lotus Temple (Baha'i House of Worship)",
+    "category": "Religious Organizations",
+    "coverImage": {
+      "old": "https://commons.wikimedia.org/wiki/Special:FilePath/LotusDelhi.jpg",
+      "ok": true,
+      "localPath": "uploads/listing-8aada2e9eeb43328.jpg",
+      "bytes": 377866,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-8aada2e9eeb43328.jpg"
+    },
+    "gallery": [
+      {
+        "old": "https://commons.wikimedia.org/wiki/Special:FilePath/Interior_of_Lotus_temple.jpg",
+        "ok": false,
+        "reason": "HTTP 429"
+      }
+    ],
+    "allImagesOk": false
+  },
+  {
+    "_id": "6ac60df06e1055482517e260",
+    "name": "Chhatarpur Mandir (Shri Adya Katyayani Shaktipeeth)",
+    "category": "Religious Organizations",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Chattarpur_Temple.jpg/250px-Chattarpur_Temple.jpg",
+      "ok": true,
+      "localPath": "uploads/listing-599f3acd9ec0d3b1.jpg",
+      "bytes": 17671,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-599f3acd9ec0d3b1.jpg"
+    },
+    "gallery": [
+      {
+        "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/The_main_courtyard_of_Chhatarpur_Temple%2C_Delhi.jpg/250px-The_main_courtyard_of_Chhatarpur_Temple%2C_Delhi.jpg",
+        "ok": true,
+        "localPath": "uploads/listing-8bb3da9131c75760.jpg",
+        "bytes": 34046,
+        "contentType": "image/jpeg",
+        "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-8bb3da9131c75760.jpg"
+      }
+    ],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60df06e1055482517e261",
+    "name": "Kalkaji Mandir",
+    "category": "Religious Organizations",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Kalkaji-shrine.jpg/250px-Kalkaji-shrine.jpg",
+      "ok": true,
+      "localPath": "uploads/listing-17c3e79990fd71f6.jpg",
+      "bytes": 19050,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-17c3e79990fd71f6.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60df06e1055482517e262",
+    "name": "Sacred Heart Cathedral",
+    "category": "Religious Organizations",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Sacred_Heart_Cathedral_in_New_Delhi_03-2016.jpg/960px-Sacred_Heart_Cathedral_in_New_Delhi_03-2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-921cc081a0a05836.jpg",
+      "bytes": 391837,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-921cc081a0a05836.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60df06e1055482517e263",
+    "name": "St James' Church",
+    "category": "Religious Organizations",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/St._James%27_Church%2C_Delhi_11.jpg/960px-St._James%27_Church%2C_Delhi_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-d508ecdd9097e0da.jpg",
+      "bytes": 514035,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-d508ecdd9097e0da.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60df06e1055482517e264",
+    "name": "ISKCON Temple (Sri Sri Radha Parthasarathi Mandir)",
+    "category": "Religious Organizations",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Iskcon_Delhi_Temple.jpg/960px-Iskcon_Delhi_Temple.jpg",
+      "ok": true,
+      "localPath": "uploads/listing-51f490d26d51454c.jpg",
+      "bytes": 129228,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-51f490d26d51454c.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60df06e1055482517e266",
+    "name": "Sai Baba Temple, Lodhi Road",
+    "category": "Religious Organizations",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/1996_-230-13A_New_Delhi_Hindu_Temple_%28Birla%29_%282234207676%29.jpg/960px-1996_-230-13A_New_Delhi_Hindu_Temple_%28Birla%29_%282234207676%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-8845189a489dab71.jpg",
+      "bytes": 214577,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-8845189a489dab71.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60df06e1055482517e267",
+    "name": "Akshardham Temple (Swaminarayan Akshardham)",
+    "category": "Religious Organizations",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/New_Delhi_Temple.jpg/250px-New_Delhi_Temple.jpg",
+      "ok": true,
+      "localPath": "uploads/listing-e8c3c36d327ce994.jpg",
+      "bytes": 16197,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-e8c3c36d327ce994.jpg"
+    },
+    "gallery": [
+      {
+        "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Akshardham_Dome.jpg/250px-Akshardham_Dome.jpg",
+        "ok": true,
+        "localPath": "uploads/listing-810fac3e7807572b.jpg",
+        "bytes": 21041,
+        "contentType": "image/jpeg",
+        "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-810fac3e7807572b.jpg"
+      },
+      {
+        "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Akshardham_fountain.jpg/250px-Akshardham_fountain.jpg",
+        "ok": true,
+        "localPath": "uploads/listing-676970e918e8cb8b.jpg",
+        "bytes": 10780,
+        "contentType": "image/jpeg",
+        "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-676970e918e8cb8b.jpg"
+      }
+    ],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60df06e1055482517e268",
+    "name": "Lakshmi Narayan Mandir (Birla Mandir)",
+    "category": "Religious Organizations",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Laxminarayan_Temple_in_New_Delhi_03-2016.jpg/500px-Laxminarayan_Temple_in_New_Delhi_03-2016.jpg",
+      "ok": true,
+      "localPath": "uploads/listing-0f2c0b79fd3af47f.jpg",
+      "bytes": 58220,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-0f2c0b79fd3af47f.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60df06e1055482517e269",
+    "name": "Hanuman Mandir, Connaught Place",
+    "category": "Religious Organizations",
+    "coverImage": {
+      "old": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Hanuman_Mandir%2C_Connaught_Place.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "ok": true,
+      "localPath": "uploads/listing-6c2a73fcb1a2b388.jpg",
+      "bytes": 43804,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-6c2a73fcb1a2b388.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60df06e1055482517e26a",
+    "name": "Yogmaya Mandir",
+    "category": "Religious Organizations",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/1996_-230-18A_New_Delhi_Hindu_Temple_%28Birla%29_%282233419943%29.jpg/960px-1996_-230-18A_New_Delhi_Hindu_Temple_%28Birla%29_%282233419943%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-2e97a77ba9598521.jpg",
+      "bytes": 146817,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-2e97a77ba9598521.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60df06e1055482517e26b",
+    "name": "Hazrat Nizamuddin Dargah",
+    "category": "Religious Organizations",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Nizamuddin_Dargah_and_Jamaat_Khana_Masjid%2C_Delhi.jpg/500px-Nizamuddin_Dargah_and_Jamaat_Khana_Masjid%2C_Delhi.jpg",
+      "ok": true,
+      "localPath": "uploads/listing-6a736c95d6d94105.jpg",
+      "bytes": 63849,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-6a736c95d6d94105.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60df06e1055482517e26c",
+    "name": "Jhandewalan Devi Mandir (Jhandewali Mata Temple)",
+    "category": "Religious Organizations",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Jhandewali_Devi_Mandir%2C_Delhi_by_Ashish05.jpg/500px-Jhandewali_Devi_Mandir%2C_Delhi_by_Ashish05.jpg",
+      "ok": true,
+      "localPath": "uploads/listing-4305eedf49efb404.jpg",
+      "bytes": 41679,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-4305eedf49efb404.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60df06e1055482517e26d",
+    "name": "Cathedral Church of the Redemption",
+    "category": "Religious Organizations",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Cathedral_Church_of_the_Redemption_-_New_Delhi.jpg/500px-Cathedral_Church_of_the_Redemption_-_New_Delhi.jpg",
+      "ok": true,
+      "localPath": "uploads/listing-daa86e0e2846df7c.jpg",
+      "bytes": 49754,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-daa86e0e2846df7c.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60df06e1055482517e26e",
+    "name": "Gurdwara Rakab Ganj Sahib",
+    "category": "Religious Organizations",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Gurdwara_Rakabganj_Sahib%2C_Delhi.jpg/500px-Gurdwara_Rakabganj_Sahib%2C_Delhi.jpg",
+      "ok": true,
+      "localPath": "uploads/listing-557318e881f1fe30.jpg",
+      "bytes": 43889,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-557318e881f1fe30.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60df06e1055482517e26f",
+    "name": "Sri Digambar Jain Lal Mandir",
+    "category": "Religious Organizations",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Digambar_Jain_Lal_Mandir%2C_Chandni_Chowk%2C_Delhi.jpg/500px-Digambar_Jain_Lal_Mandir%2C_Chandni_Chowk%2C_Delhi.jpg",
+      "ok": true,
+      "localPath": "uploads/listing-393e4bd1ec750769.jpg",
+      "bytes": 63441,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-393e4bd1ec750769.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60df06e1055482517e271",
+    "name": "Chandni Chowk Market",
+    "category": "Shopping",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Gurudwara_Sisganj_Sahib_Chandni_Chowk_19.jpg/500px-Gurudwara_Sisganj_Sahib_Chandni_Chowk_19.jpg",
+      "ok": true,
+      "localPath": "uploads/listing-40b3f5acec6bd5cd.jpg",
+      "bytes": 54498,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-40b3f5acec6bd5cd.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60df06e1055482517e272",
+    "name": "Khan Market",
+    "category": "Shopping",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/FabIndia_outlet%2C_Khan_Market%2C_New_Delhi.jpg/500px-FabIndia_outlet%2C_Khan_Market%2C_New_Delhi.jpg",
+      "ok": true,
+      "localPath": "uploads/listing-66e2c9eb34073d44.jpg",
+      "bytes": 69788,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-66e2c9eb34073d44.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60df06e1055482517e273",
+    "name": "Sarojini Nagar Market",
+    "category": "Shopping",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Sarojini_Nagar_Market.jpg/960px-Sarojini_Nagar_Market.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-6331a6afc25c653b.jpg",
+      "bytes": 234463,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-6331a6afc25c653b.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60df06e1055482517e275",
+    "name": "Select Citywalk",
+    "category": "Shopping",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/SelectCityWalkMall.jpg/500px-SelectCityWalkMall.jpg",
+      "ok": true,
+      "localPath": "uploads/listing-17a0c00ae8f1470d.jpg",
+      "bytes": 86421,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-17a0c00ae8f1470d.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60df06e1055482517e276",
+    "name": "DLF Promenade Mall",
+    "category": "Shopping",
+    "coverImage": {
+      "old": "https://upload.wikimedia.org/wikipedia/commons/1/11/DLF_Promenade_Mall_Delhi.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "ok": false,
+      "reason": "HTTP 429"
+    },
+    "gallery": [],
+    "allImagesOk": false
+  },
+  {
+    "_id": "6ac60df06e1055482517e277",
+    "name": "Ambience Mall, Vasant Kunj",
+    "category": "Shopping",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/20171231_165650_edited.jpg/960px-20171231_165650_edited.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-3cd203a0fae6954a.jpg",
+      "bytes": 100450,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-3cd203a0fae6954a.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60df06e1055482517e278",
+    "name": "Dilli Haat, INA",
+    "category": "Shopping",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Dilli_Haat_-_INA.jpg/500px-Dilli_Haat_-_INA.jpg",
+      "ok": true,
+      "localPath": "uploads/listing-34613f8ad400e546.jpg",
+      "bytes": 95268,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-34613f8ad400e546.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60df06e1055482517e27c",
+    "name": "Pacific Mall, Tagore Garden",
+    "category": "Shopping",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Pacific_Mall%2C_Tagore_Garden%2C_2026.jpg/960px-Pacific_Mall%2C_Tagore_Garden%2C_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-c2d4366515913387.jpg",
+      "bytes": 155801,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-c2d4366515913387.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60df06e1055482517e27e",
+    "name": "Vegas Mall, Dwarka",
+    "category": "Shopping",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Vegas_Mall%2C_Dwarka.jpg/960px-Vegas_Mall%2C_Dwarka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-7fc45160f84755a9.jpg",
+      "bytes": 307642,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-7fc45160f84755a9.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60df06e1055482517e27f",
+    "name": "Pacific D21 Mall, Dwarka",
+    "category": "Shopping",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Pacific_D21_Mall%2C_Dwarka.jpg/960px-Pacific_D21_Mall%2C_Dwarka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-350c6bc44d20929c.jpg",
+      "bytes": 194011,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-350c6bc44d20929c.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60df06e1055482517e280",
+    "name": "Hauz Khas Village",
+    "category": "Shopping",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Hauz_Khas_Complex_Junction_of_madrasa_and_%22village%22_%283546817011%29.jpg/960px-Hauz_Khas_Complex_Junction_of_madrasa_and_%22village%22_%283546817011%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-453d26d61e7bc4b8.jpg",
+      "bytes": 422958,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-453d26d61e7bc4b8.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60df06e1055482517e282",
+    "name": "Palika Bazaar",
+    "category": "Shopping",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Palika_Bazar%2C_Connaught_Place%2C_Delhi.jpg/500px-Palika_Bazar%2C_Connaught_Place%2C_Delhi.jpg",
+      "ok": true,
+      "localPath": "uploads/listing-0318416bb7807877.jpg",
+      "bytes": 60933,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-0318416bb7807877.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60df06e1055482517e283",
+    "name": "Janpath Market",
+    "category": "Shopping",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Tibet_Market%2C_Janpath_in_New_Delhi_04.jpg/960px-Tibet_Market%2C_Janpath_in_New_Delhi_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-6d3bf77e7882eb62.jpg",
+      "bytes": 148953,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-6d3bf77e7882eb62.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6ac60df06e1055482517e285",
+    "name": "Central Cottage Industries Emporium",
+    "category": "Shopping",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Central_Cottage_Industries_Emporium_exterior.jpg/500px-Central_Cottage_Industries_Emporium_exterior.jpg",
+      "ok": true,
+      "localPath": "uploads/listing-5cf199b6b39ed36d.jpg",
+      "bytes": 99387,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-5cf199b6b39ed36d.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6acb0c1ee59b0a5ff487297a",
+    "name": "AAA Vehicleades - Malviya Nagar",
+    "category": "Auto Service",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Tyre_shop_Rajasthan.jpg/960px-Tyre_shop_Rajasthan.jpg",
+      "ok": true,
+      "localPath": "uploads/listing-735197fa1bc80db1.jpg",
+      "bytes": 380629,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-735197fa1bc80db1.jpg"
+    },
+    "gallery": [],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6af660a69edb65b4cae51b07",
+    "name": "Agarwal Packers & Movers Ltd",
+    "category": "Logistics & Transportation",
+    "coverImage": {
+      "old": "https://upload.wikimedia.org/wikipedia/commons/5/57/Hand-truck.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "ok": false,
+      "reason": "HTTP 429"
+    },
+    "gallery": [
+      {
+        "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Yellow_Iveco_moving_truck_with_Forsman_branding.jpg/960px-Yellow_Iveco_moving_truck_with_Forsman_branding.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ok": true,
+        "localPath": "uploads/listing-a88530fe4d2cca99.jpg",
+        "bytes": 243759,
+        "contentType": "image/jpeg",
+        "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-a88530fe4d2cca99.jpg"
+      },
+      {
+        "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Orange_hand_truck_pulling_a_variety_of_blue_cartons.jpg/960px-Orange_hand_truck_pulling_a_variety_of_blue_cartons.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ok": true,
+        "localPath": "uploads/listing-9564fb5d00ff999d.jpg",
+        "bytes": 219169,
+        "contentType": "image/jpeg",
+        "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-9564fb5d00ff999d.jpg"
+      }
+    ],
+    "allImagesOk": false
+  },
+  {
+    "_id": "6af660a69edb65b4cae51b09",
+    "name": "Mehta Transport Corporation",
+    "category": "Logistics & Transportation",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Everdigm_38CX-5_and_Hyundai_Cargo_Truck_HD260_01.jpg/960px-Everdigm_38CX-5_and_Hyundai_Cargo_Truck_HD260_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-9f5105897cfa9a1f.jpg",
+      "bytes": 190812,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-9f5105897cfa9a1f.jpg"
+    },
+    "gallery": [
+      {
+        "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Everdigm_38CX-5_and_Hyundai_Cargo_Truck_HD260_02.jpg/960px-Everdigm_38CX-5_and_Hyundai_Cargo_Truck_HD260_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ok": true,
+        "localPath": "uploads/listing-fcbc7dcf4908f327.jpg",
+        "bytes": 153608,
+        "contentType": "image/jpeg",
+        "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-fcbc7dcf4908f327.jpg"
+      },
+      {
+        "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Isuzu_NQR_Dropside_Cargo_Truck_2026.jpg/960px-Isuzu_NQR_Dropside_Cargo_Truck_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ok": true,
+        "localPath": "uploads/listing-23bb66aa5c0513a9.jpg",
+        "bytes": 191771,
+        "contentType": "image/jpeg",
+        "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-23bb66aa5c0513a9.jpg"
+      }
+    ],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6af660a79edb65b4cae51b0b",
+    "name": "Sugam Parivahan Pvt Ltd",
+    "category": "Logistics & Transportation",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Nittsu_Sumidagawa_Unyu_Isuzu_Forward_Container_Truck_5t.jpg/960px-Nittsu_Sumidagawa_Unyu_Isuzu_Forward_Container_Truck_5t.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-4136381b94bbf1f1.jpg",
+      "bytes": 136527,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-4136381b94bbf1f1.jpg"
+    },
+    "gallery": [
+      {
+        "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Cargo_Container_Hauling_Truck.jpg/960px-Cargo_Container_Hauling_Truck.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ok": true,
+        "localPath": "uploads/listing-a4792737a69e5923.jpg",
+        "bytes": 116495,
+        "contentType": "image/jpeg",
+        "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-a4792737a69e5923.jpg"
+      },
+      {
+        "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/MSC_container_truck_in_Montreal_20260629.jpg/960px-MSC_container_truck_in_Montreal_20260629.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ok": true,
+        "localPath": "uploads/listing-ba0905f1b61160f8.jpg",
+        "bytes": 226824,
+        "contentType": "image/jpeg",
+        "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-ba0905f1b61160f8.jpg"
+      }
+    ],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6af660a79edb65b4cae51b0d",
+    "name": "Shree Transport",
+    "category": "Logistics & Transportation",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/A_decorated_truck_in_India.jpg/960px-A_decorated_truck_in_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-fa4e8e0d2e4670a2.jpg",
+      "bytes": 480649,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-fa4e8e0d2e4670a2.jpg"
+    },
+    "gallery": [
+      {
+        "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Decorated_truck%2C_India%2C_2013-03_%2811551081253%29.jpg/960px-Decorated_truck%2C_India%2C_2013-03_%2811551081253%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ok": true,
+        "localPath": "uploads/listing-7444bddc22d5dcb4.jpg",
+        "bytes": 198229,
+        "contentType": "image/jpeg",
+        "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-7444bddc22d5dcb4.jpg"
+      },
+      {
+        "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Truck_in_Rangpo%2C_Sikkim.jpg/960px-Truck_in_Rangpo%2C_Sikkim.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ok": true,
+        "localPath": "uploads/listing-b8be635913301995.jpg",
+        "bytes": 244737,
+        "contentType": "image/jpeg",
+        "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-b8be635913301995.jpg"
+      }
+    ],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6af660a79edb65b4cae51b0f",
+    "name": "H&C Logistics",
+    "category": "Logistics & Transportation",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Airmen_Turn_Cargo_Plane_Into_Passenger_Plane_DVIDS311271.jpg/960px-Airmen_Turn_Cargo_Plane_Into_Passenger_Plane_DVIDS311271.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-206e69249fb4454e.jpg",
+      "bytes": 128832,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-206e69249fb4454e.jpg"
+    },
+    "gallery": [
+      {
+        "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Huygens_after_off-loading_from_Lufthansa_cargo_plane_at_CCAS.jpg/960px-Huygens_after_off-loading_from_Lufthansa_cargo_plane_at_CCAS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ok": true,
+        "localPath": "uploads/listing-1531cd939809ed0d.jpg",
+        "bytes": 153404,
+        "contentType": "image/jpeg",
+        "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-1531cd939809ed0d.jpg"
+      },
+      {
+        "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Airmen_Turn_Cargo_Plane_Into_Passenger_Plane_DVIDS311277.jpg/960px-Airmen_Turn_Cargo_Plane_Into_Passenger_Plane_DVIDS311277.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ok": true,
+        "localPath": "uploads/listing-297ae6ce1c9092d8.jpg",
+        "bytes": 186546,
+        "contentType": "image/jpeg",
+        "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-297ae6ce1c9092d8.jpg"
+      }
+    ],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6af660a89edb65b4cae51b11",
+    "name": "Siddhi Cold Chain",
+    "category": "Logistics & Transportation",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Cold_storage_warehouse_in_Denver%2C_Colorado.jpg/960px-Cold_storage_warehouse_in_Denver%2C_Colorado.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-65f1971f09e37b0a.jpg",
+      "bytes": 162770,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-65f1971f09e37b0a.jpg"
+    },
+    "gallery": [
+      {
+        "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Ice_factory_and_cold_storage_warehouse_-_Kiryat_Yam_3.jpg/960px-Ice_factory_and_cold_storage_warehouse_-_Kiryat_Yam_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ok": true,
+        "localPath": "uploads/listing-85bfd32ad71ec69d.jpg",
+        "bytes": 187949,
+        "contentType": "image/jpeg",
+        "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-85bfd32ad71ec69d.jpg"
+      },
+      {
+        "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Ice_factory_and_cold_storage_warehouse_-_Kiryat_Yam_4.jpg/960px-Ice_factory_and_cold_storage_warehouse_-_Kiryat_Yam_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ok": true,
+        "localPath": "uploads/listing-0810c90452371912.jpg",
+        "bytes": 171193,
+        "contentType": "image/jpeg",
+        "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-0810c90452371912.jpg"
+      }
+    ],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6af660a89edb65b4cae51b13",
+    "name": "Prozo Integrated Logistics Pvt Ltd",
+    "category": "Logistics & Transportation",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Modern_warehouse_with_pallet_rack_storage_system.jpg/960px-Modern_warehouse_with_pallet_rack_storage_system.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-6384bba9b9e0cef9.jpg",
+      "bytes": 304922,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-6384bba9b9e0cef9.jpg"
+    },
+    "gallery": [
+      {
+        "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Warehouse-plastic_industry.jpg/960px-Warehouse-plastic_industry.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ok": true,
+        "localPath": "uploads/listing-6d15e6529c499f28.jpg",
+        "bytes": 199923,
+        "contentType": "image/jpeg",
+        "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-6d15e6529c499f28.jpg"
+      },
+      {
+        "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Forklift.JPG/960px-Forklift.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ok": true,
+        "localPath": "uploads/listing-f454faaa5c78bf4c.jpg",
+        "bytes": 163928,
+        "contentType": "image/jpeg",
+        "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-f454faaa5c78bf4c.jpg"
+      }
+    ],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6af660a89edb65b4cae51b15",
+    "name": "SmartShift Logistics Solutions Pvt Ltd",
+    "category": "Logistics & Transportation",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Tata_Ace%2C_Korle-Klottey_%28P1100226%29.jpg/960px-Tata_Ace%2C_Korle-Klottey_%28P1100226%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-b1aae5942a519e3d.jpg",
+      "bytes": 187509,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-b1aae5942a519e3d.jpg"
+    },
+    "gallery": [
+      {
+        "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Tata_Ace_mini-truck%2C_Bangladesh._%2843926311271%29.jpg/960px-Tata_Ace_mini-truck%2C_Bangladesh._%2843926311271%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ok": true,
+        "localPath": "uploads/listing-c249a0136e87962d.jpg",
+        "bytes": 162522,
+        "contentType": "image/jpeg",
+        "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-c249a0136e87962d.jpg"
+      },
+      {
+        "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Tata_Ace_mini-truck%2C_Bangladesh._%2843208174404%29.jpg/960px-Tata_Ace_mini-truck%2C_Bangladesh._%2843208174404%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ok": true,
+        "localPath": "uploads/listing-236dbbe1e8abdd5c.jpg",
+        "bytes": 166591,
+        "contentType": "image/jpeg",
+        "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-236dbbe1e8abdd5c.jpg"
+      }
+    ],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6af660a99edb65b4cae51b17",
+    "name": "Associated Road Carriers Ltd",
+    "category": "Logistics & Transportation",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Darjeeling_India_truck_delivering_water_May_2009.jpg/960px-Darjeeling_India_truck_delivering_water_May_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-92668cecdf867ced.jpg",
+      "bytes": 190387,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-92668cecdf867ced.jpg"
+    },
+    "gallery": [
+      {
+        "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/India-Truck-Overload.jpg/960px-India-Truck-Overload.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ok": true,
+        "localPath": "uploads/listing-a72c3a881db24d4a.jpg",
+        "bytes": 205852,
+        "contentType": "image/jpeg",
+        "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-a72c3a881db24d4a.jpg"
+      },
+      {
+        "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/India-truck-axel-with-painted-face.jpg/960px-India-truck-axel-with-painted-face.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ok": true,
+        "localPath": "uploads/listing-3a99b7febce45a6e.jpg",
+        "bytes": 159501,
+        "contentType": "image/jpeg",
+        "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-3a99b7febce45a6e.jpg"
+      }
+    ],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6af660a99edb65b4cae51b19",
+    "name": "Biswa Express",
+    "category": "Logistics & Transportation",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Indian_Postal_Service_TATA_Delivery_Van%2C_Pune_Maharashtra%2C_July_2013.jpg/960px-Indian_Postal_Service_TATA_Delivery_Van%2C_Pune_Maharashtra%2C_July_2013.jpg",
+      "ok": true,
+      "localPath": "uploads/listing-9994692d56df02a8.jpg",
+      "bytes": 164359,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-9994692d56df02a8.jpg"
+    },
+    "gallery": [
+      {
+        "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Parcel_Being_Delivered_By_Courier.jpg/960px-Parcel_Being_Delivered_By_Courier.jpg",
+        "ok": true,
+        "localPath": "uploads/listing-94f703f757654dc4.jpg",
+        "bytes": 47942,
+        "contentType": "image/jpeg",
+        "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-94f703f757654dc4.jpg"
+      },
+      {
+        "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/E-dak_Courier_Ltd.jpg/960px-E-dak_Courier_Ltd.jpg",
+        "ok": true,
+        "localPath": "uploads/listing-80257a061f086816.jpg",
+        "bytes": 48767,
+        "contentType": "image/jpeg",
+        "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-80257a061f086816.jpg"
+      }
+    ],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6af660a99edb65b4cae51b1b",
+    "name": "Skynet Worldwide Express India",
+    "category": "Logistics & Transportation",
+    "coverImage": {
+      "old": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Yodel_parcel_delivery_van_in_Malpas%2C_Newport_-_geograph.org.uk_-_4976689.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "ok": false,
+      "reason": "HTTP 429"
+    },
+    "gallery": [
+      {
+        "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Transit_Connect_parcel_delivery_van_HTS-20SFT_Ultra-Rack.jpg/960px-Transit_Connect_parcel_delivery_van_HTS-20SFT_Ultra-Rack.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ok": true,
+        "localPath": "uploads/listing-2d2abb0fcd768af2.jpg",
+        "bytes": 218441,
+        "contentType": "image/jpeg",
+        "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-2d2abb0fcd768af2.jpg"
+      },
+      {
+        "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Christmas_parcels_delivery_van_in_Brisbane%2C_Australia%2C_2023.jpg/960px-Christmas_parcels_delivery_van_in_Brisbane%2C_Australia%2C_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ok": true,
+        "localPath": "uploads/listing-f2e20270e5afa6d9.jpg",
+        "bytes": 263575,
+        "contentType": "image/jpeg",
+        "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-f2e20270e5afa6d9.jpg"
+      }
+    ],
+    "allImagesOk": false
+  },
+  {
+    "_id": "6af660aa9edb65b4cae51b1d",
+    "name": "Macs Clearing and Forwarding Pvt Ltd",
+    "category": "Logistics & Transportation",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/731st_Air_Mobility_Squadron_transports_cargo_120621-F-HA794-079.jpg/960px-731st_Air_Mobility_Squadron_transports_cargo_120621-F-HA794-079.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-16d3a139ad8036ed.jpg",
+      "bytes": 115773,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-16d3a139ad8036ed.jpg"
+    },
+    "gallery": [
+      {
+        "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/515_AMOW-CC%2C_CCC_get_hands-on_at_733_AMS_freight_warehouse_%289997933%29.jpg/960px-515_AMOW-CC%2C_CCC_get_hands-on_at_733_AMS_freight_warehouse_%289997933%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ok": true,
+        "localPath": "uploads/listing-85e6752ead49be21.jpg",
+        "bytes": 153240,
+        "contentType": "image/jpeg",
+        "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-85e6752ead49be21.jpg"
+      },
+      {
+        "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/515_AMOW-CC%2C_CCC_get_hands-on_at_733_AMS_freight_warehouse_%289997951%29.jpg/960px-515_AMOW-CC%2C_CCC_get_hands-on_at_733_AMS_freight_warehouse_%289997951%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ok": true,
+        "localPath": "uploads/listing-59ea0527e2db4bea.jpg",
+        "bytes": 161532,
+        "contentType": "image/jpeg",
+        "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-59ea0527e2db4bea.jpg"
+      }
+    ],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6af660aa9edb65b4cae51b1f",
+    "name": "CJ Darcl Logistics Ltd",
+    "category": "Logistics & Transportation",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Freight_train_in_the_outer_area_of_Ghaziabad_Junction_railway_station%2C_India.jpg/960px-Freight_train_in_the_outer_area_of_Ghaziabad_Junction_railway_station%2C_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-a0e325515b0ccf79.jpg",
+      "bytes": 201924,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-a0e325515b0ccf79.jpg"
+    },
+    "gallery": [
+      {
+        "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Freight_train_in_Ghaziabad%2C_India.jpg/960px-Freight_train_in_Ghaziabad%2C_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ok": true,
+        "localPath": "uploads/listing-e1768dec5e299476.jpg",
+        "bytes": 189786,
+        "contentType": "image/jpeg",
+        "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-e1768dec5e299476.jpg"
+      },
+      {
+        "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Concor_Freight_train_coach_in_Delhi_Junction_railway_station.jpg/960px-Concor_Freight_train_coach_in_Delhi_Junction_railway_station.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ok": true,
+        "localPath": "uploads/listing-22fce27c4df47c2d.jpg",
+        "bytes": 225754,
+        "contentType": "image/jpeg",
+        "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-22fce27c4df47c2d.jpg"
+      }
+    ],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6af660ab9edb65b4cae51b21",
+    "name": "Varuna Group",
+    "category": "Logistics & Transportation",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Iraqi_container_truck%2C_2011.jpg/960px-Iraqi_container_truck%2C_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-e9edfcbf4d493203.jpg",
+      "bytes": 183367,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-e9edfcbf4d493203.jpg"
+    },
+    "gallery": [
+      {
+        "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/CSX_Intermodal_container_with_truck_and_trailer%2C_Denver%2C_CO_2021-03-24.jpg/960px-CSX_Intermodal_container_with_truck_and_trailer%2C_Denver%2C_CO_2021-03-24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ok": true,
+        "localPath": "uploads/listing-bf0a43473ef7ddba.jpg",
+        "bytes": 184585,
+        "contentType": "image/jpeg",
+        "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-bf0a43473ef7ddba.jpg"
+      },
+      {
+        "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Staight_truck_20_foot_containers.png/960px-Staight_truck_20_foot_containers.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ok": true,
+        "localPath": "uploads/listing-ee9b2ee985cbc1f9.png",
+        "bytes": 621564,
+        "contentType": "image/png",
+        "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-ee9b2ee985cbc1f9.png"
+      }
+    ],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6af660ab9edb65b4cae51b23",
+    "name": "Quickcom Solutions Pvt Ltd",
+    "category": "Logistics & Transportation",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/RAM_ProMaster_parcel_delivery_van.jpg/960px-RAM_ProMaster_parcel_delivery_van.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-b8513ddf9c4e3fea.jpg",
+      "bytes": 166818,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-b8513ddf9c4e3fea.jpg"
+    },
+    "gallery": [
+      {
+        "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/HTS_Systems_Ford_Transit_250_parcel_delivery_van.jpg/960px-HTS_Systems_Ford_Transit_250_parcel_delivery_van.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ok": true,
+        "localPath": "uploads/listing-16c83aeffb3402c7.jpg",
+        "bytes": 195220,
+        "contentType": "image/jpeg",
+        "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-16c83aeffb3402c7.jpg"
+      },
+      {
+        "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Ford_Transit_parcel_delivery_van_HTS_Systems.jpg/960px-Ford_Transit_parcel_delivery_van_HTS_Systems.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ok": true,
+        "localPath": "uploads/listing-eb7f85db4e64a7d7.jpg",
+        "bytes": 205626,
+        "contentType": "image/jpeg",
+        "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-eb7f85db4e64a7d7.jpg"
+      }
+    ],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6af660ab9edb65b4cae51b25",
+    "name": "Nikunj Cargo Packers and Movers",
+    "category": "Logistics & Transportation",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Motorized_Hand_Truck.jpg/960px-Motorized_Hand_Truck.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-4dd06e78b50a799e.jpg",
+      "bytes": 272332,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-4dd06e78b50a799e.jpg"
+    },
+    "gallery": [
+      {
+        "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/20251207_hand_truck_Panewniki.jpg/960px-20251207_hand_truck_Panewniki.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ok": true,
+        "localPath": "uploads/listing-f98a2ec6c3f5c2ce.jpg",
+        "bytes": 235716,
+        "contentType": "image/jpeg",
+        "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-f98a2ec6c3f5c2ce.jpg"
+      },
+      {
+        "old": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Mayflower_moving_truck%2C_Colorado_Springs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "ok": true,
+        "localPath": "uploads/listing-6322f630ea7119ac.jpg",
+        "bytes": 184382,
+        "contentType": "image/jpeg",
+        "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-6322f630ea7119ac.jpg"
+      }
+    ],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6af660ac9edb65b4cae51b27",
+    "name": "Holisol Logistics Pvt Ltd",
+    "category": "Logistics & Transportation",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Forklift.jpeg/960px-Forklift.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-007605b7fd9db6b5.jpg",
+      "bytes": 151311,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-007605b7fd9db6b5.jpg"
+    },
+    "gallery": [
+      {
+        "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Distribution_centre_%28J_Sainsbury%27s%29.jpg/960px-Distribution_centre_%28J_Sainsbury%27s%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ok": true,
+        "localPath": "uploads/listing-fb9f3d453b7bdd37.jpg",
+        "bytes": 292891,
+        "contentType": "image/jpeg",
+        "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-fb9f3d453b7bdd37.jpg"
+      },
+      {
+        "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Carson_opens_new_center_to_improve_training_DVIDS512009.jpg/960px-Carson_opens_new_center_to_improve_training_DVIDS512009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ok": true,
+        "localPath": "uploads/listing-12b549b45a2a4f63.jpg",
+        "bytes": 185186,
+        "contentType": "image/jpeg",
+        "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-12b549b45a2a4f63.jpg"
+      }
+    ],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6af660ac9edb65b4cae51b29",
+    "name": "Fleetx Technologies Pvt Ltd",
+    "category": "Logistics & Transportation",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/HK_%E4%B8%8A%E7%92%B0_Sheung_Wan_%E7%9A%87%E5%90%8E%E5%A4%A7%E9%81%93%E8%A5%BF_Queen%27s_Road_West_Lorry_Fleet_%E4%B9%9D%E9%BE%8D%E7%B6%AD%E8%A8%98%E7%89%9B%E5%A5%B6_The_Kowloon_Dairy_logistics_Isuzu_truck_Thermo_King_October_2017_IX1.jpg/960px-HK_%E4%B8%8A%E7%92%B0_Sheung_Wan_%E7%9A%87%E5%90%8E%E5%A4%A7%E9%81%93%E8%A5%BF_Queen%27s_Road_West_Lorry_Fleet_%E4%B9%9D%E9%BE%8D%E7%B6%AD%E8%A8%98%E7%89%9B%E5%A5%B6_The_Kowloon_Dairy_logistics_Isuzu_truck_Thermo_King_October_2017_IX1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-6b075ba9a368a2f8.jpg",
+      "bytes": 153890,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-6b075ba9a368a2f8.jpg"
+    },
+    "gallery": [
+      {
+        "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/SeaLink_Logistics_Crane_Truck.jpg/960px-SeaLink_Logistics_Crane_Truck.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ok": true,
+        "localPath": "uploads/listing-b6e865702e6c8326.jpg",
+        "bytes": 158477,
+        "contentType": "image/jpeg",
+        "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-b6e865702e6c8326.jpg"
+      },
+      {
+        "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/HK_Sheung_Wan_Morrison_Street_Vita_lemon_tea_outdoor_logistics_workers_Truck_Aug-2010.JPG/960px-HK_Sheung_Wan_Morrison_Street_Vita_lemon_tea_outdoor_logistics_workers_Truck_Aug-2010.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ok": true,
+        "localPath": "uploads/listing-dd0aa152d154fd5c.jpg",
+        "bytes": 177868,
+        "contentType": "image/jpeg",
+        "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-dd0aa152d154fd5c.jpg"
+      }
+    ],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6af660ac9edb65b4cae51b2b",
+    "name": "SAM Aashirwad Logistics (P) Ltd",
+    "category": "Logistics & Transportation",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/MAERSK_HANOI_Container_Ship_%28Port_Koper_SIKOP%2C_2023%29.jpg/960px-MAERSK_HANOI_Container_Ship_%28Port_Koper_SIKOP%2C_2023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-e7afeb22349f822a.jpg",
+      "bytes": 198164,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-e7afeb22349f822a.jpg"
+    },
+    "gallery": [
+      {
+        "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Top_container_ports_by_TEUs.webp/960px-Top_container_ports_by_TEUs.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ok": true,
+        "localPath": "uploads/listing-d279f0d5c733a9e9.webp",
+        "bytes": 77892,
+        "contentType": "image/webp",
+        "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-d279f0d5c733a9e9.webp"
+      },
+      {
+        "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Cargo_ship_Primero_-_ENI_02327462_-_moored_at_Eurogate_Container_Terminal_Hamburg-9463.jpg/960px-Cargo_ship_Primero_-_ENI_02327462_-_moored_at_Eurogate_Container_Terminal_Hamburg-9463.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ok": true,
+        "localPath": "uploads/listing-44da925810fb3d46.jpg",
+        "bytes": 161066,
+        "contentType": "image/jpeg",
+        "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-44da925810fb3d46.jpg"
+      }
+    ],
+    "allImagesOk": true
+  },
+  {
+    "_id": "6af660ad9edb65b4cae51b2d",
+    "name": "Parnami Logistics",
+    "category": "Logistics & Transportation",
+    "coverImage": {
+      "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Blinkit_warehouse_in_Hyderabad_Hitech_City.jpg/960px-Blinkit_warehouse_in_Hyderabad_Hitech_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "ok": true,
+      "localPath": "uploads/listing-c70e72f3c3b101e5.jpg",
+      "bytes": 241826,
+      "contentType": "image/jpeg",
+      "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-c70e72f3c3b101e5.jpg"
+    },
+    "gallery": [
+      {
+        "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/DANISH_WEST_INDIA_%26_GUINEA_COMPANY_WAREHOUSE.jpg/960px-DANISH_WEST_INDIA_%26_GUINEA_COMPANY_WAREHOUSE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ok": true,
+        "localPath": "uploads/listing-3d3d122f3f3997d4.jpg",
+        "bytes": 151895,
+        "contentType": "image/jpeg",
+        "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-3d3d122f3f3997d4.jpg"
+      },
+      {
+        "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Former_Warehouse%2C_West_India_Docks_-_geograph.org.uk_-_5993197.jpg/960px-Former_Warehouse%2C_West_India_Docks_-_geograph.org.uk_-_5993197.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ok": true,
+        "localPath": "uploads/listing-c2095eede3781858.jpg",
+        "bytes": 214929,
+        "contentType": "image/jpeg",
+        "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-c2095eede3781858.jpg"
+      }
+    ],
+    "allImagesOk": true
+  }
+]

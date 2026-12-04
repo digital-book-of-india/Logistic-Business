@@ -1,0 +1,110 @@
+[
+  {
+    "_id": "6ac4dfc26e1055482517aaf8",
+    "name": "ITC Maurya",
+    "category": "Hotels",
+    "website": "https://www.itchotels.com/in/en/itcmaurya-new-delhi",
+    "ok": false,
+    "reason": "no og:image meta tag on site"
+  },
+  {
+    "_id": "6ac60deb6e1055482517e1db",
+    "name": "Hotel Welcome Palace Karol Bagh",
+    "category": "Hotels & Travel",
+    "website": "http://hotelwelcomepalace.chobs.in",
+    "ok": false,
+    "reason": "no og:image meta tag on site"
+  },
+  {
+    "_id": "6ac60deb6e1055482517e1e1",
+    "name": "The Hans",
+    "category": "Hotels & Travel",
+    "website": "https://www.hanshotels.com/hans-delhi",
+    "ok": true,
+    "localPath": "uploads/listing-web-e2154673dfca88a3.jpg",
+    "sourceUrl": "https://www.hanshotels.com/hans-delhi/assets/images/the-hans-new-delhi-building.jpg",
+    "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-web-e2154673dfca88a3.jpg"
+  },
+  {
+    "_id": "6ac60df06e1055482517e245",
+    "name": "DLF Centre (DLF Limited - New Delhi Office)",
+    "category": "Real Estate",
+    "website": "https://www.dlf.in",
+    "ok": false,
+    "reason": "og:image looks like a logo/icon"
+  },
+  {
+    "_id": "6ac60df06e1055482517e246",
+    "name": "Omaxe Ltd. (Omaxe House)",
+    "category": "Real Estate",
+    "website": "https://www.omaxe.com",
+    "ok": false,
+    "reason": "no og:image meta tag on site"
+  },
+  {
+    "_id": "6ac60df06e1055482517e247",
+    "name": "Ansal Properties & Infrastructure Ltd (Ansal API)",
+    "category": "Real Estate",
+    "website": "https://www.ansalapi.com",
+    "ok": false,
+    "reason": "no og:image meta tag on site"
+  },
+  {
+    "_id": "6ac60df06e1055482517e248",
+    "name": "Puri Constructions Pvt. Ltd.",
+    "category": "Real Estate",
+    "website": "https://www.puriconstructions.com",
+    "ok": false,
+    "reason": "no og:image meta tag on site"
+  },
+  {
+    "_id": "6ac60df06e1055482517e249",
+    "name": "Raheja Developers Limited",
+    "category": "Real Estate",
+    "website": "https://www.rahejadevelopers.com",
+    "ok": false,
+    "reason": "fetch failed"
+  },
+  {
+    "_id": "6ac60df06e1055482517e24a",
+    "name": "CBRE South Asia Pvt. Ltd. - New Delhi Office",
+    "category": "Real Estate",
+    "website": "https://www.cbre.co.in",
+    "ok": false,
+    "reason": "site HTTP 403"
+  },
+  {
+    "_id": "6ac60df06e1055482517e24b",
+    "name": "Square Yards - New Delhi Office",
+    "category": "Real Estate",
+    "website": "https://www.squareyards.com",
+    "ok": false,
+    "reason": "og:image looks like a logo/icon"
+  },
+  {
+    "_id": "6ac60df06e1055482517e281",
+    "name": "Ogaan",
+    "category": "Shopping",
+    "website": "https://www.ogaan.com",
+    "ok": true,
+    "localPath": "uploads/listing-web-5364c42e975d465d.jpg",
+    "sourceUrl": "https://imgs.ogaanindia.com/homepage/2026/feb/5-feb/mob/catogery-dress-mob.jpg",
+    "r2Url": "https://pub-d018a45ff7004b61a51f760552174aa1.r2.dev/listings/listing-web-5364c42e975d465d.jpg"
+  },
+  {
+    "_id": "6acb0c1ee59b0a5ff487297b",
+    "name": "Lakme Salon - Greater Kailash II",
+    "category": "Health & Beauty",
+    "website": "https://www.lakmesalon.in",
+    "ok": false,
+    "reason": "og:image looks like a logo/icon"
+  },
+  {
+    "_id": "6acb0c1ee59b0a5ff487297c",
+    "name": "VLCC Wellness - Greater Kailash II",
+    "category": "Health & Beauty",
+    "website": "https://www.vlccwellness.com",
+    "ok": false,
+    "reason": "no og:image meta tag on site"
+  }
+]

@@ -1,0 +1,101 @@
+[
+  {
+    "_id": "6ac4dfc26e1055482517aaf8",
+    "name": "ITC Maurya",
+    "cat": "Hotels",
+    "old": "https://content.dam.itchotels.in/umbrella/itc/hotels/itcmaurya-new-delhi/images/overview-landing-page/headmast/desktop/exterior-night.png",
+    "how": "manual",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/The_Oberoi%2C_New_Delhi.jpg/960px-The_Oberoi%2C_New_Delhi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "The Oberoi, New Delhi.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Murtaza.aliakbar"
+  },
+  {
+    "_id": "6ac4dfc26e1055482517aafb",
+    "name": "Bukhara",
+    "cat": "Restaurants",
+    "old": "https://content.dam.itchotels.in/umbrella/itc/hotels/itcmaurya-new-delhi/images/overview-landing-page/headmast/desktop/exterior-night.png",
+    "how": "manual",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Changezi_Chicken.jpg/960px-Changezi_Chicken.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "Changezi Chicken.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Anwesha394"
+  },
+  {
+    "_id": "6ac4dfc26e1055482517ab09",
+    "name": "Saravana Bhavan",
+    "cat": "Restaurants",
+    "old": "https://imgmediagumlet.lbb.in/media/2019/01/5c40e433be7e1e7f850cd909_1547756595801.jpg",
+    "how": "manual",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Indian_veg_restaurant_at_Delhi%2C_India.jpg/960px-Indian_veg_restaurant_at_Delhi%2C_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "Indian veg restaurant at Delhi, India.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Fredericknoronha"
+  },
+  {
+    "_id": "6ac60d9f6e1055482517df45",
+    "name": "Wooden Street - Kirti Nagar",
+    "cat": "Home & Garden",
+    "old": "https://images.woodenstreet.de/image/data/store%20page/new/exterior%20im/kirti-nagar.jpg",
+    "how": "cleared",
+    "url": "",
+    "title": "",
+    "license": "",
+    "author": ""
+  },
+  {
+    "_id": "6ac60de16e1055482517e14f",
+    "name": "Lock N Load Paintball",
+    "cat": "More Activities",
+    "old": "https://imgmediagumlet.lbb.in/media/2019/06/5d09fab7851a993abf9c7c84_1560935095014.jpg",
+    "how": "cleared",
+    "url": "",
+    "title": "",
+    "license": "",
+    "author": ""
+  },
+  {
+    "_id": "6ac60de16e1055482517e153",
+    "name": "Fun N Food Village",
+    "cat": "More Activities",
+    "old": "https://imgmediagumlet.lbb.in/12568351_444100229126666_1007609502_n_1574754308130.jpg",
+    "how": "cleared",
+    "url": "",
+    "title": "",
+    "license": "",
+    "author": ""
+  },
+  {
+    "_id": "6ac60deb6e1055482517e1c9",
+    "name": "Indira Gandhi Memorial Museum",
+    "cat": "Arts & Entertainment",
+    "old": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Indira_Gandhi_Memorial_near_Safdarjung%2C_New_Delhi_32.jpg/250px-Indira_Gandhi_Memorial_near_Safdarjung%2C_New_Delhi_32.jpg",
+    "how": "manual",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Museum_at_Indira_Gandhi_Memorial_at_Delhi.jpg/960px-Museum_at_Indira_Gandhi_Memorial_at_Delhi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "Museum at Indira Gandhi Memorial at Delhi.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Vijayanrajapuram"
+  },
+  {
+    "_id": "6ac60deb6e1055482517e1e1",
+    "name": "The Hans",
+    "cat": "Hotels & Travel",
+    "old": "https://assets.simplotel.com/simplotel/image/upload/f_auto,q_auto,w_1920/the-hans-hotels/the-hans-new-delhi-building.jpg",
+    "how": "manual",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Welcom_Hotel_-_Aerial_View_-_Dwarka_-_Delhi_2016-08-04_5785.JPG/960px-Welcom_Hotel_-_Aerial_View_-_Dwarka_-_Delhi_2016-08-04_5785.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "Welcom Hotel - Aerial View - Dwarka - Delhi 2016-08-04 5785.JPG",
+    "license": "CC BY 3.0",
+    "author": "Biswarup Ganguly"
+  },
+  {
+    "_id": "6ac60dee6e1055482517e20f",
+    "name": "Toy Room Delhi",
+    "cat": "All Nightlife",
+    "old": "https://imgmediagumlet.lbb.in/media/2018/12/5c138e406b2e5c3f8eae1af5_1544785472542.jpg",
+    "how": "cleared",
+    "url": "",
+    "title": "",
+    "license": "",
+    "author": ""
+  }
+]

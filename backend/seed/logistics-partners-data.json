@@ -1,0 +1,781 @@
+[
+  {
+    "business": {
+      "businessName": "Agarwal Packers & Movers Ltd",
+      "brandName": "APML",
+      "businessCategory": "Logistics & Transportation",
+      "subcategory": ["Packers & Movers"],
+      "description": "Agarwal Packers & Movers Ltd (APML) is a pan-India relocation company offering household shifting, office relocation, vehicle transportation, warehousing and over-dimensional cargo (ODC) transport, with international relocation support through its global network.",
+      "whyChooseUs": "Decades of relocation experience across India with a dedicated tracking system for shipments.",
+      "website": "https://www.agarwalpackers.com",
+      "primaryContactNumber": "9300300300",
+      "officialEmailAddress": "info@agarwalpackers.com",
+      "fullAddress": "3rd Floor, Wedding Mall, Plot No 1-12, Gold Souk Mall, Sharda Niketan Road",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "pincode": "110034",
+      "keywords": ["packers and movers delhi", "household relocation", "office relocation", "APML"]
+    },
+    "profile": {
+      "servicesOffered": ["Household shifting", "Office relocation", "Industrial shifting", "Car transportation", "Bike transportation", "Furniture moving", "Packing", "Unpacking", "Loading", "Unloading"],
+      "modesSupported": ["Road"],
+      "operatingModel": "Own + attached fleet",
+      "shipmentTypeAccepted": ["Single item", "Bulk cargo"],
+      "serviceCoverage": ["Pan India", "International"],
+      "cargoTypesHandled": ["Furniture", "General goods", "Electronics", "TVs / appliances"],
+      "handlingCapability": ["Fragile handling", "Palletised cargo"],
+      "pickupService": "Doorstep pickup",
+      "deliveryService": "Doorstep delivery",
+      "doorToDoorService": true,
+      "packingService": "Provided",
+      "loadingUnloading": ["Loading included", "Unloading included", "Both"],
+      "installationAssembly": "Available",
+      "proofOfDelivery": ["Signature", "Photo"],
+      "tracking": ["Tracking link", "Phone / WhatsApp updates"],
+      "insurance": "Transit insurance available",
+      "fleetVehicles": [
+        { "vehicleCategory": "14-ft truck", "bodyType": "Closed body", "availability": "Usually available" },
+        { "vehicleCategory": "19-ft truck", "bodyType": "Closed body", "availability": "Usually available" }
+      ],
+      "warehouseAvailable": true,
+      "warehouseType": ["General"],
+      "warehouseLocations": [{ "city": "New Delhi", "state": "Delhi", "pincode": "110034" }],
+      "pricingEntries": [
+        { "serviceName": "Household shifting", "rateType": "Get quotation", "pricingUnit": "Per trip", "status": "active", "notes": "Quote depends on distance and shipment volume." }
+      ]
+    },
+    "imageQuery": ["moving truck boxes", "removal van furniture"]
+  },
+  {
+    "business": {
+      "businessName": "Mehta Transport Corporation",
+      "brandName": "MITCO",
+      "businessCategory": "Logistics & Transportation",
+      "subcategory": ["Truck Transportation", "Full Truck Load (FTL)"],
+      "description": "A Delhi-based road transport company running Full Truck Load services for FMCG and retail brands, with Part Truck Load services offered under its MITCO brand and an owned fleet backed by in-transit cargo insurance.",
+      "whyChooseUs": "Long-standing owned-fleet road carrier serving major FMCG and retail accounts out of Delhi NCR.",
+      "website": "https://mehtatransportcorporations.com",
+      "primaryContactNumber": "9718641641",
+      "officialEmailAddress": "info@mtcoi.in",
+      "fullAddress": "617, 6th Floor, Best Business Park, Netaji Subhash Place, Pitampura",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "pincode": "110034",
+      "keywords": ["FTL transport delhi", "PTL MITCO", "truck transport pitampura"]
+    },
+    "profile": {
+      "servicesOffered": ["Road transportation", "Full Truck Load (FTL)", "Part Truck Load (PTL)", "Domestic freight"],
+      "modesSupported": ["Road"],
+      "operatingModel": "Own fleet",
+      "shipmentTypeAccepted": ["FTL", "PTL"],
+      "serviceCoverage": ["Pan India"],
+      "cargoTypesHandled": ["General goods", "FMCG", "Industrial goods"],
+      "handlingCapability": ["Palletised cargo", "Stackable cartons"],
+      "pickupService": "Business / factory pickup",
+      "deliveryService": "Business / factory delivery",
+      "doorToDoorService": false,
+      "packingService": "Not provided",
+      "loadingUnloading": ["Not provided"],
+      "installationAssembly": "Not available",
+      "proofOfDelivery": ["E-POD", "Signature"],
+      "tracking": ["Status updates"],
+      "insurance": "Transit insurance available",
+      "fleetVehicles": [
+        { "vehicleCategory": "32-ft multi-axle truck", "bodyType": "Closed body", "availability": "Usually available" },
+        { "vehicleCategory": "20-ft truck", "bodyType": "Open body", "availability": "Usually available" }
+      ],
+      "warehouseAvailable": false,
+      "pricingEntries": [
+        { "serviceName": "Full Truck Load (FTL)", "rateType": "Price range", "pricingUnit": "Per km", "minPrice": 38, "maxPrice": 58, "status": "active", "notes": "Indicative for 20-32 ft trucks; final rate depends on route and load." },
+        { "serviceName": "Part Truck Load (PTL)", "rateType": "Price range", "pricingUnit": "Per kg", "minPrice": 4, "maxPrice": 8, "minimumCharge": 1000, "status": "active" }
+      ]
+    },
+    "imageQuery": "cargo truck highway"
+  },
+  {
+    "business": {
+      "businessName": "Sugam Parivahan Pvt Ltd",
+      "brandName": "Sugam Group",
+      "businessCategory": "Logistics & Transportation",
+      "subcategory": ["Supply Chain Management", "Multimodal Logistics"],
+      "description": "An NCR-based multimodal logistics and 3PL provider offering single-window logistics across road and rail, warehousing, customs clearance and express cargo for FMCG, pharma, automobile and infrastructure sectors, with a GPS-enabled fleet reaching most Indian states.",
+      "whyChooseUs": "Multimodal road + rail network with customs clearance and bonded warehousing under one roof.",
+      "website": "https://sugamgroup.com",
+      "primaryContactNumber": "1800112243",
+      "officialEmailAddress": "sales@sugamgroup.com",
+      "fullAddress": "Plot No. 027, Block B, Sector 59",
+      "city": "Noida",
+      "state": "Uttar Pradesh",
+      "pincode": "201301",
+      "keywords": ["multimodal logistics noida", "3PL delhi ncr", "sugam group"]
+    },
+    "profile": {
+      "servicesOffered": ["Road transportation", "Rail freight", "Domestic freight", "International freight", "Container transportation"],
+      "modesSupported": ["Road", "Rail", "Multimodal"],
+      "operatingModel": "Own + attached fleet",
+      "shipmentTypeAccepted": ["FTL", "PTL", "Container"],
+      "serviceCoverage": ["Pan India", "International"],
+      "cargoTypesHandled": ["FMCG", "Pharmaceuticals", "Automobiles", "Industrial goods"],
+      "handlingCapability": ["Temperature-controlled", "Heavy lifting"],
+      "pickupService": "Warehouse pickup",
+      "deliveryService": "Warehouse delivery",
+      "doorToDoorService": true,
+      "tracking": ["Live GPS", "Status updates"],
+      "insurance": "Transit insurance available",
+      "fleetVehicles": [
+        { "vehicleCategory": "Container truck", "bodyType": "Container", "availability": "Usually available" }
+      ],
+      "warehouseAvailable": true,
+      "warehouseType": ["General", "Bonded"],
+      "warehouseLocations": [{ "city": "Noida", "state": "Uttar Pradesh", "pincode": "201301" }],
+      "internationalCoverage": { "countries": ["Nepal", "Bhutan", "Bangladesh"], "exportSupport": true, "importSupport": true, "crossBorder": true, "customsSupport": true },
+      "pricingEntries": [
+        { "serviceName": "Road transportation", "rateType": "Price range", "pricingUnit": "Per km", "minPrice": 36, "maxPrice": 56, "status": "active", "notes": "FTL road leg of multimodal shipments." },
+        { "serviceName": "Rail freight", "rateType": "Price range", "pricingUnit": "Per container", "minPrice": 26000, "maxPrice": 68000, "status": "active", "notes": "Indicative for a 20-32 ft container, Pan-India route." },
+        { "serviceName": "Warehousing", "rateType": "Price range", "pricingUnit": "Per sq ft / month", "minPrice": 18, "maxPrice": 32, "status": "active" }
+      ]
+    },
+    "imageQuery": "container truck"
+  },
+  {
+    "business": {
+      "businessName": "Shree Transport",
+      "brandName": null,
+      "businessCategory": "Logistics & Transportation",
+      "subcategory": ["Road Cargo Transportation"],
+      "description": "A Noida-based FTL/PTL road carrier covering over a thousand destinations across India from Delhi NCR hubs in Noida, Ghaziabad, Faridabad and Meerut, also offering packers & movers, air cargo booking and B2B warehousing.",
+      "whyChooseUs": "Dense Delhi NCR pickup hub network for fast pan-India road dispatch.",
+      "website": "https://shreetransport.com",
+      "primaryContactNumber": "+91 96508-19561",
+      "officialEmailAddress": "info@shreetransport.com",
+      "fullAddress": "B-57, Sector-69, Transport Nagar",
+      "city": "Noida",
+      "state": "Uttar Pradesh",
+      "pincode": "201301",
+      "keywords": ["road cargo noida", "FTL PTL transport", "shree transport"]
+    },
+    "profile": {
+      "servicesOffered": ["Road transportation", "Full Truck Load (FTL)", "Part Truck Load (PTL)", "Domestic courier"],
+      "modesSupported": ["Road"],
+      "operatingModel": "Own + attached fleet",
+      "shipmentTypeAccepted": ["FTL", "PTL"],
+      "serviceCoverage": ["Pan India"],
+      "cargoTypesHandled": ["General goods", "Industrial goods"],
+      "pickupService": "Doorstep pickup",
+      "deliveryService": "Doorstep delivery",
+      "doorToDoorService": true,
+      "tracking": ["Status updates", "Phone / WhatsApp updates"],
+      "insurance": "Customer-arranged only",
+      "fleetVehicles": [
+        { "vehicleCategory": "17-ft truck", "bodyType": "Open body", "availability": "Usually available" },
+        { "vehicleCategory": "22-ft truck", "bodyType": "Closed body", "availability": "Usually available" }
+      ],
+      "warehouseAvailable": true,
+      "warehouseType": ["General"],
+      "warehouseLocations": [{ "city": "Noida", "state": "Uttar Pradesh", "pincode": "201301" }],
+      "pricingEntries": [
+        { "serviceName": "Full Truck Load (FTL)", "rateType": "Price range", "pricingUnit": "Per km", "minPrice": 32, "maxPrice": 48, "status": "active" },
+        { "serviceName": "Part Truck Load (PTL)", "rateType": "Price range", "pricingUnit": "Per kg", "minPrice": 4, "maxPrice": 7, "minimumCharge": 800, "status": "active" },
+        { "serviceName": "Household shifting", "rateType": "Price range", "pricingUnit": "Per trip", "minPrice": 4000, "maxPrice": 12000, "status": "active", "notes": "Indicative for local 1-3 BHK moves; intercity moves quoted separately." }
+      ]
+    },
+    "imageQuery": "truck India"
+  },
+  {
+    "business": {
+      "businessName": "H&C Logistics",
+      "brandName": null,
+      "businessCategory": "Logistics & Transportation",
+      "subcategory": ["Freight Forwarding", "International Shipping"],
+      "description": "A Delhi-based freight forwarder handling air and sea cargo, import/export customs clearance, and over-dimensional/break-bulk cargo planning including route surveys and permits, alongside DDP imports from China, the USA and Europe.",
+      "whyChooseUs": "Specialises in ODC and break-bulk cargo planning alongside standard air/sea freight forwarding.",
+      "website": "https://hnclogistics.in",
+      "primaryContactNumber": "+91-9999313395",
+      "officialEmailAddress": "info@hnclogistics.in",
+      "fullAddress": "A-197, 2nd Floor, Street No. 10, Road No. 4, Mahipalpur Extn",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "pincode": "110037",
+      "keywords": ["freight forwarding delhi", "international shipping", "ODC cargo", "customs clearance"]
+    },
+    "profile": {
+      "servicesOffered": ["Air freight", "Sea freight", "International freight", "Heavy / ODC cargo", "Import/export handling", "Customs clearance"],
+      "modesSupported": ["Air", "Sea", "Multimodal"],
+      "operatingModel": "Freight forwarder",
+      "shipmentTypeAccepted": ["Container", "Project cargo", "Bulk cargo"],
+      "serviceCoverage": ["International", "Pan India"],
+      "cargoTypesHandled": ["Pharmaceuticals", "Industrial goods", "Heavy machinery", "Hazardous goods (licence verification required)"],
+      "handlingCapability": ["Oversized cargo", "Heavy lifting", "High-value cargo"],
+      "pickupService": "Port / airport pickup",
+      "deliveryService": "Port / airport delivery",
+      "doorToDoorService": false,
+      "tracking": ["Status updates"],
+      "insurance": "Transit insurance available",
+      "fleetVehicles": [
+        { "vehicleCategory": "Trailer", "bodyType": "Flatbed", "availability": "On request" }
+      ],
+      "internationalCoverage": { "countries": ["China", "United States", "Germany", "United Arab Emirates"], "exportSupport": true, "importSupport": true, "crossBorder": true, "customsSupport": true },
+      "pricingEntries": [
+        { "serviceName": "Air freight", "rateType": "Starting from", "pricingUnit": "Per kg", "amount": 220, "status": "active", "notes": "Varies by destination and cargo type." },
+        { "serviceName": "Sea freight", "rateType": "Starting from", "pricingUnit": "Per container", "amount": 65000, "status": "active", "notes": "FCL, 20 ft container, varies by destination port." },
+        { "serviceName": "Customs clearance", "rateType": "Price range", "pricingUnit": "Per shipment", "minPrice": 4000, "maxPrice": 10000, "status": "active" }
+      ]
+    },
+    "imageQuery": "cargo plane loading"
+  },
+  {
+    "business": {
+      "businessName": "Siddhi Cold Chain",
+      "brandName": "Siddhi Enterprises",
+      "businessCategory": "Logistics & Transportation",
+      "subcategory": ["Cold Storage"],
+      "description": "A temperature-controlled warehousing provider serving Delhi NCR's cold-chain needs for FMCG, pharma and food, operating out of a dedicated cold-storage facility in Sonipat since the 1970s.",
+      "whyChooseUs": "Dedicated cold-chain warehousing with decades of temperature-controlled storage experience.",
+      "website": "https://siddhicoldchain.com",
+      "primaryContactNumber": "+91 9810063083",
+      "officialEmailAddress": "siddhicoldchain@gmail.com",
+      "fullAddress": "CA Cold Storage Compound, Opp Plot No 71, HSIIDC Industrial Area, Rai, Sector 38",
+      "city": "Sonipat",
+      "state": "Haryana",
+      "pincode": "131029",
+      "openingTime": "09:00",
+      "closingTime": "18:00",
+      "weeklyOff": "Sunday",
+      "keywords": ["cold storage delhi ncr", "temperature controlled warehouse", "siddhi cold chain"]
+    },
+    "profile": {
+      "servicesOffered": ["Cold storage", "Warehousing", "Storage and distribution"],
+      "modesSupported": ["Road"],
+      "operatingModel": "Not applicable",
+      "serviceCoverage": ["Within state", "Inter-state"],
+      "cargoTypesHandled": ["Food / perishables", "Fruits / vegetables", "Pharmaceuticals", "Temperature-sensitive goods"],
+      "handlingCapability": ["Temperature-controlled"],
+      "pickupService": "Warehouse pickup",
+      "deliveryService": "Warehouse delivery",
+      "doorToDoorService": false,
+      "tracking": ["Not available"],
+      "insurance": "Customer-arranged only",
+      "warehouseAvailable": true,
+      "warehouseType": ["Cold storage"],
+      "warehouseFacilities": ["Temperature control", "Loading dock", "24x7 access"],
+      "warehouseLocations": [{ "city": "Sonipat", "state": "Haryana", "pincode": "131029" }],
+      "pricingEntries": [
+        { "serviceName": "Cold storage", "rateType": "Price range", "pricingUnit": "Per pallet position / month", "minPrice": 900, "maxPrice": 1600, "status": "active" }
+      ]
+    },
+    "imageQuery": "cold storage warehouse"
+  },
+  {
+    "business": {
+      "businessName": "Prozo Integrated Logistics Pvt Ltd",
+      "brandName": "Prozo",
+      "businessCategory": "Logistics & Transportation",
+      "subcategory": ["Supply Chain Management", "Warehouse & Storage"],
+      "description": "A Gurugram-headquartered supply-chain technology company operating fulfilment centres for omnichannel brands, covering B2B replenishment, D2C and dark-store dispatch with its own warehouse management and shipping technology.",
+      "whyChooseUs": "Technology-driven fulfilment network with proprietary WMS/OMS and multi-carrier shipping integration.",
+      "website": "https://www.prozo.com",
+      "primaryContactNumber": "+91-9311847248",
+      "officialEmailAddress": "sales@prozo.com",
+      "fullAddress": "Enkay Tower, Plot B&B1, A Wing, 3rd Floor, Vanijya Nikunj, Udyog Vihar Phase V",
+      "city": "Gurugram",
+      "state": "Haryana",
+      "pincode": "122016",
+      "keywords": ["fulfilment gurugram", "3PL warehouse", "supply chain prozo"]
+    },
+    "profile": {
+      "servicesOffered": ["Warehousing", "Fulfilment", "Inventory management", "Supply chain management", "Cross-docking"],
+      "modesSupported": ["Road"],
+      "operatingModel": "Broker / aggregator",
+      "serviceCoverage": ["Pan India"],
+      "cargoTypesHandled": ["General goods", "Electronics", "FMCG"],
+      "handlingCapability": ["Palletised cargo", "Stackable cartons"],
+      "pickupService": "Warehouse pickup",
+      "deliveryService": "Doorstep delivery",
+      "doorToDoorService": true,
+      "tracking": ["Tracking link", "Status updates"],
+      "insurance": "Transit insurance available",
+      "warehouseAvailable": true,
+      "warehouseType": ["Fulfilment centre"],
+      "warehouseFacilities": ["Racking", "Inventory system", "CCTV"],
+      "warehouseLocations": [{ "city": "Gurugram", "state": "Haryana", "pincode": "122016" }],
+      "pricingEntries": [
+        { "serviceName": "Warehousing", "rateType": "Price range", "pricingUnit": "Per sq ft / month", "minPrice": 22, "maxPrice": 38, "status": "active" },
+        { "serviceName": "Fulfilment", "rateType": "Price range", "pricingUnit": "Per order", "minPrice": 18, "maxPrice": 32, "status": "active", "notes": "Pick, pack and ship fee; excludes courier freight." }
+      ]
+    },
+    "imageQuery": "warehouse racking forklift"
+  },
+  {
+    "business": {
+      "businessName": "SmartShift Logistics Solutions Pvt Ltd",
+      "brandName": "Porter",
+      "businessCategory": "Logistics & Transportation",
+      "subcategory": ["Mini Truck Rental"],
+      "description": "An app-based intra-city logistics platform offering on-demand mini-truck, three-wheeler and two-wheeler bookings for goods movement, with a Delhi NCR regional office in Noida and instant booking through its mobile app.",
+      "whyChooseUs": "Instant app-based booking for mini trucks and two/three-wheelers for same-day intra-city moves.",
+      "website": "https://porter.in",
+      "primaryContactNumber": "080 4410 4410",
+      "officialEmailAddress": "help@theporter.in",
+      "fullAddress": "Sharma Place, D-18, Block D, Noida Sector 3",
+      "city": "Noida",
+      "state": "Uttar Pradesh",
+      "pincode": "201301",
+      "keywords": ["mini truck rental noida", "porter app", "intra city goods transport"]
+    },
+    "profile": {
+      "servicesOffered": ["Road transportation", "Last-mile delivery", "Hyperlocal delivery", "Household shifting"],
+      "modesSupported": ["Road"],
+      "operatingModel": "Broker / aggregator",
+      "serviceCoverage": ["Local city"],
+      "cargoTypesHandled": ["General goods", "Furniture"],
+      "pickupService": "Doorstep pickup",
+      "deliveryService": "Doorstep delivery",
+      "doorToDoorService": true,
+      "codAvailable": true,
+      "tracking": ["Live GPS", "Tracking link"],
+      "insurance": "Transit insurance available",
+      "fleetVehicles": [
+        { "vehicleCategory": "Tata Ace / mini truck", "bodyType": "Open body", "availability": "Available now" },
+        { "vehicleCategory": "Three-wheeler", "bodyType": "Open body", "availability": "Available now" },
+        { "vehicleCategory": "Two-wheeler", "bodyType": "Open body", "availability": "Available now" }
+      ],
+      "pricingEntries": [
+        { "serviceName": "Road transportation", "rateType": "Price range", "pricingUnit": "Per km", "minPrice": 14, "maxPrice": 22, "minimumCharge": 250, "status": "active", "notes": "Mini truck / three-wheeler intra-city booking." }
+      ]
+    },
+    "imageQuery": "Tata Ace truck"
+  },
+  {
+    "business": {
+      "businessName": "Associated Road Carriers Ltd",
+      "brandName": "ARC",
+      "businessCategory": "Logistics & Transportation",
+      "subcategory": ["Industrial Goods Transportation", "LTL"],
+      "description": "A national less-than-truckload (LTL) and full-load road transport network with a registered branch office in Pitampura, New Delhi, moving industrial and general cargo across India.",
+      "whyChooseUs": "Dedicated LTL network for businesses that don't need a full truckload.",
+      "website": "https://arclimited.com",
+      "fullAddress": "1202A-1203, Plot A1, Mega Shopping Mall, Netaji Subhas Place, Pitampura",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "pincode": "110034",
+      "keywords": ["LTL road transport", "industrial goods transport delhi", "ARC logistics"]
+    },
+    "profile": {
+      "servicesOffered": ["Road transportation", "Part Truck Load (PTL)", "Domestic freight"],
+      "modesSupported": ["Road"],
+      "operatingModel": "Own + attached fleet",
+      "shipmentTypeAccepted": ["PTL"],
+      "serviceCoverage": ["Pan India"],
+      "cargoTypesHandled": ["Industrial goods", "General goods", "Construction material"],
+      "pickupService": "Business / factory pickup",
+      "deliveryService": "Business / factory delivery",
+      "doorToDoorService": false,
+      "tracking": ["Status updates"],
+      "insurance": "Transit insurance available",
+      "fleetVehicles": [
+        { "vehicleCategory": "19-ft truck", "bodyType": "Open body", "availability": "Usually available" }
+      ],
+      "pricingEntries": [
+        { "serviceName": "Part Truck Load (PTL)", "rateType": "Price range", "pricingUnit": "Per kg", "minPrice": 3.5, "maxPrice": 7, "minimumCharge": 750, "status": "active" }
+      ]
+    },
+    "imageQuery": ["truck India", "cargo truck highway"]
+  },
+  {
+    "business": {
+      "businessName": "Biswa Express",
+      "brandName": null,
+      "businessCategory": "Logistics & Transportation",
+      "subcategory": ["Courier & Parcel"],
+      "description": "A South Delhi courier operator offering intra-city same-day courier and document delivery services.",
+      "website": null,
+      "primaryContactNumber": "+91 7948218014",
+      "fullAddress": "South Delhi (exact street address not publicly listed)",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "keywords": ["courier south delhi", "same day courier", "document delivery"]
+    },
+    "profile": {
+      "servicesOffered": ["Document courier", "Parcel delivery", "Domestic courier"],
+      "modesSupported": ["Road"],
+      "operatingModel": "Courier network",
+      "serviceCoverage": ["Local city"],
+      "cargoTypesHandled": ["Documents / parcels"],
+      "pickupService": "Doorstep pickup",
+      "deliveryService": "Doorstep delivery",
+      "doorToDoorService": true,
+      "tracking": ["Phone / WhatsApp updates"],
+      "insurance": "Not available",
+      "pricingEntries": [
+        { "serviceName": "Document courier", "rateType": "Price range", "pricingUnit": "Per parcel", "minPrice": 40, "maxPrice": 120, "status": "active", "notes": "Local same-day courier within South Delhi." }
+      ]
+    },
+    "imageQuery": "courier delivery parcel"
+  },
+  {
+    "business": {
+      "businessName": "Skynet Worldwide Express India",
+      "brandName": "Skynet Express",
+      "businessCategory": "Logistics & Transportation",
+      "subcategory": ["Express Delivery", "Courier & Parcel"],
+      "description": "An international and domestic courier and express cargo company operating from a Delhi head office, branch office and dedicated operations hub near IGI Airport.",
+      "website": "https://www.skynetww.com",
+      "primaryContactNumber": "+91 7838246246",
+      "fullAddress": "JMK Tower, NH-8, Mustatil No. 44, Killa No. 5, Kapashera",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "pincode": "110037",
+      "keywords": ["express delivery delhi", "international courier", "skynet express"]
+    },
+    "profile": {
+      "servicesOffered": ["International courier", "Domestic courier", "Bulk courier", "Express delivery"],
+      "modesSupported": ["Road", "Air"],
+      "operatingModel": "Courier network",
+      "serviceCoverage": ["Pan India", "International"],
+      "cargoTypesHandled": ["Documents / parcels", "General goods"],
+      "pickupService": "Doorstep pickup",
+      "deliveryService": "Doorstep delivery",
+      "doorToDoorService": true,
+      "tracking": ["Tracking link", "Status updates"],
+      "insurance": "Transit insurance available",
+      "internationalCoverage": { "countries": [], "exportSupport": true, "importSupport": true, "crossBorder": true, "customsSupport": true },
+      "pricingEntries": [
+        { "serviceName": "International courier", "rateType": "Get quotation", "pricingUnit": "Per shipment", "status": "active" }
+      ]
+    },
+    "imageQuery": "parcel delivery van"
+  },
+  {
+    "business": {
+      "businessName": "Macs Clearing and Forwarding Pvt Ltd",
+      "brandName": null,
+      "businessCategory": "Logistics & Transportation",
+      "subcategory": ["Air Cargo", "Customs Clearance"],
+      "description": "A Dwarka-based customs and cargo handling agent managing export/import air and sea cargo clearance from ICD Patparganj, ICD Tughlakabad and IGI Airport, Delhi.",
+      "website": null,
+      "primaryContactNumber": "+91 8044940631",
+      "gstNumber": "07ABACS4177L1ZZ",
+      "fullAddress": "Third Floor, Unit 310 & 311, Aggarwal Tower MLU, Plot No. 2, Sector 5, Dwarka",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "pincode": "110075",
+      "keywords": ["air cargo delhi", "customs clearance", "macs clearing and forwarding"]
+    },
+    "profile": {
+      "servicesOffered": ["Air freight", "Customs clearance", "Import/export handling"],
+      "modesSupported": ["Air", "Sea"],
+      "operatingModel": "Freight forwarder",
+      "serviceCoverage": ["International", "Pan India"],
+      "cargoTypesHandled": ["General goods", "Industrial goods"],
+      "pickupService": "Port / airport pickup",
+      "deliveryService": "Port / airport delivery",
+      "tracking": ["Status updates"],
+      "insurance": "Customer-arranged only",
+      "pricingEntries": [
+        { "serviceName": "Air freight", "rateType": "Starting from", "pricingUnit": "Per kg", "amount": 200, "status": "active", "notes": "Varies by destination and cargo type." },
+        { "serviceName": "Customs clearance", "rateType": "Price range", "pricingUnit": "Per shipment", "minPrice": 4000, "maxPrice": 9500, "status": "active" }
+      ]
+    },
+    "imageQuery": ["air cargo warehouse pallet", "cargo plane loading"]
+  },
+  {
+    "business": {
+      "businessName": "CJ Darcl Logistics Ltd",
+      "brandName": "Darcl",
+      "businessCategory": "Logistics & Transportation",
+      "subcategory": ["Railway Freight", "Container Transportation"],
+      "description": "A registered Service Freight Train Operator with Indian Railways, offering rail and multimodal container transport, FTL road transport, warehousing and project logistics from its Gurugram head office.",
+      "website": "https://www.cjdarcl.com",
+      "primaryContactNumber": "1800 212 4455",
+      "officialEmailAddress": "reachus@cjdarcl.com",
+      "fullAddress": "Darcl House, Plot No. 55P, Sector-44, Institutional Area",
+      "city": "Gurugram",
+      "state": "Haryana",
+      "pincode": "122003",
+      "keywords": ["rail freight gurugram", "container transport", "CJ Darcl logistics"]
+    },
+    "profile": {
+      "servicesOffered": ["Rail freight", "Road transportation", "Container transportation", "Domestic freight"],
+      "modesSupported": ["Road", "Rail", "Multimodal"],
+      "operatingModel": "Own + attached fleet",
+      "serviceCoverage": ["Pan India"],
+      "cargoTypesHandled": ["Industrial goods", "General goods", "Automobiles"],
+      "pickupService": "Warehouse pickup",
+      "deliveryService": "Warehouse delivery",
+      "tracking": ["Live GPS", "Status updates"],
+      "insurance": "Transit insurance available",
+      "fleetVehicles": [
+        { "vehicleCategory": "Container truck", "bodyType": "Container", "availability": "Usually available" }
+      ],
+      "warehouseAvailable": true,
+      "warehouseType": ["General"],
+      "warehouseLocations": [{ "city": "Gurugram", "state": "Haryana", "pincode": "122003" }],
+      "pricingEntries": [
+        { "serviceName": "Rail freight", "rateType": "Price range", "pricingUnit": "Per container", "minPrice": 22000, "maxPrice": 55000, "status": "active", "notes": "Indicative for a 20-32 ft container, Pan-India route." },
+        { "serviceName": "Road transportation", "rateType": "Price range", "pricingUnit": "Per km", "minPrice": 40, "maxPrice": 60, "status": "active" }
+      ]
+    },
+    "imageQuery": "railway freight train India"
+  },
+  {
+    "business": {
+      "businessName": "Varuna Group",
+      "brandName": null,
+      "businessCategory": "Logistics & Transportation",
+      "subcategory": ["Container Transportation", "Warehouse & Storage"],
+      "description": "An NCR-origin road transport and warehousing company operating one of India's largest owned fleets of dry-cargo container trucks, alongside multiple warehousing facilities, from its Gurugram corporate office.",
+      "website": "https://varuna.net",
+      "officialEmailAddress": "info@varuna.net",
+      "fullAddress": "Plot no. 572, Near Nawab Honda, Pace City II, Sector 37",
+      "city": "Gurugram",
+      "state": "Haryana",
+      "pincode": "122001",
+      "keywords": ["container transport gurugram", "road transport fleet", "varuna group"]
+    },
+    "profile": {
+      "servicesOffered": ["Road transportation", "Container transportation", "Domestic freight"],
+      "modesSupported": ["Road"],
+      "operatingModel": "Own fleet",
+      "serviceCoverage": ["Pan India"],
+      "cargoTypesHandled": ["General goods", "Industrial goods"],
+      "pickupService": "Warehouse pickup",
+      "deliveryService": "Warehouse delivery",
+      "tracking": ["Status updates"],
+      "insurance": "Transit insurance available",
+      "fleetVehicles": [
+        { "vehicleCategory": "Container truck", "bodyType": "Container", "availability": "Usually available" }
+      ],
+      "warehouseAvailable": true,
+      "warehouseType": ["General"],
+      "warehouseLocations": [{ "city": "Gurugram", "state": "Haryana", "pincode": "122001" }],
+      "pricingEntries": [
+        { "serviceName": "Container transportation", "rateType": "Price range", "pricingUnit": "Per container", "minPrice": 28000, "maxPrice": 70000, "status": "active", "notes": "Road container trip, Pan-India route." },
+        { "serviceName": "Road transportation", "rateType": "Price range", "pricingUnit": "Per km", "minPrice": 38, "maxPrice": 58, "status": "active" }
+      ]
+    },
+    "imageQuery": "container truck"
+  },
+  {
+    "business": {
+      "businessName": "Quickcom Solutions Pvt Ltd",
+      "brandName": "Pikndel",
+      "businessCategory": "Logistics & Transportation",
+      "subcategory": ["Last-Mile Delivery", "E-commerce Logistics"],
+      "description": "A Delhi NCR quick-commerce and dark-store delivery company offering 1-hour, same-day and next-day delivery for D2C and e-commerce brands through a shared dark-store network.",
+      "website": "https://pikndel.com",
+      "officialEmailAddress": "sales@pikndel.com",
+      "fullAddress": "First Floor, Okhla Industrial Area, Phase 2",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "pincode": "110020",
+      "keywords": ["quick commerce delivery", "dark store delivery delhi", "pikndel"]
+    },
+    "profile": {
+      "servicesOffered": ["Last-mile delivery", "Hyperlocal delivery", "Same-day delivery", "E-commerce logistics"],
+      "modesSupported": ["Road"],
+      "operatingModel": "Courier network",
+      "serviceCoverage": ["Local city"],
+      "cargoTypesHandled": ["General goods", "Documents / parcels"],
+      "pickupService": "Warehouse pickup",
+      "deliveryService": "Doorstep delivery",
+      "doorToDoorService": true,
+      "codAvailable": true,
+      "tracking": ["Live GPS", "Tracking link"],
+      "insurance": "Not available",
+      "fleetVehicles": [
+        { "vehicleCategory": "Two-wheeler", "bodyType": "Open body", "availability": "Available now" }
+      ],
+      "pricingEntries": [
+        { "serviceName": "Last-mile delivery", "rateType": "Price range", "pricingUnit": "Per order", "minPrice": 25, "maxPrice": 55, "status": "active", "notes": "Hyperlocal / quick-commerce delivery within city." }
+      ]
+    },
+    "imageQuery": "delivery van parcel"
+  },
+  {
+    "business": {
+      "businessName": "Nikunj Cargo Packers and Movers",
+      "brandName": null,
+      "businessCategory": "Logistics & Transportation",
+      "subcategory": ["Loading & Unloading", "Packers & Movers"],
+      "description": "A Dwarka-based relocation firm offering loading, unloading, packing and local/intercity moving services.",
+      "website": null,
+      "primaryContactNumber": "9319957797",
+      "officialEmailAddress": "ncpmdelhi97@gmail.com",
+      "fullAddress": "Plot No. 17, Goyla Khurd, Dwarka Sector-19",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "pincode": "110071",
+      "keywords": ["loading unloading delhi", "packers movers dwarka", "nikunj cargo"]
+    },
+    "profile": {
+      "servicesOffered": ["Loading", "Unloading", "Household shifting", "Packing"],
+      "modesSupported": ["Road"],
+      "operatingModel": "Own + attached fleet",
+      "serviceCoverage": ["Local city", "Inter-state"],
+      "cargoTypesHandled": ["Furniture", "General goods"],
+      "pickupService": "Doorstep pickup",
+      "deliveryService": "Doorstep delivery",
+      "doorToDoorService": true,
+      "packingService": "Provided",
+      "loadingUnloading": ["Loading included", "Unloading included", "Both"],
+      "tracking": ["Phone / WhatsApp updates"],
+      "insurance": "Not available",
+      "fleetVehicles": [
+        { "vehicleCategory": "14-ft truck", "bodyType": "Open body", "availability": "On request" }
+      ],
+      "pricingEntries": [
+        { "serviceName": "Household shifting", "rateType": "Price range", "pricingUnit": "Per trip", "minPrice": 3500, "maxPrice": 11000, "status": "active", "notes": "Indicative for local 1-3 BHK moves with packing." },
+        { "serviceName": "Loading", "rateType": "Price range", "pricingUnit": "Per trip", "minPrice": 1500, "maxPrice": 4500, "status": "active", "notes": "Loading/unloading only, no packing." }
+      ]
+    },
+    "imageQuery": "moving truck boxes"
+  },
+  {
+    "business": {
+      "businessName": "Holisol Logistics Pvt Ltd",
+      "brandName": "Holisol",
+      "businessCategory": "Logistics & Transportation",
+      "subcategory": ["E-commerce Logistics", "Supply Chain Management"],
+      "description": "A New Delhi-based e-commerce and omnichannel supply-chain company founded in 2009, running fulfilment centres, hyperlocal fulfilment and tech-enabled transportation for fashion, e-commerce, healthcare and auto clients.",
+      "website": "https://holisollogistics.com",
+      "primaryContactNumber": "011-29555701",
+      "officialEmailAddress": "info@holisollogistics.com",
+      "fullAddress": "A-1, Cariappa Marg, Sainik Farms, Gate No. 2",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "pincode": "110062",
+      "keywords": ["ecommerce fulfilment delhi", "omnichannel supply chain", "holisol logistics"]
+    },
+    "profile": {
+      "servicesOffered": ["E-commerce logistics", "Fulfilment", "Inventory management", "Last-mile delivery"],
+      "modesSupported": ["Road"],
+      "operatingModel": "Broker / aggregator",
+      "serviceCoverage": ["Pan India"],
+      "cargoTypesHandled": ["General goods", "Electronics", "FMCG"],
+      "pickupService": "Warehouse pickup",
+      "deliveryService": "Doorstep delivery",
+      "doorToDoorService": true,
+      "codAvailable": true,
+      "reverseLogisticsAvailable": true,
+      "tracking": ["Tracking link", "Status updates"],
+      "insurance": "Transit insurance available",
+      "warehouseAvailable": true,
+      "warehouseType": ["Fulfilment centre"],
+      "warehouseLocations": [{ "city": "New Delhi", "state": "Delhi", "pincode": "110062" }],
+      "pricingEntries": [
+        { "serviceName": "Fulfilment", "rateType": "Price range", "pricingUnit": "Per order", "minPrice": 20, "maxPrice": 38, "status": "active", "notes": "Pick, pack and ship fee; excludes courier freight." },
+        { "serviceName": "Last-mile delivery", "rateType": "Price range", "pricingUnit": "Per order", "minPrice": 22, "maxPrice": 40, "status": "active" }
+      ]
+    },
+    "imageQuery": "warehouse racking forklift"
+  },
+  {
+    "business": {
+      "businessName": "Fleetx Technologies Pvt Ltd",
+      "brandName": "Fleetx",
+      "businessCategory": "Logistics & Transportation",
+      "subcategory": ["Fleet Management"],
+      "description": "A Gurugram-based fleet-management and telematics technology company providing an AI/IoT platform covering transport ERP, video telematics, fleet management, fuel management and fleet maintenance for logistics and transport businesses.",
+      "website": "https://www.fleetx.ai",
+      "primaryContactNumber": "+91-9266683313",
+      "officialEmailAddress": "sales@fleetx.io",
+      "fullAddress": "320, 3rd Floor, Tower A, Vatika Business Park, Sector 49",
+      "city": "Gurugram",
+      "state": "Haryana",
+      "pincode": "122018",
+      "keywords": ["fleet management gurugram", "fleet telematics", "fleetx"]
+    },
+    "profile": {
+      "servicesOffered": ["Fleet management", "Road transportation"],
+      "modesSupported": ["Road"],
+      "operatingModel": "Not applicable",
+      "serviceCoverage": ["Pan India"],
+      "cargoTypesHandled": [],
+      "pickupService": "",
+      "deliveryService": "",
+      "tracking": ["Live GPS", "Status updates"],
+      "insurance": "Not available",
+      "pricingEntries": [
+        { "serviceName": "Fleet management", "rateType": "Price range", "pricingUnit": "Per vehicle / month", "minPrice": 500, "maxPrice": 1500, "status": "active" }
+      ]
+    },
+    "imageQuery": "logistics truck fleet"
+  },
+  {
+    "business": {
+      "businessName": "SAM Aashirwad Logistics (P) Ltd",
+      "brandName": "SAM Aashirwad Logistics",
+      "businessCategory": "Logistics & Transportation",
+      "subcategory": ["International Shipping", "Customs Clearance"],
+      "description": "A Delhi-based customs clearing and freight forwarding firm, established 2008, handling sea and air freight forwarding, customs clearance, cargo consolidation, international courier, door-to-door delivery and cargo warehousing, with container tracking across NCR's ICDs.",
+      "whyChooseUs": "End-to-end international freight forwarding and customs clearance under one roof, with ICD container tracking across NCR.",
+      "website": "https://www.samalogistics.com",
+      "primaryContactNumber": "+91-9910169966",
+      "officialEmailAddress": "sales@samalogistics.com",
+      "fullAddress": "B-152, IInd Floor, Mayapuri Industrial Area, Phase-1",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "pincode": "110064",
+      "keywords": ["international shipping delhi", "customs clearing agent", "freight forwarder mayapuri", "SAM Aashirwad"]
+    },
+    "profile": {
+      "servicesOffered": ["Sea freight", "Air freight", "International freight", "Customs clearance", "International courier", "Door-to-door delivery"],
+      "modesSupported": ["Air", "Sea", "Road"],
+      "operatingModel": "Freight forwarder",
+      "serviceCoverage": ["International", "Pan India"],
+      "cargoTypesHandled": ["General goods", "Industrial goods"],
+      "pickupService": "Doorstep pickup",
+      "deliveryService": "Doorstep delivery",
+      "doorToDoorService": true,
+      "tracking": ["Status updates"],
+      "insurance": "Transit insurance available",
+      "internationalCoverage": { "countries": [], "exportSupport": true, "importSupport": true, "crossBorder": true, "customsSupport": true },
+      "warehouseAvailable": true,
+      "warehouseType": ["General"],
+      "warehouseLocations": [{ "city": "New Delhi", "state": "Delhi", "pincode": "110064" }],
+      "pricingEntries": [
+        { "serviceName": "Air freight", "rateType": "Starting from", "pricingUnit": "Per kg", "amount": 210, "status": "active", "notes": "Varies by destination and cargo type." },
+        { "serviceName": "Sea freight", "rateType": "Starting from", "pricingUnit": "Per container", "amount": 60000, "status": "active", "notes": "FCL, 20 ft container, varies by destination port." },
+        { "serviceName": "Customs clearance", "rateType": "Price range", "pricingUnit": "Per shipment", "minPrice": 4000, "maxPrice": 9000, "status": "active" }
+      ]
+    },
+    "imageQuery": "cargo ship port container"
+  },
+  {
+    "business": {
+      "businessName": "Parnami Logistics",
+      "brandName": null,
+      "businessCategory": "Logistics & Transportation",
+      "subcategory": ["Warehouse & Storage", "Supply Chain Management"],
+      "description": "A Noida-headquartered 3PL and C&F agent operating across North India, offering warehousing with inventory management, customised transportation and multi-channel freight forwarding across a network of dedicated warehouses.",
+      "whyChooseUs": "Large dedicated warehousing footprint across North India combined with customised transportation and 3PL services.",
+      "website": "https://parnamilogistics.com",
+      "primaryContactNumber": "+91 81309 27700",
+      "officialEmailAddress": "contact@parnamilogistics.com",
+      "fullAddress": "3rd Floor, Tower-II, Highway Towers, Sector-62",
+      "city": "Noida",
+      "state": "Uttar Pradesh",
+      "pincode": "201301",
+      "keywords": ["3PL noida", "warehousing north india", "parnami logistics"]
+    },
+    "profile": {
+      "servicesOffered": ["Warehousing", "Storage and distribution", "Inventory management", "3PL"],
+      "modesSupported": ["Road"],
+      "operatingModel": "Broker / aggregator",
+      "serviceCoverage": ["Inter-state"],
+      "cargoTypesHandled": ["General goods", "Industrial goods", "FMCG"],
+      "pickupService": "Warehouse pickup",
+      "deliveryService": "Warehouse delivery",
+      "tracking": ["Status updates"],
+      "insurance": "Customer-arranged only",
+      "warehouseAvailable": true,
+      "warehouseType": ["General"],
+      "warehouseFacilities": ["Racking", "Inventory system"],
+      "warehouseLocations": [{ "city": "Noida", "state": "Uttar Pradesh", "pincode": "201301" }],
+      "pricingEntries": [
+        { "serviceName": "Warehousing", "rateType": "Price range", "pricingUnit": "Per sq ft / month", "minPrice": 16, "maxPrice": 30, "status": "active" }
+      ]
+    },
+    "imageQuery": ["Blinkit warehouse India", "warehouse racking forklift", "warehouse India"]
+  }
+]

@@ -1,0 +1,39 @@
+# DBI's own model server (OpenAI-compatible API) — run this on the GPU machine, not on the web server.
+#
+#   API_KEY=<long-secret> docker compose up -d
+#   curl http://localhost:8000/v1/models -H "Authorization: Bearer <long-secret>"
+#
+# Then in backend/.env:
+#   BOT_BASE_URL=http://<gpu-machine-ip>:8000/v1
+#   BOT_API_KEY=<same secret as API_KEY>
+#   BOT_MODEL=<same value as MODEL below>
+#
+# Pick MODEL / GPU_COUNT by the total GPU memory (VRAM) available:
+#   24 GB  -> MODEL=Qwen/Qwen2.5-14B-Instruct-AWQ   GPU_COUNT=1
+#   48 GB  -> MODEL=Qwen/Qwen2.5-32B-Instruct-AWQ   GPU_COUNT=1 (or 2 x 24 GB)
+#   80 GB  -> MODEL=Qwen/Qwen2.5-32B-Instruct       GPU_COUNT=1
+#   160 GB -> MODEL=meta-llama/Llama-3.3-70B-Instruct  GPU_COUNT=2
+services:
+  dbi-llm:
+    image: vllm/vllm-openai:latest
+    restart: unless-stopped
+    ipc: host
+    ports:
+      - "8000:8000"
+    volumes:
+      - ~/.cache/huggingface:/root/.cache/huggingface
+    environment:
+      HUGGING_FACE_HUB_TOKEN: ${HF_TOKEN:-}
+    command: >
+      --model ${MODEL:-Qwen/Qwen2.5-32B-Instruct-AWQ}
+      --api-key ${API_KEY:?set API_KEY}
+      --tensor-parallel-size ${GPU_COUNT:-1}
+      --max-model-len 16384
+      --gpu-memory-utilization 0.90
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
