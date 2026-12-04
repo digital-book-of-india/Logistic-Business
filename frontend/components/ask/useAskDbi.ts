@@ -166,7 +166,7 @@ export function useAskDbi() {
           say(
             err?.name === "AbortError"
               ? "That's taking longer than expected. Please try asking again."
-              : "Failed to connect to DBI. Please check your connection and try again."
+              : "Failed to connect to Logistics. Please check your connection and try again."
           );
         } finally {
           clearTimeout(timeoutId);

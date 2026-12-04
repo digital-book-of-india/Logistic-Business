@@ -747,7 +747,7 @@ export default function NearbyMap({ onClose }: { onClose: () => void }) {
     };
 
     const handleShare = async (biz: Business) => {
-        const shareData = { title: biz.brandName || biz.businessName, text: `Check out ${biz.brandName || biz.businessName} on Digital Book of Logistics!`, url: `${window.location.origin}/business/${biz._id}` };
+        const shareData = { title: biz.brandName || biz.businessName, text: `Check out ${biz.brandName || biz.businessName} on Logistics!`, url: `${window.location.origin}/business/${biz._id}` };
         try {
             if (navigator.share) await navigator.share(shareData);
             else { await navigator.clipboard.writeText(shareData.url); alert("Link copied!"); }

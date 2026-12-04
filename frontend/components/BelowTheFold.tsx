@@ -8,6 +8,7 @@ import { SectionSkeleton } from "@/components/SectionSkeleton";
 // Use next/dynamic with ssr: false so Next.js doesn't inject CSS/JS chunks for these in the initial HTML.
 // This allows critters to successfully inline the remaining global CSS, fixing the Render Blocking CSS error!
 const PlatformIntro = dynamic(() => import("@/components/PlatformIntro"), { ssr: false });
+const LiveLogisticsPartners = dynamic(() => import("@/components/LiveLogisticsPartners"), { ssr: false });
 const MapGuide = dynamic(() => import("@/components/MapGuide"), { ssr: false });
 const SplitUpcomingHeading = dynamic(() => import("@/components/SplitUpcomingHeading"), { ssr: false });
 const BrowseByNeed = dynamic(() => import("@/components/BrowseByNeed"), { ssr: false });
@@ -47,6 +48,7 @@ export default function BelowTheFold() {
 
     return (
         <Suspense fallback={<SectionSkeleton />}>
+            <LiveLogisticsPartners />
             <PlatformIntro />
             <MapGuide />
             <SplitUpcomingHeading />

@@ -482,7 +482,7 @@ export default function NearbyMap({ onClose }: { onClose: () => void }) {
     const formatTime = (t: string) => { if (!t) return ""; const [h, m] = t.split(":"); const hr = parseInt(h); return `${(hr % 12 || 12).toString().padStart(2, "0")}:${m} ${hr >= 12 ? "PM" : "AM"}`; };
 
     const handleShare = async (biz: Business) => {
-        const shareData = { title: biz.brandName || biz.businessName, text: `Check out ${biz.brandName || biz.businessName} on Digital Book of Logistics!`, url: `${window.location.origin}/business/${biz._id}` };
+        const shareData = { title: biz.brandName || biz.businessName, text: `Check out ${biz.brandName || biz.businessName} on Logistics!`, url: `${window.location.origin}/business/${biz._id}` };
         try { if (navigator.share) await navigator.share(shareData); else { await navigator.clipboard.writeText(shareData.url); alert("Link copied!"); } } catch (e) {  }
     };
 

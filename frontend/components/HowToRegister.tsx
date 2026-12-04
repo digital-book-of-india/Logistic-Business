@@ -16,7 +16,7 @@ const STEPS = [
     { id: "6", title: "Documents", desc: "Upload PAN, MSME and other supporting documents.", icon: FileText },
     { id: "7", title: "Face ID", desc: "Complete the owner face check for added trust & security.", icon: User },
     { id: "8", title: "Gallery", desc: "Upload your cover photo, business photos and catalog.", icon: Camera },
-    { id: "9", title: "Network", desc: "Join the Digital Book of Logistics network to connect with shippers.", icon: Users },
+    { id: "9", title: "Network", desc: "Join the Logistics network to connect with shippers.", icon: Users },
 ];
 
 export default function HowToRegister() {
@@ -67,7 +67,7 @@ export default function HowToRegister() {
                         </h2>
                         
                         <p className="text-slate-600 mt-2.5 max-w-2xl mx-auto text-xs sm:text-sm md:text-base font-medium leading-relaxed">
-                            Getting your logistics business online is simple. Follow our streamlined onboarding process to create your verified Digital Book of Logistics profile.
+                            Getting your logistics business online is simple. Follow our streamlined onboarding process to create your verified Logistics profile.
                         </p>
                     </motion.div>
                 </div>

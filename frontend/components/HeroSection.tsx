@@ -27,7 +27,6 @@ import { PRODUCT_LINKS, productsIn, type ProductLink } from "@/lib/productLinks"
 import {
     AnimatedIndiaRouteMap,
     LogisticsPhoneMock,
-    ShipmentTrackerDemo,
 } from "@/components/LogisticsHeroVisuals";
 
 const PLACEHOLDER =
@@ -282,7 +281,7 @@ export default function HeroSection() {
                             <AnimatedIndiaRouteMap />
                         </div>
                         <div className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-3.5 py-1.5 text-[10.5px] font-black uppercase tracking-[0.16em] text-[#1e3a8a] shadow-sm">
-                            <IndiaFlag /> INDIA&apos;S VERIFIED LOGISTICS NETWORK
+                            <IndiaFlag /> INDIA&apos;S LOGISTICS &amp; FREIGHT NETWORK
                         </div>
 
                         <h1 className="mt-4 text-4xl font-black leading-[1.08] tracking-tight text-[#0d1d3a] sm:text-5xl lg:text-[54px]">
@@ -330,9 +329,6 @@ export default function HeroSection() {
                         <LogisticsPhoneMock />
                     </div>
                     </div>
-
-                    {/* Shipment Tracking Demo (Animated Status Timeline) */}
-                    <ShipmentTrackerDemo />
 
                     {/* Register CTA */}
                     <div className="mt-7 flex justify-center">

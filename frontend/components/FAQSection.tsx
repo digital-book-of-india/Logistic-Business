@@ -31,18 +31,18 @@ function renderAnswer(text: string) {
 }
 
 const faqs = [
-    { q: "What is Digital Book of Logistics?", a: "Digital Book of Logistics is a verified logistics directory that connects shippers with transporters, FTL/PTL fleet operators, warehouses, and courier partners across India through interactive maps and detailed capability profiles." },
-    { q: "How can I register my logistics business?", a: "Sign up and complete your partner profile including services offered, fleet payload specs, lanes, and warehousing capacity. Verified profiles go live after KYC and document review." },
+    { q: "What is Logistics?", a: "Logistics is a digital directory that connects shippers with transporters, FTL/PTL fleet operators, warehouses, and courier partners across India through interactive maps and detailed capability profiles." },
+    { q: "How can I register my logistics business?", a: "Simply sign up, fill in your business and logistics profile details, and your listing will be live in 3 to 4 days. For final confirmation, you will receive a verification code by letter at your office location to finalize the approval." },
+    { q: "Is there a membership fee?", a: "Basic listings start at just ₹10/- per day (billed annually at ₹3,540). Premium features and enhanced visibility options are available through our affordable plans." },
     { q: "What logistics modes and services are supported?", a: "Partners can list Road (FTL/PTL), Air, Rail, Sea, and Multimodal freight, plus courier & parcel, last-mile delivery, packers & movers, cold chain, and 3PL warehousing." },
-    { q: "How do shippers find carriers and warehouses?", a: "Shippers can discover verified logistics partners by city, pincode, route corridor, cargo type, vehicle body type, or interactive map exploration." },
-    { q: "How do I verify my logistics profile?", a: "During registration, you can complete identity and business verification via DigiLocker and GST details to earn a verified partner badge that builds shipper trust." },
-    { q: "Can I list my fleet vehicles and rate cards?", a: "Yes. Logistics partners can specify vehicle categories (mini trucks to 32-ft multi-axle trailers), payload limits, GPS/E-POD readiness, and per-km, per-kg, or quotation-based rate terms." },
+    { q: "How do shippers find carriers and warehouses?", a: "Shippers can discover logistics partners by city, pincode, route corridor, cargo type, vehicle body type, or interactive map exploration." },
+    { q: "How do I verify my logistics profile?", a: "During registration, you can complete identity and business verification via DigiLocker and GST details to display a verification badge that helps build customer trust." },
+    { q: "Can I list my fleet vehicles and rate cards?", a: "Yes. Logistics partners can specify vehicle categories, payload limits, GPS/E-POD readiness, and per-km, per-kg, or quotation-based rate terms." },
     { q: "Does the platform support cold chain and specialised cargo?", a: "Yes. You can filter and list temperature-controlled transport, cold storage, ODC/heavy machinery, fragile goods, and licensed hazardous-cargo handling." },
     { q: "How can I contact support?", a: "You can reach our support team through the Contact page or Help & Support section for onboarding, verification, or account assistance." },
-    { q: "How often is partner availability updated?", a: "Fleet availability and route coverage can be updated in real time by logistics partners, alongside periodic platform checks." },
+    { q: "How often is partner information updated?", a: "Partner information and fleet availability can be updated in real time by business owners, alongside periodic verification." },
     { q: "Is my business data secure on the platform?", a: "Yes. We use encryption and standard security protocols to keep your business, fleet, and enquiry data protected." },
-    { q: "How does the nearby logistics map work?", a: "The Nearby Map uses your location (with permission) to show verified transporters, warehouses, and hubs around you or along your selected route." },
-    { q: "Can I use Digital Book of Logistics on mobile?", a: "Yes — the platform is responsive across mobile browsers and supports voice search and GPS auto-detection." },
+    { q: "How does the nearby map work?", a: "The Nearby Map uses your location (with permission) to show listed businesses and logistics partners around you or along your selected route." },
 ];
 
 export default function FAQSection() {
@@ -111,7 +111,7 @@ export default function FAQSection() {
 
                         {/* Subtitle[cite: 9, 10] */}
                         <p className="mt-3 text-xs sm:text-sm text-slate-500 font-medium leading-relaxed max-w-sm mx-auto lg:mx-0">
-                            Find quick answers to the most common questions about Digital Book of Logistics, fleet onboarding, and shipping services.
+                            Find quick answers to the most common questions about Logistics, fleet onboarding, and shipping services.
                         </p>
 
                         {/* View All FAQs Button[cite: 9, 10] */}

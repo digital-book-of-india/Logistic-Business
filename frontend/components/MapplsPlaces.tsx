@@ -59,7 +59,7 @@ export default function MapplsPlaces({
                 {loading && <Loader2 size={16} className="animate-spin text-slate-400" />}
             </div>
             <p className="text-sm text-slate-500 mb-4">
-                Places matching &ldquo;{query.trim()}&rdquo; from the Mappls map database. These are not Digital Book of Logistics listings.
+                Places matching &ldquo;{query.trim()}&rdquo; from the Mappls map database. These are not Logistics listings.
             </p>
             <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-3">
                 {places.map((p) => {

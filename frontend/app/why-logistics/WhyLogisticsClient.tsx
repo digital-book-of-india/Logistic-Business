@@ -24,8 +24,8 @@ const features = [
     {
         icon: <ShieldCheck size={22} className="text-blue-600" />,
         badge: "Verified Network",
-        title: "Verified Fleet & Carrier Data",
-        body: "Real transporters, fleet owners, and 3PL warehouses with KYC & GST checks — no ghost listings.",
+        title: "Structured Fleet & Carrier Profiles",
+        body: "Browse transporters, fleet owners, and 3PL warehouses with KYC & GST verification support and clear capability specs.",
     },
     {
         icon: <Truck size={22} className="text-blue-600" />,
@@ -64,7 +64,7 @@ const comparison = [
         icon: <Database size={16} className="text-[#1B3358]" />,
         feature: "Partner Verification",
         standard: "Unverified brokers / static phone lists",
-        logistics: "KYC, GST & fleet-verified Logistics Partners",
+        logistics: "Supports KYC & GST-verified Logistics Partners",
     },
     {
         icon: <Shield size={16} className="text-[#1B3358]" />,
@@ -128,7 +128,7 @@ export default function WhyLogisticsClient() {
                                 transition={{ delay: 0.16 }}
                                 className="text-gray-500 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed"
                             >
-                                Moving freight across India shouldn&apos;t rely on guesswork. Digital Book of Logistics connects businesses with verified fleet operators, courier networks, and warehousing partners — with transparent capabilities, lane coverage, and direct quotes.
+                                Moving freight across India shouldn&apos;t rely on guesswork. Logistics connects businesses with verified fleet operators, courier networks, and warehousing partners — with transparent capabilities, lane coverage, and direct quotes.
                             </motion.p>
                         </div>
 
@@ -211,7 +211,7 @@ export default function WhyLogisticsClient() {
                                         <th className="text-left px-4 sm:px-6 py-3 sm:py-4 text-white font-semibold text-xs sm:text-sm w-1/3">
                                             <span className="flex items-center gap-2">
                                                 <Check size={16} className="shrink-0" />
-                                                Digital Book of Logistics
+                                                Logistics
                                             </span>
                                         </th>
                                     </tr>

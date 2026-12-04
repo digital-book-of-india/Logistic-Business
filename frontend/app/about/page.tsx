@@ -5,24 +5,24 @@ import AboutLanding from "./AboutLanding";
 import { SITE_URL, ORG_ID, WEBSITE_ID } from "@/lib/schema";
 
 const DESCRIPTION =
-    "Digital Book of India Logistics is a unified directory where shippers, transporters, packers & movers, warehouses, and fleet operators come together on one trusted platform.";
+    "Logistics is a unified directory where shippers, transporters, packers & movers, warehouses, and fleet operators come together on one trusted platform.";
 
 export const metadata: Metadata = {
-    title: "What is Digital Book of India Logistics?",
+    title: "What is Logistics?",
     description: DESCRIPTION,
     alternates: { canonical: `${SITE_URL}/about` },
     robots: { index: true, follow: true },
     openGraph: {
-        title: "What is Digital Book of India Logistics?",
+        title: "What is Logistics?",
         description: DESCRIPTION,
         url: `${SITE_URL}/about`,
-        siteName: "Digital Book of India Logistics",
+        siteName: "Logistics",
         images: [{ url: `${SITE_URL}/about-assets/ai-hero-map.webp` }],
         type: "website",
     },
     twitter: {
         card: "summary_large_image",
-        title: "What is Digital Book of India Logistics?",
+        title: "What is Logistics?",
         description: DESCRIPTION,
         images: [`${SITE_URL}/about-assets/ai-hero-map.webp`],
     },
@@ -33,7 +33,7 @@ const aboutJsonLd = {
     "@type": "AboutPage",
     "@id": `${SITE_URL}/about#webpage`,
     url: `${SITE_URL}/about`,
-    name: "What is Digital Book of India Logistics?",
+    name: "What is Logistics?",
     description: DESCRIPTION,
     inLanguage: "en-IN",
     isPartOf: { "@id": WEBSITE_ID },

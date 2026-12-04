@@ -362,7 +362,7 @@ export default function Navbar() {
                     
                     {/* Brand Logo - 100% Seamlessly Blended (No Grey Box) */}
                     <div className="flex items-center">
-                        <Link href="/" className="flex items-center gap-3 min-w-0 flex-shrink-0 hover:opacity-90 transition-opacity whitespace-nowrap" aria-label="Digital Book of Logistics Home">
+                        <Link href="/" className="flex items-center gap-3 min-w-0 flex-shrink-0 hover:opacity-90 transition-opacity whitespace-nowrap" aria-label="Logistics Home">
                             <BrandLogo />
                         </Link>
                     </div>

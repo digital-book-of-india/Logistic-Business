@@ -59,7 +59,7 @@ export default function OfflineCheck() {
               </h2>
               <p className="text-slate-600 font-medium leading-relaxed">
                 Oops! It seems you are offline. Please check your internet
-                connection to continue using Digital Book of Logistics.
+                connection to continue using Logistics.
               </p>
             </div>
 
@@ -77,7 +77,7 @@ export default function OfflineCheck() {
             </div>
 
             <p className="text-[10px] uppercase tracking-widest font-extrabold text-slate-400">
-              Digital Book of Logistics / Connectivity Shield
+              Logistics / Connectivity Shield
             </p>
           </motion.div>
         </motion.div>

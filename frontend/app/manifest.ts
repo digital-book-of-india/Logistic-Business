@@ -2,8 +2,8 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
     return {
-        name: "Digital Book of Logistics | India's Verified Logistics Network",
-        short_name: "Digital Book of Logistics",
+        name: "Logistics | India's Verified Logistics Network",
+        short_name: "Logistics",
         description:
             "Discover and connect with verified transporters, fleet operators, warehouses, and courier partners across India.",
         start_url: "/",

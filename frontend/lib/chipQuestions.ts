@@ -2,7 +2,7 @@
 // instantly from its question bank (no AI call), with a different wording each time.
 // If you add a question here, make sure backend/utils/faqBank.js (or the keyword answers) covers it.
 export const CHIP_QUESTIONS: string[] = [
-    "What is Digital Book of Logistics?",
+    "What is Logistics?",
     "Find FTL & PTL transporters",
     "Warehousing & 3PL near me",
     "How to register as a logistics partner?",

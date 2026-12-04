@@ -216,4 +216,4 @@ export const PRICE_INTENT =
   /\b(price|prices|pricing|cost|costs|kitna|kitne|kitni|rate|rates|charges?|fees?|quote|quotation|budget|rupees?|rs|expensive|mehnga|sasta|paisa|paise)\b|₹/i;
 
 export const PRICE_REPLY =
-  "Pricing is different for each product and for each shop, so our team shares it after a quick enquiry. Please fill the enquiry form and your question will reach the DBI team.";
+  "Pricing is different for each product and for each shop, so our team shares it after a quick enquiry. Please fill the enquiry form and your question will reach our team.";

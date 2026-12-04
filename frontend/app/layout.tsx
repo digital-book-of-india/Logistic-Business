@@ -42,29 +42,29 @@ export const viewport = {
 
 export const metadata: Metadata = {
     title: {
-        default: "Digital Book of Logistics | India's Verified Logistics & Freight Network",
-        template: "%s | Digital Book of Logistics",
+        default: "Logistics | India's Verified Logistics & Freight Network",
+        template: "%s | Logistics",
     },
     description:
-        "Digital Book of Logistics is India's verified logistics network connecting shippers with transporters, FTL/PTL fleet operators, warehouses, and courier partners.",
+        "Logistics is India's verified logistics network connecting shippers with transporters, FTL/PTL fleet operators, warehouses, and courier partners.",
     keywords: [
-        "Digital Book of Logistics",
+        "Logistics",
         "Indian logistics directory",
         "FTL PTL freight India",
         "verified transporters near me",
         "warehousing and 3PL India",
     ],
     openGraph: {
-        title: "Digital Book of Logistics | India's Verified Logistics & Freight Network",
+        title: "Logistics | India's Verified Logistics & Freight Network",
         description: "India's verified logistics directory for freight, warehousing, courier, and fleet partners.",
         url: SITE_URL,
-        siteName: "Digital Book of Logistics",
+        siteName: "Logistics",
         images: [
             {
                 url: "/assets/og-image.jpg",
                 width: 1200,
                 height: 630,
-                alt: "Digital Book of Logistics — Track, Connect, Deliver",
+                alt: "Logistics — Track, Connect, Deliver",
             },
         ],
         locale: "en_IN",
@@ -72,7 +72,7 @@ export const metadata: Metadata = {
     },
     twitter: {
         card: "summary_large_image",
-        title: "Digital Book of Logistics | India's Verified Logistics & Freight Network",
+        title: "Logistics | India's Verified Logistics & Freight Network",
         description: "India's verified logistics directory for freight, warehousing, courier, and fleet partners.",
         images: ["/assets/og-image.jpg"],
     },
@@ -111,7 +111,7 @@ const organizationJsonLd = {
     "@context": "https://schema.org",
     "@type": "Organization",
     "@id": ORG_ID,
-    name: "Digital Book of Logistics",
+    name: "Logistics",
     alternateName: "Logistics",
     url: SITE_URL,
     logo: {
@@ -121,7 +121,7 @@ const organizationJsonLd = {
         height: 512,
     },
     description:
-        "Digital Book of Logistics is India's verified logistics directory connecting shippers with transporters, warehouses, and courier partners.",
+        "Logistics is India's verified logistics directory connecting shippers with transporters, warehouses, and courier partners.",
     email: "contact@digitalbookofindia.com",
     telephone: "+919818073779",
     foundingDate: "2026-02",
@@ -151,7 +151,7 @@ const websiteJsonLd = {
     "@context": "https://schema.org",
     "@type": "WebSite",
     "@id": WEBSITE_ID,
-    name: "Digital Book of Logistics",
+    name: "Logistics",
     url: SITE_URL,
     inLanguage: "en-IN",
     publisher: { "@id": ORG_ID },
@@ -233,7 +233,7 @@ export default function RootLayout({
                             const fixImages = () => {
                                 document.querySelectorAll('img').forEach(img => {
                                     if (img.src && img.src.includes('favicon.svg') && !img.alt) {
-                                        img.alt = 'Digital Book of Logistics Favicon';
+                                        img.alt = 'Logistics Favicon';
                                     }
                                 });
                             };

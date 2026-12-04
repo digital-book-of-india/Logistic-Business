@@ -193,7 +193,7 @@ export default function PlatformIntro() {
                             </span>
                             
                             <span className="uppercase font-black tracking-widest text-[9.5px] sm:text-[10px] text-slate-700">
-                                Digital Book of Logistics
+                                Logistics
                             </span>
                         </div>
 
@@ -257,7 +257,7 @@ export default function PlatformIntro() {
                             <div className="relative w-full max-w-[340px] xs:max-w-[400px] sm:max-w-[560px] md:max-w-[660px] lg:max-w-none lg:w-[645px] xl:w-[720px] lg:shrink-0 h-[330px] xs:h-[360px] sm:h-[380px] lg:h-[430px] xl:h-[480px] flex items-center justify-center -translate-x-[33%] scale-[1.5] xs:scale-[1.5] sm:scale-100 sm:-translate-x-[24%] md:translate-x-0 mx-auto lg:mx-0 lg:-ml-[240px] xl:-ml-[210px]">
                                 <Image
                                     src="/assets/india-business-os-map1.webp"
-                                    alt="Digital Book of Logistics 3D Network Map"
+                                    alt="Logistics 3D Network Map"
                                     fill
                                     className="object-contain object-center select-none pointer-events-none drop-shadow-[0_16px_36px_rgba(37,99,235,0.2)] scale-100 sm:scale-100 transition-transform"
                                     sizes="(max-width: 640px) 100vw, (max-width: 1024px) 65vw, 880px"

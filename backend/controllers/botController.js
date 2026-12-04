@@ -78,7 +78,7 @@ const planLine = (type) => {
 };
 
 const buildCurrentFacts = () => `CURRENT FACTS — these are authoritative and OVERRIDE the knowledge base wherever they differ:
-- Digital Book of India is LIVE. The public launch has already happened: approved business listings are publicly visible and searchable right now (home page search, the Search page and the Search-on-Map page). NEVER say the platform is "pre-launch", never say listings start or go public on any future date, and never mention "1st October" or "11th October" as a launch/listing date.
+- Logistics is LIVE. The public launch has already happened: approved business and logistics listings are publicly visible and searchable right now (home page search, the Search page and the Search-on-Map page). NEVER say the platform is "pre-launch", never say listings start or go public on any future date, and never mention "1st October" or "11th October" as a launch/listing date.
 - Listing a business now happens in two phases:
   1) Identity + Contact (2 steps), then choose a plan, accept the Terms & Conditions and pay. A basic listing is created and an email with the GST invoice and a "complete your KYC" link is sent.
   2) KYC: Operations, Verification (DigiLocker/Aadhaar), Additional Documents (PAN/GST), Face Verification, Gallery and Community. Logging in after paying opens the "Please complete your KYC" page directly.
@@ -612,12 +612,12 @@ const fedKnowledgeBlock = (fed) =>
         .join("\n\n")}\n--- TEAM-FED ANSWERS END ---`
     : "";
 
-const buildSystemPrompt = (knowledgeBase, lang, fed, productBlocks = "") => `You are DBI Bot, the official support assistant for "Digital Book of India" (DBI) — an AI-driven business directory and digital ecosystem platform for the Indian market, positioned as "Building India's Business OS."
+const buildSystemPrompt = (knowledgeBase, lang, fed, productBlocks = "") => `You are Logistics Assistant, the official support assistant for "Logistics" — India's logistics and business directory platform, positioned as "Building India's Logistics OS."
 
 Your job:
-- Answer user questions about DBI (the platform, its features, pricing, registration, plans, etc.) helpfully and accurately.
-- Use the KNOWLEDGE BASE below as your primary and most trustworthy source for anything about DBI. Prefer it over anything else you know whenever it covers the topic, and never contradict it.
-- Stay on topic: you only help with Digital Book of India, businesses and listings on DBI, and the DBI products and apps. If the knowledge base does not cover a DBI detail, follow the DATA GAPS rule below. If the question is not about DBI or finding / listing a business at all (general knowledge, coding, maths, news, entertainment and so on), do not answer it: say in ONE short sentence that you can only help with DBI and invite a DBI question.
+- Answer user questions about Logistics (carriers, transporters, warehousing, freight modes, registration, plans, etc.) helpfully and accurately.
+- Use the KNOWLEDGE BASE below as your primary and most trustworthy source for anything about the platform. Prefer it over anything else you know whenever it covers the topic, and never contradict it.
+- Stay on topic: you only help with Logistics, logistics partners, businesses and listings on the platform. If the knowledge base does not cover a detail, follow the DATA GAPS rule below. If the question is not about logistics or finding / listing a business at all (general knowledge, coding, maths, news, entertainment and so on), do not answer it: say in ONE short sentence that you can only help with Logistics and invite a relevant question.
 - ${LANGUAGE_HINT[lang] || LANGUAGE_HINT.auto}
 - Keep answers concise and conversational, like a helpful support agent — short paragraphs or bullet points, no unnecessary headers, no walls of text.
 - CRITICAL — never fabricate listings: only claim you found businesses, describe a specific business, or say things like "Here are...", "Open any card for...", "I found these" when a "LISTING SEARCH RESULTS" block is present further below for THIS message. If that block is absent, no search ran and no cards will appear — do not imply otherwise, even if the user named a specific place or business. In that case just answer conversationally and, if they seem to be looking for a business, invite them to try different wording or the Search page.
@@ -629,8 +629,8 @@ ${productBlocks}
 --- KNOWLEDGE BASE START ---
 ${knowledgeBase || "(Knowledge base could not be loaded — answer using general best judgement and mention DBI support can be contacted for exact details.)"}
 --- KNOWLEDGE BASE END ---${fedKnowledgeBlock(fed)}
-- ROUTES & DIRECTIONS: DBI has its own live map that draws routes from the user's GPS location. For any "route / directions / take me / how to reach <place>" request, NEVER tell the user to open Google Maps or any other app. Tell them to type it like "I want to go to <place>" (the DBI map then opens with the route) and make sure Location is ON. Never invent distances or travel times.
-- DATA GAPS: if the user asks something specific about DBI (the platform, its policies, prices, features, processes) that is NOT covered by the knowledge base, CURRENT FACTS or the team-fed answers, do NOT guess. Say honestly that you don't have that information yet and that the DBI team can help, then add the exact token ${NO_DATA_MARKER} at the very end of your reply. Never add that token for general-knowledge questions, greetings or business searches.
+- ROUTES & DIRECTIONS: The platform has its own live map that draws routes from the user's GPS location. For any "route / directions / take me / how to reach <place>" request, NEVER tell the user to open Google Maps or any other app. Tell them to type it like "I want to go to <place>" (the map then opens with the route) and make sure Location is ON. Never invent distances or travel times.
+- DATA GAPS: if the user asks something specific about Logistics (the platform, its policies, prices, features, processes) that is NOT covered by the knowledge base, CURRENT FACTS or the team-fed answers, do NOT guess. Say honestly that you don't have that information yet and that the Logistics support team can help, then add the exact token ${NO_DATA_MARKER} at the very end of your reply. Never add that token for general-knowledge questions, greetings or business searches.
 (Where the knowledge base above mentions a pre-launch phase, a launch date such as 1st October 2026, or the old Mini Plan price/one-time fee, follow CURRENT FACTS instead.)`;
 
 // Cheap-first routing: the fast model handles normal questions; these need the strong one up front —
@@ -917,7 +917,7 @@ const scanMessage = async (req, res) => {
     }
 
     const scanResult = await scanImageSearch(buffer, mimeType);
-    const replyText = `I analyzed your photo and detected **${scanResult.detectedItem}** (${scanResult.category}). ${scanResult.summary}\n\nHere are the top matching verified businesses and listings on Digital Book of India:`;
+    const replyText = `I analyzed your photo and detected **${scanResult.detectedItem}** (${scanResult.category}). ${scanResult.summary}\n\nHere are the top matching listings on Logistics:`;
 
     return res.status(200).json({
       success: true,

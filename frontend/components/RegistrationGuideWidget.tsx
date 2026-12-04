@@ -16,7 +16,7 @@ const POPUPS = [
     { tag: "Video", text: "Sirf kuch steps mein apna business list kijiye." },
     { tag: "New here?", text: "Pehli baar register kar rahe hain? Yeh video dekhiye." },
     { tag: "Watch the guide", text: "Registration kaise hota hai, 5 minute mein samjhiye." },
-    { tag: "How to register", text: "Watch how to list your logistics business on Digital Book of Logistics." },
+    { tag: "How to register", text: "Watch how to list your logistics business on Logistics." },
 ];
 
 const SHOW_MS = 4500;

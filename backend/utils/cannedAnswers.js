@@ -112,7 +112,7 @@ const WHAT_IS = {
 };
 
 const NO_PRICE_HI = [
-  "{n} ka pricing abhi coming soon hai. Jaise hi announce hoga, DBI team bata degi.",
+  "{n} ka pricing abhi coming soon hai. Jaise hi announce hoga, Logistics team bata degi.",
   "{n} ki pricing abhi announce nahi hui hai (coming soon). Update ke liye contact@digitalbookofindia.com par likh sakte ho.",
   "Abhi {n} ka price coming soon hai. Announce hote hi yahan aur website par dikh jayega.",
   "{n} ki pricing jald hi aa rahi hai. Tab tak aap iske baare mein kuch bhi pooch sakte ho.",
@@ -328,12 +328,12 @@ exports.searchReply = (search, message) => {
       ["Is baar aapki location nahi mil payi. Location permission allow karke dobara try kijiye, ya apna sheher ya area ka naam likh dijiye.",
        "Location access nahi ho paya. Location permission on karke phir try kijiye, ya sheher ya area ka naam bata dijiye."]
     );
-    if (has) line += p([" Meanwhile, here are some matches from DBI, but they may not be near you."], [" Tab tak DBI ke kuch matches ye rahe, par ho sakta hai ye aapke paas na hon."]);
+    if (has) line += p([" Meanwhile, here are some matches from Logistics, but they may not be near you."], [" Tab tak Logistics ke kuch matches ye rahe, par ho sakta hai ye aapke paas na hon."]);
   } else if (!has) {
     line = p(
-      ["I could not find an approved listing for that on DBI yet. Try a different keyword, category or area, or use the Search page. If you run this kind of business, you can list it on DBI.",
-       "No approved listing matched that on DBI yet. Try another keyword, category or area, or open the Search page. Own such a business? You can list it on DBI."],
-      ["Iske liye DBI par abhi koi approved listing nahi mili. Doosra keyword, category ya area try kijiye, ya Search page kholiye. Agar aapka aisa business hai to use DBI par list kar sakte ho."]
+      ["I could not find an approved listing for that on Logistics yet. Try a different keyword, category or area, or use the Search page. If you run this kind of business, you can list it on our platform.",
+       "No approved listing matched that on Logistics yet. Try another keyword, category or area, or open the Search page. Own such a business? You can list it with us."],
+      ["Iske liye Logistics par abhi koi approved listing nahi mili. Doosra keyword, category ya area try kijiye, ya Search page kholiye. Agar aapka aisa business hai to use yahan list kar sakte ho."]
     );
   } else if (search.nearby) {
     line = p(
@@ -351,18 +351,18 @@ exports.searchReply = (search, message) => {
     // Broadened past an exact keyword match to related services — no area was named, so the
     // reply must not claim one was searched (that was a real, reported inaccuracy).
     line = p(
-      ["Here are some related options I found on DBI that match what you're looking for.",
-       "I found these related matches on DBI for your request."],
-      ["DBI par aapki zaroorat se milte-julte ye options mile hain.",
-       "Aapki request se related ye matches DBI par mile."]
+      ["Here are some related options I found on Logistics that match what you're looking for.",
+       "I found these related matches on Logistics for your request."],
+      ["Logistics par aapki zaroorat se milte-julte ye options mile hain.",
+       "Aapki request se related ye matches Logistics par mile."]
     );
   } else {
     line = p(
-      ["Here are some results I found on DBI. Open any card to see hours, phone and directions.",
-       "I found these on DBI. Tap a card for hours, phone and directions.",
-       "These are the matches on DBI. Open a card to see timings, contact and how to reach."],
-      ["DBI par ye results mile hain. Timing, phone aur directions ke liye koi bhi card kholiye.",
-       "Ye matches DBI par mile. Card kholkar timing, contact aur raasta dekh lijiye."]
+      ["Here are some results I found on Logistics. Open any card to see hours, phone and directions.",
+       "I found these on Logistics. Tap a card for hours, phone and directions.",
+       "These are the matches on Logistics. Open a card to see timings, contact and how to reach."],
+      ["Logistics par ye results mile hain. Timing, phone aur directions ke liye koi bhi card kholiye.",
+       "Ye matches Logistics par mile. Card kholkar timing, contact aur raasta dekh lijiye."]
     );
   }
   return line;
@@ -376,12 +376,12 @@ exports.outOfScopeReply = (message) => {
   const hi = isHinglish(text) || HI_EXTRA.test(text);
   return hi
     ? pick([
-        "Main sirf Digital Book of India se jude sawalon mein madad kar sakta hoon: business dhoondhna, register aur list karna, plans aur prices, aur DBI ke products aur apps. DBI ke baare mein kuch poochiye.",
-        "Ye sawal mere dayre se bahar hai. Main DBI ke liye hoon: business search, registration, plans, CounterGuard, WatchGuard aur everyday apps. DBI ke baare mein kya jaanna hai?",
+        "Main sirf Logistics se jude sawalon mein madad kar sakta hoon: transporters, warehouses, courier partners, registration aur plans. Logistics ke baare mein kuch poochiye.",
+        "Ye sawal mere dayre se bahar hai. Main Logistics ke liye hoon: carrier search, registration, plans aur logistics services. Kya jaanna hai?",
       ])
     : pick([
-        "I can help only with Digital Book of India: finding businesses, registering and listing yours, plans and prices, and the DBI products and apps. Please ask me something about DBI.",
-        "That is outside what I can help with. I am here for DBI: business search, registration, plans, CounterGuard, WatchGuard and the everyday apps. What would you like to know about DBI?",
+        "I can help only with Logistics: finding transporters, warehouses, and courier partners, registering your business, and plans. Please ask me a logistics or platform question.",
+        "That is outside what I can help with. I am here for Logistics: carrier search, fleet registration, plans, and platform services. What would you like to know?",
       ]);
 };
 

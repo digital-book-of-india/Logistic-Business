@@ -13,7 +13,8 @@ const { fixCommonTypos } = require("./textNormalize");
 const re = (words) => new RegExp("\\b(" + words.join("|") + ")", "i");
 
 const STRONG = re([
-    "dbi", "digital book", "digitalbook", "listing", "listed", "list my", "list your", "business", "dukan", "vyapar", "vyapari",
+    "dbi", "digital book", "digitalbook", "logistics", "freight", "transporter", "ftl", "ptl", "3pl", "e-pod",
+    "listing", "listed", "list my", "list your", "business", "dukan", "vyapar", "vyapari",
     "regist", "sign ?up", "kyc", "verif", "certificate", "visiting card", "digilocker", "razorpay", "invoice", "approv",
     "franchis", "partner", "staffypie", "staffy", "hrms", "payroll", "attendance", "counter ?guard", "watch ?guard", "cctv",
     "rakshak", "her ?care", "medi ?mate", "trip ?khata", "yaad ?dilao", "marketplace", "market place", "creator", "collab",
@@ -44,7 +45,8 @@ const WEAK = re([
     // logistics / goods-transport domain words — "courier" alone missed real customer phrasing
     // like "door-to-door delivery", "parcel", "truck rental", "packers and movers".
     "delivery", "parcel", "shipment", "shipping", "cargo", "freight", "logistic", "transport", "relocation", "shifting",
-    "packer", "mover", "warehous", "consignment", "pickup", "door", "trucking", "fleet",
+    "packer", "mover", "warehous", "consignment", "pickup", "door", "trucking", "fleet", "cold chain", "cold storage",
+    "transit insurance", "quotation", "pincode", "corridor", "carrier",
 ]);
 
 const wordCount = (s) => String(s || "").trim().split(" ").filter(Boolean).length;
