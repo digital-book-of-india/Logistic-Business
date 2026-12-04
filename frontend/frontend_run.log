@@ -961,3 +961,36 @@
  ○ Compiling /manifest.webmanifest ...
  ✓ Compiled /manifest.webmanifest in 1016ms (1383 modules)
  GET /manifest.webmanifest 200 in 2053ms
+ GET / 200 in 702ms
+ GET /manifest.webmanifest 200 in 92ms
+ ○ Compiling /professional-growth-suites ...
+ ✓ Compiled /professional-growth-suites in 13.4s (2524 modules)
+ GET /professional-growth-suites 200 in 14834ms
+ ○ Compiling /manifest.webmanifest ...
+ ✓ Compiled /manifest.webmanifest in 917ms (1342 modules)
+ GET /manifest.webmanifest 200 in 2855ms
+ ○ Compiling /customer-trust-and-reputation ...
+ ✓ Compiled /customer-trust-and-reputation in 1271ms (2558 modules)
+ GET /customer-trust-and-reputation 200 in 2043ms
+ GET /manifest.webmanifest 200 in 677ms
+ ○ Compiling /join-community ...
+ ✓ Compiled /join-community in 1825ms (2572 modules)
+ GET /join-community 200 in 2909ms
+ GET /manifest.webmanifest 200 in 204ms
+ GET / 200 in 176ms
+ GET /manifest.webmanifest 200 in 161ms
+ ○ Compiling /about ...
+ ✓ Compiled /about in 4.3s (2572 modules)
+ GET /about 200 in 5121ms
+ GET /manifest.webmanifest 200 in 328ms
+ GET / 200 in 136ms
+ GET /manifest.webmanifest 200 in 201ms
+ ○ Compiling /search ...
+ ✓ Compiled /search in 1640ms (1318 modules)
+ GET /search 200 in 4144ms
+ GET /manifest.webmanifest 200 in 239ms
+ ○ Compiling /api/mappls/reverse ...
+ ✓ Compiled /api/mappls/reverse in 3.6s (1312 modules)
+ GET /api/mappls/reverse?lat=30.7622&lng=76.7251 500 in 5466ms
+ GET / 200 in 2386ms
+ GET /manifest.webmanifest 200 in 117ms
