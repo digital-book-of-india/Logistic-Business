@@ -312,7 +312,7 @@ function RegisterContent() {
                                 Create Account
                             </h1>
                             <p className="text-slate-500 text-xs sm:text-sm mt-1 font-medium">
-                                Join the Digital Book of India community
+                                Join the Pincode Partner community
                             </p>
                         </div>
 
@@ -559,7 +559,7 @@ function RegisterContent() {
                             <div className="space-y-3 md:col-span-2 pt-1">
                                 <div className="p-3.5 rounded-2xl bg-slate-50 border border-slate-200/80 max-h-32 overflow-y-auto text-[11px] text-slate-600 leading-relaxed">
                                     <h4 className="text-slate-800 font-bold mb-1.5 uppercase tracking-wider text-[10px]">Terms &amp; Trust Summary</h4>
-                                    <p className="mb-1">1. <strong>Acceptance:</strong> By creating an account, you agree to DBI&apos;s Terms of Service and Privacy Policy.</p>
+                                    <p className="mb-1">1. <strong>Acceptance:</strong> By creating an account, you agree to Pincode Partner&apos;s Terms of Service and Privacy Policy.</p>
                                     <p className="mb-1">2. <strong>Authenticity:</strong> You agree to provide accurate details and not impersonate other individuals or entities.</p>
                                     <p className="mb-1">3. <strong>Data Privacy:</strong> Your personal credentials remain strictly encrypted and confidential as per Indian IT laws.</p>
                                     <p>4. <strong>Jurisdiction:</strong> All legal disputes are subject to the courts in New Delhi, India.</p>

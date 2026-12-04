@@ -20,7 +20,7 @@ Billing and account: yearly billing costs 10 months' price for 12 months; moving
 Security: HTTPS connections, passwords stored only as hashes, each company's data kept separate, role-based access, audit log of important actions; more on staffypie.com/security.
 Contact: contact@digitalbookofindia.com, support@digitalbookofindia.com, WhatsApp +91 98180 73779.
 Not stated (do not guess; say the Staffypie team will confirm): free trial or demo, ready-made integrations (only API access on Business and Enterprise; custom integrations on request), TDS coverage, the exact monthly email allowance per plan.
-Staffypie can also be sold as a DBI franchise (HRMS Franchise, ₹25,000); for that use the DBI FRANCHISE facts.`;
+Staffypie can also be sold as a Pincode Partner franchise (HRMS Franchise, ₹25,000); for that use the Pincode Partner FRANCHISE facts.`;
 
 exports.STAFFYPIE_GATE = STAFFYPIE_GATE;
 exports.staffypieKnowledge = staffypieKnowledge;

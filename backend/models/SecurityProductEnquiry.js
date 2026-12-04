@@ -1,6 +1,6 @@
 const mongoose = require('mongoose');
 
-// Pricing / question enquiries for DBI CounterGuard and DBI WatchGuard (sent from the product pages and the Ask DBI chat).
+// Pricing / question enquiries for Pincode Partner CounterGuard and Pincode Partner WatchGuard (sent from the product pages and the Ask Pincode Partner chat).
 const SecurityProductEnquirySchema = new mongoose.Schema({
   product: {
     type: String,

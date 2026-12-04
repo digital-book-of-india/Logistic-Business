@@ -20,21 +20,21 @@ export default function PrivacyClient() {
             highlights={HIGHLIGHTS}
         >
             <section>
-                <p>At Digital Book of India, we understand that your personal information is important. This Privacy Policy explains, in simple language, what information we collect, why we collect it, how we use it and when it may be shared.</p>
-                <p>This Privacy Policy applies to the website and services operated by DIGITAL BOOK OF INDIA PRIVATE LIMITED ("DBI", "we", "us" or "our").</p>
+                <p>At Pincode Partner, we understand that your personal information is important. This Privacy Policy explains, in simple language, what information we collect, why we collect it, how we use it and when it may be shared.</p>
+                <p>This Privacy Policy applies to the website and services operated by Pincode Partner ("we", "us" or "our").</p>
             </section>
 
             <section id="section-1">
                 <h2>1. Who We Are</h2>
-                <p>DIGITAL BOOK OF INDIA PRIVATE LIMITED operates the Digital Book of India platform, which enables users to discover businesses and enables businesses to create and manage their digital listings.</p>
+                <p>The Pincode Partner platform enables users to discover businesses and enables businesses to create and manage their digital listings.</p>
                 <p>Our registered office is:</p>
                 <p>Floor No. 7, Site-IV, Behind Venice Mall, Surajpur, Greater Noida, Gautam Buddha Nagar, Uttar Pradesh – 203130, India.</p>
-                <p>For privacy-related questions or requests, please contact us at <ObfuscatedEmail user="contact" domain="digitalbookofindia.com" />.</p>
+                <p>For privacy-related questions or requests, please contact us at <ObfuscatedEmail user="contact" domain="pincodepartner.com" />.</p>
             </section>
 
             <section id="section-2">
                 <h2>2. What Information Do We Collect?</h2>
-                <p>The information we collect depends on how you use DBI.</p>
+                <p>The information we collect depends on how you use Pincode Partner.</p>
                 
                 <h3>If you are a visitor or user</h3>
                 <p>If you create an account, contact us, submit a review or use another feature that requires information from you, we may collect:</p>
@@ -75,7 +75,7 @@ export default function PrivacyClient() {
 
             <section id="section-3">
                 <h2>3. Identity and Verification Information</h2>
-                <p>Business registration on DBI requires identity/business verification.</p>
+                <p>Business registration on Pincode Partner requires identity/business verification.</p>
                 <p>For this purpose, we may collect and process:</p>
                 <ul>
                     <li>GST information;</li>
@@ -104,7 +104,7 @@ export default function PrivacyClient() {
 
             <section id="section-5">
                 <h2>5. Payment Information</h2>
-                <p>If you purchase a paid service or make a payment through DBI, payment information may be processed by our payment service provider.</p>
+                <p>If you purchase a paid service or make a payment through Pincode Partner, payment information may be processed by our payment service provider.</p>
                 <p>We do not intend to store complete card or bank credentials ourselves where those details are handled directly by the payment service provider.</p>
             </section>
 
@@ -159,7 +159,7 @@ export default function PrivacyClient() {
             <section id="section-9">
                 <h2>9. Who Do We Share Your Information With?</h2>
                 <p>We do not sell or rent your personal information.</p>
-                <p>We may share information where reasonably necessary with selected service providers that help us operate DBI, such as providers involved in:</p>
+                <p>We may share information where reasonably necessary with selected service providers that help us operate Pincode Partner, such as providers involved in:</p>
                 <ul>
                     <li>website and database hosting;</li>
                     <li>payment processing;</li>
@@ -170,13 +170,13 @@ export default function PrivacyClient() {
                     <li>security and fraud prevention; and</li>
                     <li>other technical services required to operate the platform.</li>
                 </ul>
-                <p>These providers receive information only to the extent reasonably necessary for the services they provide to DBI.</p>
-                <p>We may also disclose information where required by law, a lawful government request, court order, regulatory requirement or for the protection of DBI, its users or others.</p>
+                <p>These providers receive information only to the extent reasonably necessary for the services they provide to Pincode Partner.</p>
+                <p>We may also disclose information where required by law, a lawful government request, court order, regulatory requirement or for the protection of Pincode Partner, its users or others.</p>
             </section>
 
             <section id="section-10">
                 <h2>10. Publicly Available Business Information</h2>
-                <p>Some information submitted as part of a business listing is intended to be publicly visible on DBI.</p>
+                <p>Some information submitted as part of a business listing is intended to be publicly visible on Pincode Partner.</p>
                 <p>This may include information such as:</p>
                 <ul>
                     <li>business name;</li>
@@ -209,13 +209,13 @@ export default function PrivacyClient() {
                     <li>raise a grievance regarding the processing of your personal information; and</li>
                     <li>exercise other rights available under applicable data-protection law.</li>
                 </ul>
-                <p>To make a privacy-related request, please contact us at <ObfuscatedEmail user="contact" domain="digitalbookofindia.com" />.</p>
+                <p>To make a privacy-related request, please contact us at <ObfuscatedEmail user="contact" domain="pincodepartner.com" />.</p>
                 <p>We may need to verify your identity before processing certain requests.</p>
             </section>
 
             <section id="section-13">
                 <h2>13. Children's Privacy</h2>
-                <p>DBI is intended for persons aged 18 years and above.</p>
+                <p>Pincode Partner is intended for persons aged 18 years and above.</p>
                 <p>We do not knowingly permit persons below 18 years of age to create accounts, register businesses or submit reviews through the platform.</p>
             </section>
 
@@ -235,15 +235,15 @@ export default function PrivacyClient() {
                 <h2>16. Franchise Enquiries and Partners</h2>
                 <p>If you submit a franchise enquiry, application or questionnaire on our franchise website, we collect the details you provide: your name, phone number, email address, city, state, the pincode you want as your territory, pincodes where you already have presence, your vision and your answers to the questions asked.</p>
                 <p>We use this information to review your enquiry, contact you, decide and allocate territory, send you a confirmation email, and manage the franchise relationship if you become a partner.</p>
-                <p>This information is stored in DBI&apos;s systems and is accessible only to authorised DBI team members and service providers who help us operate these services. We do not sell it.</p>
+                <p>This information is stored in Pincode Partner&apos;s systems and is accessible only to authorised Pincode Partner team members and service providers who help us operate these services. We do not sell it.</p>
                 <p>You can ask us to correct or delete your franchise enquiry details by contacting us at the address below.</p>
             </section>
 
             <section id="section-17">
                 <h2>17. Contact Us</h2>
                 <p>For privacy-related questions, requests or complaints:</p>
-                <p>DIGITAL BOOK OF INDIA PRIVATE LIMITED<br />Floor No. 7, Site-IV, Behind Venice Mall, Surajpur, Greater Noida, Gautam Buddha Nagar, Uttar Pradesh – 203130, India.</p>
-                <p>Privacy Contact: <ObfuscatedEmail user="contact" domain="digitalbookofindia.com" /></p>
+                <p>Pincode Partner<br />Floor No. 7, Site-IV, Behind Venice Mall, Surajpur, Greater Noida, Gautam Buddha Nagar, Uttar Pradesh – 203130, India.</p>
+                <p>Privacy Contact: <ObfuscatedEmail user="contact" domain="pincodepartner.com" /></p>
             </section>
         </LegalPageLayout>
     );

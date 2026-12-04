@@ -24,7 +24,7 @@ const detectSource = (referrer = '') => {
     if (!referrer) return 'direct';
     try {
         const host = new URL(referrer).hostname;
-        if (host.includes('digitalbookofindia.com') || host.includes('localhost')) return 'direct';
+        if (host.includes('pincodepartner.com') || host.includes('digitalbookofindia.com') || host.includes('localhost')) return 'direct';
         if (/google\.|bing\.|yahoo\.|duckduckgo\./i.test(host)) return 'organic';
         if (/facebook\.|instagram\.|twitter\.|x\.com|linkedin\.|youtube\.|whatsapp\./i.test(host)) return 'social';
         return 'referral';

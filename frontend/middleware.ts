@@ -2,8 +2,8 @@ import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
 
 // Canonical host matches metadataBase / SITE_URL used across all metadata + sitemap.
-const CANONICAL_HOST = "digitalbookofindia.com";
-const WWW_HOST = "www.digitalbookofindia.com";
+const CANONICAL_HOST = "pincodepartner.com";
+const WWW_HOST = "www.pincodepartner.com";
 const PRODUCTION_HOSTS = new Set([CANONICAL_HOST, WWW_HOST]);
 
 // Best-effort canonicalization at the app layer (www + https).

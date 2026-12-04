@@ -704,7 +704,7 @@ function UserProfileContent() {
                                                     <span className="font-serif italic font-normal text-[#2563eb]">Details</span>
                                                 </h2>
                                                 <p className="text-slate-500 text-sm font-medium mt-1">
-                                                    {isEditing ? "Update your personal information below." : "Your personal information on Digital Book of India."}
+                                                    {isEditing ? "Update your personal information below." : "Your personal information on Pincode Partner."}
                                                 </p>
                                             </div>
                                             {!isBusiness && (

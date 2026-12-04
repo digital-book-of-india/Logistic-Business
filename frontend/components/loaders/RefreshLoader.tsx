@@ -71,7 +71,7 @@ export default function RefreshLoader() {
                                 transition={{ duration: 2, repeat: Infinity }}
                                 className="w-24 h-24 rounded-full flex items-center justify-center relative bg-white border border-blue-100 shadow-[0_18px_40px_-12px_rgba(37,99,235,0.45)]"
                             >
-                                <Image src="/assets/DLOGO.webp" width={85} height={48} className="w-[85px] h-12 object-contain" alt="Loading DBI" />
+                                <Image src="/assets/DLOGO.webp" width={85} height={48} className="w-[85px] h-12 object-contain" alt="Loading Pincode Partner" />
 
                                 {/* Orbital arc */}
                                 <div
@@ -89,7 +89,7 @@ export default function RefreshLoader() {
                                 transition={{ delay: 0.3 }}
                                 className="text-base sm:text-xl md:text-3xl font-display font-black uppercase tracking-[0.15em] md:tracking-[0.35em] text-[#0d1d3a]"
                             >
-                                Digital Book <span className="font-serif italic normal-case font-normal tracking-normal text-[#2563eb]">of</span> India
+                                Pincode Partner <span className="font-serif italic normal-case font-normal tracking-normal text-[#2563eb]">of</span> India
                             </motion.h2>
                             <p className="mt-3 text-[10px] uppercase tracking-[0.2em] font-extrabold text-slate-400">Refreshing...</p>
                         </div>

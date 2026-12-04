@@ -48,6 +48,8 @@ const loadRazorpayScript = () => {
 };
 import { TRANSLATIONS, STEPS as steps } from "./translations";
 
+const LOGISTICS_CATEGORY = "Logistics & Transportation";
+
 // Detects a Logistics-category registration so we can offer the optional
 // Logistics Partner profile right after Step 9 (payment) completes, without
 // touching the category list itself — admins don't need a special flag for it.
@@ -472,7 +474,6 @@ export default function RegisterPageContent() {
     const [mainSubcategories, setMainSubcategories] = useState<{ _id: string, name: string }[]>([]);
 
     // Google Categories Search State
-    const [googleCategories, setGoogleCategories] = useState<{ _id: string, name: string }[]>([]);
     const [catSearchTerm, setCatSearchTerm] = useState("");
     const [showCatSuggestions, setShowCatSuggestions] = useState(false);
     const [isCatLoading, setIsCatLoading] = useState(false);
@@ -533,6 +534,12 @@ export default function RegisterPageContent() {
             setIsLoadingMoreKeywords(false);
         }
     };
+
+    // Logistics-only network: whatever a draft or an old record holds, the category is always Logistics
+    useEffect(() => {
+        if (formData.businessCategory === LOGISTICS_CATEGORY && !formData.isCustomCategory) return;
+        setFormData(prev => ({ ...prev, businessCategory: LOGISTICS_CATEGORY, isCustomCategory: false, customCategoryName: "" }));
+    }, [formData.businessCategory, formData.isCustomCategory]);
 
     // Initialize search term when businessCategory changes (for update mode/auto-fill)
     useEffect(() => {
@@ -765,7 +772,7 @@ export default function RegisterPageContent() {
         const phone = formData.primaryContactNumber || '';
         const bName = formData.businessName || '';
         if (!bName && !phone) return;
-        const qrText = `BEGIN:VCARD\nVERSION:3.0\nFN:${bName}\nTEL:+91${phone}\nEMAIL:${formData.officialEmailAddress || ''}\nURL:https://digitalbookofindia.com\nEND:VCARD`;
+        const qrText = `BEGIN:VCARD\nVERSION:3.0\nFN:${bName}\nTEL:+91${phone}\nEMAIL:${formData.officialEmailAddress || ''}\nURL:https://pincodepartner.com\nEND:VCARD`;
         import('qrcode').then(QRCode => {
             QRCode.default.toDataURL(qrText, { width: 200, margin: 1, color: { dark: '#000000', light: '#ffffff' } })
                 .then(url => setQrDataUrl(url))
@@ -797,40 +804,6 @@ export default function RegisterPageContent() {
         emailCard();
         // eslint-disable-next-line react-hooks/exhaustive-deps
     }, [qrDataUrl]);
-
-    // Google Categories Debounced Fetch
-    useEffect(() => {
-        const fetchGoogleCats = async () => {
-            if (catSearchTerm.length < 1) { // 1 char instead of 2
-                setGoogleCategories([]);
-                return;
-            }
-            setIsCatLoading(true);
-            const API_URL = process.env.NEXT_PUBLIC_API_URL;
-            try {
-                const res = await fetch(`${API_URL}/google-categories?search=${encodeURIComponent(catSearchTerm)}&limit=15`);
-                const data = await res.json();
-                if (data.success) {
-                    // This site only onboards logistics & transportation businesses,
-                    // so keep only categories relevant to that industry.
-                    const LOGISTICS_KEYWORDS = ["transport", "logistic", "freight", "courier", "shipping", "cargo", "fleet", "delivery", "warehous", "trucking", "mover", "haulage", "supply chain", "container", "parcel", "cold storage", "clearance"];
-                    const filtered = data.data.filter((c: any) => LOGISTICS_KEYWORDS.some(k => c.name.toLowerCase().includes(k)));
-                    setGoogleCategories(filtered);
-                    // Trigger auto-translation for google categories if Hindi
-                    if (language === 'hi') {
-                        autoTranslateCategories(filtered.map((c: any) => c.name));
-                    }
-                }
-            } catch (err) {
-
-            } finally {
-                setIsCatLoading(false);
-            }
-        };
-
-        const timeoutId = setTimeout(fetchGoogleCats, 400);
-        return () => clearTimeout(timeoutId);
-    }, [catSearchTerm]);
 
     // Keyword Logic
     const addKeyword = (keyword: string) => {
@@ -973,7 +946,7 @@ export default function RegisterPageContent() {
                 const res = await fetch(`${API_URL}/main-categories?limit=100`);
                 const data = await res.json();
                 // This site only onboards logistics & transportation businesses.
-                if (data.success) setMainCategories(data.data.filter((c: any) => c.name === "Logistics & Transportation"));
+                if (data.success) setMainCategories(data.data.filter((c: any) => c.name === LOGISTICS_CATEGORY));
             } catch (err) { }
         };
         fetchMainCats();
@@ -1851,7 +1824,7 @@ export default function RegisterPageContent() {
                 const data = await res.json();
                 if (data.success && data.data) {
                     // This site only onboards logistics & transportation businesses.
-                    const activeCats = data.data.filter((c: any) => c.isActive && c.name === "Logistics & Transportation");
+                    const activeCats = data.data.filter((c: any) => c.isActive && c.name === LOGISTICS_CATEGORY);
                     setMainCategories(activeCats);
                     // Trigger auto-translation for main categories if Hindi
                     if (language === 'hi') {
@@ -2696,7 +2669,7 @@ export default function RegisterPageContent() {
                 ...(orderData.orderId?.startsWith('sub_')
                     ? { subscription_id: orderData.orderId }
                     : { order_id: orderData.orderId }),
-                name: "Digital Book Of India",
+                name: "Pincode Partner",
                 description: `${planLabelOf(selectedPlan)} Subscription (₹${planPricing.total.toLocaleString('en-IN')} incl. GST)`,
                 handler: async function (paymentResponse: any) {
 
@@ -3075,7 +3048,6 @@ export default function RegisterPageContent() {
                         showCatSuggestions={showCatSuggestions}
                         setShowCatSuggestions={setShowCatSuggestions}
                         isCatLoading={isCatLoading}
-                        googleCategories={googleCategories}
                         mainCategories={mainCategories}
                         catSuggestionRef={catSuggestionRef as any}
                         areaInput={areaInput}
@@ -3310,7 +3282,7 @@ export default function RegisterPageContent() {
                 }
             });
             const a = document.createElement('a');
-            a.download = (formData.businessName || 'DBI').replace(/\s+/g, '_') + '_VisitingCard.webp';
+            a.download = (formData.businessName || 'Pincode Partner').replace(/\s+/g, '_') + '_VisitingCard.webp';
             a.href = canvas.toDataURL('image/png', 1.0);
             a.click();
         } catch (err) {
@@ -3336,9 +3308,9 @@ export default function RegisterPageContent() {
   <circle cx="200" cy="200" r="174" fill="none" stroke="rgba(16,185,129,0.1)" stroke-width="1.5"/>
   <text x="200" y="165" font-family="Arial" font-size="90" font-weight="bold" fill="url(#gr)" text-anchor="middle">✓</text>
   <text x="200" y="220" font-family="Arial" font-size="24" font-weight="bold" fill="white" text-anchor="middle" letter-spacing="4">VERIFIED</text>
-  <text x="200" y="248" font-family="Arial" font-size="12.5" fill="rgba(255,255,255,0.45)" text-anchor="middle" letter-spacing="2">DIGITAL BOOK OF INDIA</text>
+  <text x="200" y="248" font-family="Arial" font-size="12.5" fill="rgba(255,255,255,0.45)" text-anchor="middle" letter-spacing="2">PINCODE PARTNER</text>
   <text x="200" y="282" font-family="Arial" font-size="11" fill="rgba(255,255,255,0.28)" text-anchor="middle">${safe}</text>
-  <text x="200" y="330" font-family="Arial" font-size="9" fill="rgba(255,255,255,0.18)" text-anchor="middle">digitalbookofindia.com</text>
+  <text x="200" y="330" font-family="Arial" font-size="9" fill="rgba(255,255,255,0.18)" text-anchor="middle">pincodepartner.com</text>
 </svg>`;
         const blob = new Blob([svg], { type: 'image/svg+xml' });
         const url = URL.createObjectURL(blob);
@@ -3400,7 +3372,7 @@ export default function RegisterPageContent() {
                                 <ShieldCheck size={16} /> PAYMENT SUCCESSFUL
                             </motion.div>
                             <h1 className="text-3xl md:text-5xl font-display font-black uppercase tracking-widest text-white">
-                                Welcome to <span className="text-blue-600">DBI</span>
+                                Welcome to <span className="text-blue-600">Pincode Partner</span>
                             </h1>
                             <p className="text-white/40 mt-2 text-sm font-medium">You're now part of India's verified business community</p>
                         </div>
@@ -3529,7 +3501,7 @@ export default function RegisterPageContent() {
                         {invoiceUrl || invoiceNo ? (
                             <motion.a
                                 href={invoiceUrl || '#'}
-                                download={`DBI-Invoice-${invoiceNo || 'Pending'}.pdf`}
+                                download={`PincodePartner-Invoice-${invoiceNo || 'Pending'}.pdf`}
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 whileHover={{ scale: 1.02, y: -2 }}
@@ -3636,7 +3608,7 @@ export default function RegisterPageContent() {
 
                     {/* Invoice download button removed as requested */}
                 </motion.div>
-                {/* ── DBI BOT Floating Support ── */}
+                {/* ── Pincode Partner BOT Floating Support ── */}
                 {/* Sits above the global SupportBot FAB (bottom-4/8 right-4/8) so the two round buttons don't stack on each other */}
                 <div className="fixed bottom-24 right-4 sm:right-8 z-[100] flex flex-col items-end gap-4 pointer-events-none">
                     {(showOTPField || showPhoneOTPField || currentStep >= 4) && (

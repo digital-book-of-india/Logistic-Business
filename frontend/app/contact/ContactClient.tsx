@@ -24,7 +24,7 @@ const LINK = "text-[#2563eb] font-semibold underline decoration-blue-300 underli
 const QUICK_LINKS = [
     { href: "/support", icon: LifeBuoy, title: "Support", desc: "Registration and verification questions" },
     { href: "/report-error", icon: FileWarning, title: "Report an Error", desc: "Flag incorrect listing data" },
-    { href: "/safety", icon: ShieldCheck, title: "Safety", desc: "How DBI protects users from fraud" },
+    { href: "/safety", icon: ShieldCheck, title: "Safety", desc: "How Pincode Partner protects users from fraud" },
 ];
 
 export default function ContactClient() {
@@ -144,10 +144,10 @@ export default function ContactClient() {
                                 <div className="absolute -top-10 -left-10 w-32 h-32 rounded-full bg-white/10 pointer-events-none" />
                                 <div className="relative">
                                     <h2 className="text-xl sm:text-2xl font-black tracking-tight mb-3">
-                                        Talk to the <span className="font-serif italic font-normal">DBI Team</span>
+                                        Talk to the <span className="font-serif italic font-normal">Pincode Partner Team</span>
                                     </h2>
                                     <p className="text-sm text-blue-50 font-medium leading-relaxed mb-6">
-                                        This form goes directly to the DBI team for general questions, partnership inquiries, and platform feedback.
+                                        This form goes directly to the Pincode Partner team for general questions, partnership inquiries, and platform feedback.
                                     </p>
                                     <div className="grid grid-cols-3 gap-2 mb-6">
                                         {[{ icon: MessageSquare, t: "Questions" }, { icon: Handshake, t: "Partnerships" }, { icon: Lightbulb, t: "Feedback" }].map(({ icon: I, t }) => (
@@ -163,7 +163,7 @@ export default function ContactClient() {
                                         </div>
                                         <div className="min-w-0">
                                             <p className="text-[10px] uppercase tracking-widest font-extrabold text-blue-100">Or email us at</p>
-                                            <ObfuscatedEmail user="contact" domain="digitalbookofindia.com" className="text-sm sm:text-base font-bold text-white underline decoration-white/40 underline-offset-2 hover:decoration-white break-all" />
+                                            <ObfuscatedEmail user="contact" domain="pincodepartner.com" className="text-sm sm:text-base font-bold text-white underline decoration-white/40 underline-offset-2 hover:decoration-white break-all" />
                                         </div>
                                     </div>
                                 </div>
@@ -172,7 +172,7 @@ export default function ContactClient() {
                             <div className={`${CARD} p-5 sm:p-6`}>
                                 <p className="text-sm font-black tracking-tight mb-1">Looking for something specific?</p>
                                 <p className="text-[13px] text-slate-500 font-medium mb-4">
-                                    Visit <Link href="/support" className={LINK}>Support</Link> for registration and verification questions, <Link href="/report-error" className={LINK}>Report an Error</Link> to flag incorrect listing data, or <Link href="/safety" className={LINK}>Safety</Link> to learn how DBI protects users from fraud.
+                                    Visit <Link href="/support" className={LINK}>Support</Link> for registration and verification questions, <Link href="/report-error" className={LINK}>Report an Error</Link> to flag incorrect listing data, or <Link href="/safety" className={LINK}>Safety</Link> to learn how Pincode Partner protects users from fraud.
                                 </p>
                                 <div className="space-y-2">
                                     {QUICK_LINKS.map(({ href, icon: Icon, title, desc }) => (

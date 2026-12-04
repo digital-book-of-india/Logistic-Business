@@ -26,7 +26,7 @@ const sendPreShiftNotification = async (business, slot, scheduledTime, currentDa
         hoursText = `${format12Hour(slot.open)} to ${format12Hour(slot.close)}`;
     }
 
-    const message = `Hello ${business.businessName},\n\nYour business is scheduled to open today (${dayCapitalized}) for the shift: ${hoursText}. Please log in to your dashboard to confirm your opening time and go online to customers.\n\nThank you,\nDigital Book of India`;
+    const message = `Hello ${business.businessName},\n\nYour business is scheduled to open today (${dayCapitalized}) for the shift: ${hoursText}. Please log in to your dashboard to confirm your opening time and go online to customers.\n\nThank you,\nPincode Partner`;
 
     console.log(`[SHIFT NOTIFICATION] Message: ${message}`);
     
@@ -42,8 +42,8 @@ const sendPreShiftNotification = async (business, slot, scheduledTime, currentDa
                         <p>Hello <strong>${business.businessName}</strong>,</p>
                         <p>Your business is scheduled to open today (<strong>${dayCapitalized}</strong>) for the shift: <strong>${hoursText}</strong>.</p>
                         <p>Please log in to your dashboard to confirm your opening time so you appear "Online" to your customers.</p>
-                        <a href="https://digitalbookofindia.com/profile" style="display: inline-block; padding: 10px 20px; background-color: #0ea5e9; color: white; text-decoration: none; border-radius: 5px; margin-top: 10px;">Go to Dashboard</a>
-                        <p style="margin-top: 20px; font-size: 12px; color: #777;">Thank you,<br/>Digital Book of India Team</p>
+                        <a href="https://pincodepartner.com/profile" style="display: inline-block; padding: 10px 20px; background-color: #0ea5e9; color: white; text-decoration: none; border-radius: 5px; margin-top: 10px;">Go to Dashboard</a>
+                        <p style="margin-top: 20px; font-size: 12px; color: #777;">Thank you,<br/>Pincode Partner Team</p>
                        </div>`
             });
         } catch (err) {

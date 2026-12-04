@@ -19,9 +19,9 @@ const loadKnowledgeBase = async () => {
         const result = await mammoth.extractRawText({ path: DOCX_PATH });
         // the old plans are removed and the pricing chapter is rebuilt from config/plans.js (see kbSanitize.js)
         cachedText = sanitizeKnowledgeBase(result.value).replace(/\n{3,}/g, "\n\n").trim();
-        console.log(`DBI knowledge base loaded (${cachedText.length} characters)`);
+        console.log(`Pincode Partner knowledge base loaded (${cachedText.length} characters)`);
     } catch (error) {
-        console.error("Failed to load DBI knowledge base:", error.message);
+        console.error("Failed to load Pincode Partner knowledge base:", error.message);
         cachedText = "";
     }
 
@@ -35,7 +35,7 @@ const loadKnowledgeBase = async () => {
 // ─────────────────────────────────────────────────────────────────────────────
 const CHUNK_TARGET = 900; // characters per chunk
 const MAX_KB_CHARS = 18000; // ~4,500 tokens sent per request, instead of ~40,000
-const OVERVIEW_CHARS = 1800; // the start of the document (what DBI is) is always included
+const OVERVIEW_CHARS = 1800; // the start of the document (what Pincode Partner is) is always included
 
 const STOP = new Set(
     ("a an the is are was were be been am do does did to of in on at for from with and or but if then so as by it its this that these those " +

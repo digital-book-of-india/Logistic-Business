@@ -121,7 +121,7 @@ export default function ServerCheck() {
                             <p className="text-slate-600 text-base md:text-lg font-medium leading-relaxed max-w-lg mx-auto">
                                 We are currently upgrading our servers to provide you with a faster and more secure experience.
                                 <br /><br />
-                                You will shortly be able to browse the site again. Thank you for your patience, and welcome to Digital Book of Logistics!
+                                You will shortly be able to browse the site again. Thank you for your patience, and welcome to Pincode Partner!
                             </p>
                         </div>
 
@@ -149,7 +149,7 @@ export default function ServerCheck() {
                         </div>
 
                         <p className="text-[10px] sm:text-xs uppercase tracking-widest font-extrabold text-slate-400">
-                            Digital Book of Logistics • Platform Operations
+                            Pincode Partner • Platform Operations
                         </p>
                     </motion.div>
                 </motion.div>

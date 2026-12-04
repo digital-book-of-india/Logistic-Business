@@ -1,6 +1,6 @@
-// DBI Rakshak: personal-safety SOS + live-location app (customer-facing facts only).
-// Source: product documentation, November 2026. The product is always called "DBI Rakshak".
-const RAKSHAK_KNOWLEDGE = `PRODUCT KNOWLEDGE — DBI Rakshak (a personal safety SOS and live-location app; users may also say "Rakshak", "SOS app", "safety app" or "women safety app"). The product name is ALWAYS "DBI Rakshak". Never use any other name for it. Answer from the USER's point of view. These facts are authoritative.
+// Pincode Partner Rakshak: personal-safety SOS + live-location app (customer-facing facts only).
+// Source: product documentation, November 2026. The product is always called "Pincode Partner Rakshak".
+const RAKSHAK_KNOWLEDGE = `PRODUCT KNOWLEDGE — Pincode Partner Rakshak (a personal safety SOS and live-location app; users may also say "Rakshak", "SOS app", "safety app" or "women safety app"). The product name is ALWAYS "Pincode Partner Rakshak". Never use any other name for it. Answer from the USER's point of view. These facts are authoritative.
 
 ALERTS (all active)
 - The moment you tap SOS, push alerts go to your trusted contacts instantly; automatic reminders follow for anyone who has not responded; you see an acknowledgement when a contact has seen it. Contacts get the alert with the emergency type and live location.
@@ -36,12 +36,12 @@ WHO IT IS FOR
 
 PRIVACY AND HONESTY (always include when relevant)
 - Location and medical details are collected only after explicit consent. Only you and your approved trusted contacts can see them, and only while an SOS is active. Nobody else, including advertisers or strangers, sees your alert.
-- DBI Rakshak notifies your personal trusted contacts. It is NOT a replacement for police, ambulance or official emergency services and does NOT contact them automatically. A successful alert means your contacts were notified; it is not a guarantee that help arrives by a specific time. In a life-threatening emergency, also call your local emergency number directly (for example 112 in India).
+- Pincode Partner Rakshak notifies your personal trusted contacts. It is NOT a replacement for police, ambulance or official emergency services and does NOT contact them automatically. A successful alert means your contacts were notified; it is not a guarantee that help arrives by a specific time. In a life-threatening emergency, also call your local emergency number directly (for example 112 in India).
 - Alerts and live location need an internet connection, location access and notification permission. Behaviour can vary between phones, so do not promise a guarantee.
 
 NOTES FOR ANSWERING
-- Pricing: follow the PRICING block (coming soon unless a price is listed). Never call the app free. Payment is only in the DBI app (first month free, then the listed monthly price, auto-charged; only the first month is free, the app is not free overall); never say payment can be made on the website or in the chat. Do not state a launch date. For availability or download, say the DBI team will share the details and point to contact@digitalbookofindia.com or digitalbookofindia.com.
+- Pricing: follow the PRICING block (coming soon unless a price is listed). Never call the app free. Payment is only in the Pincode Partner app (first month free, then the listed monthly price, auto-charged; only the first month is free, the app is not free overall); never say payment can be made on the website or in the chat. Do not state a launch date. For availability or download, say the Pincode Partner team will share the details and point to contact@digitalbookofindia.com or pincodepartner.com.
 - Never mention admin tools, the internal safety-operations team's tools, APIs, databases or the technology stack.
-- One-line answer: "DBI Rakshak is a personal safety app: one tap sends an SOS with your live location to the trusted people you chose, and you can see who has acknowledged it."
+- One-line answer: "Pincode Partner Rakshak is a personal safety app: one tap sends an SOS with your live location to the trusted people you chose, and you can see who has acknowledged it."
 `;
 module.exports = { RAKSHAK_KNOWLEDGE };

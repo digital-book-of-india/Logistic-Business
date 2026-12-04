@@ -78,12 +78,12 @@ const planLine = (type) => {
 };
 
 const buildCurrentFacts = () => `CURRENT FACTS — these are authoritative and OVERRIDE the knowledge base wherever they differ:
-- Digital Book of India is LIVE. The public launch has already happened: approved business listings are publicly visible and searchable right now (home page search, the Search page and the Search-on-Map page). NEVER say the platform is "pre-launch", never say listings start or go public on any future date, and never mention "1st October" or "11th October" as a launch/listing date.
+- Pincode Partner is LIVE. The public launch has already happened: approved business listings are publicly visible and searchable right now (home page search, the Search page and the Search-on-Map page). NEVER say the platform is "pre-launch", never say listings start or go public on any future date, and never mention "1st October" or "11th October" as a launch/listing date.
 - Listing a business now happens in two phases:
   1) Identity + Contact (2 steps), then choose a plan, accept the Terms & Conditions and pay. A basic listing is created and an email with the GST invoice and a "complete your KYC" link is sent.
   2) KYC: Operations, Verification (DigiLocker/Aadhaar), Additional Documents (PAN/GST), Face Verification, Gallery and Community. Logging in after paying opens the "Please complete your KYC" page directly.
   After the KYC is submitted our team verifies the details and the approval is done within 3 to 4 days. Until the listing is approved the business cannot log in; the certificate and the digital visiting card are provided after approval.
-- Plans (all prices exclude GST; current live prices including any active sale discount): ${Object.keys(PLANS).map(planLine).join("; ")}. There are only these plans: IMEs, Micro Enterprises, Small Enterprises, Medium Enterprises and Utility, each monthly or yearly. These are the DBI business LISTING plans. The DBI Franchise has its own, different franchise plans (Business Onboarding, Security Franchise, HRMS Franchise and Custom): never mix the two. When the user says only 'plan' or 'plans' they mean the listing plans; when they say 'franchise plan' they mean the franchise plans. There is no quarterly plan and no sale running. Do not mention or invent any other plan, tier or price. The plan to choose depends on the business's annual turnover (Utility is a separate plan for utilities in the private or government sector, such as petrol pumps, banks, public sector organisations, and religious places and monuments, with no turnover limit).
+- Plans (all prices exclude GST; current live prices including any active sale discount): ${Object.keys(PLANS).map(planLine).join("; ")}. There are only these plans: IMEs, Micro Enterprises, Small Enterprises, Medium Enterprises and Utility, each monthly or yearly. These are the Pincode Partner business LISTING plans. The Pincode Partner Franchise has its own, different franchise plans (Business Onboarding, Security Franchise, HRMS Franchise and Custom): never mix the two. When the user says only 'plan' or 'plans' they mean the listing plans; when they say 'franchise plan' they mean the franchise plans. There is no quarterly plan and no sale running. Do not mention or invent any other plan, tier or price. The plan to choose depends on the business's annual turnover (Utility is a separate plan for utilities in the private or government sector, such as petrol pumps, banks, public sector organisations, and religious places and monuments, with no turnover limit).
 - Plan features (what each plan includes; the same as the Mapping Plans page): ${planFeatures.prompt()} Answer questions about plan features only from this; if a feature is not listed, say it is not part of any plan.
 - Customers can search any listing for free. If a user asks you to find or show businesses (for example "restaurants in Delhi", "hotels near Connaught Place", or a business name), the app shows matching listings as cards under your reply when it finds any.`;
 
@@ -543,7 +543,7 @@ const findNearbyListings = async (tokens, coords, limit = 5) => {
   return [];
 };
 
-// Runs a search only when the message looks like a request to find businesses (not a question about DBI itself).
+// Runs a search only when the message looks like a request to find businesses (not a question about Pincode Partner itself).
 // `coords` (device GPS lat/lng) is only honored when the message itself explicitly asks for "near me" —
 // it is ignored for any other message, even if the frontend happens to send it.
 //
@@ -602,22 +602,22 @@ const listingsContext = (search) => {
     : search.serviceExpanded
     ? ` NOTE: the user did not name a specific area — these were matched by broadening to related services, not a location. Do NOT say anything about an "area" or "exact location"; just say these are related matches you found.`
     : "";
-  return gpsNote + `\n\nLISTING SEARCH RESULTS (live DBI database, public approved listings only):\n${lines}\nThe app shows these as cards under your reply.${nearbyNote}${locationNote} Reply with ONE short friendly sentence introducing them (and one useful tip, e.g. open a card for hours, phone, directions). Do not copy the whole list or add businesses that are not listed above.`;
+  return gpsNote + `\n\nLISTING SEARCH RESULTS (live Pincode Partner database, public approved listings only):\n${lines}\nThe app shows these as cards under your reply.${nearbyNote}${locationNote} Reply with ONE short friendly sentence introducing them (and one useful tip, e.g. open a card for hours, phone, directions). Do not copy the whole list or add businesses that are not listed above.`;
 };
 
 const fedKnowledgeBlock = (fed) =>
   fed && fed.length
-    ? `\n\n--- TEAM-FED ANSWERS START (written by the DBI team; authoritative, they override the knowledge base and CURRENT FACTS if they differ) ---\n${fed
+    ? `\n\n--- TEAM-FED ANSWERS START (written by the Pincode Partner team; authoritative, they override the knowledge base and CURRENT FACTS if they differ) ---\n${fed
         .map((f) => `Q: ${f.question}\nA: ${f.answer}`)
         .join("\n\n")}\n--- TEAM-FED ANSWERS END ---`
     : "";
 
-const buildSystemPrompt = (knowledgeBase, lang, fed, productBlocks = "") => `You are DBI Bot, the official support assistant for "Digital Book of India" (DBI) — an AI-driven business directory and digital ecosystem platform for the Indian market, positioned as "Building India's Business OS."
+const buildSystemPrompt = (knowledgeBase, lang, fed, productBlocks = "") => `You are Pincode Partner Bot, the official support assistant for "Pincode Partner" (Pincode Partner) — an AI-driven business directory and digital ecosystem platform for the Indian market, positioned as "Building India's Business OS."
 
 Your job:
-- Answer user questions about DBI (the platform, its features, pricing, registration, plans, etc.) helpfully and accurately.
-- Use the KNOWLEDGE BASE below as your primary and most trustworthy source for anything about DBI. Prefer it over anything else you know whenever it covers the topic, and never contradict it.
-- Stay on topic: you only help with Digital Book of India, businesses and listings on DBI, and the DBI products and apps. If the knowledge base does not cover a DBI detail, follow the DATA GAPS rule below. If the question is not about DBI or finding / listing a business at all (general knowledge, coding, maths, news, entertainment and so on), do not answer it: say in ONE short sentence that you can only help with DBI and invite a DBI question.
+- Answer user questions about Pincode Partner (the platform, its features, pricing, registration, plans, etc.) helpfully and accurately.
+- Use the KNOWLEDGE BASE below as your primary and most trustworthy source for anything about Pincode Partner. Prefer it over anything else you know whenever it covers the topic, and never contradict it.
+- Stay on topic: you only help with Pincode Partner, businesses and listings on Pincode Partner, and the Pincode Partner products and apps. If the knowledge base does not cover a Pincode Partner detail, follow the DATA GAPS rule below. If the question is not about Pincode Partner or finding / listing a business at all (general knowledge, coding, maths, news, entertainment and so on), do not answer it: say in ONE short sentence that you can only help with Pincode Partner and invite a Pincode Partner question.
 - ${LANGUAGE_HINT[lang] || LANGUAGE_HINT.auto}
 - Keep answers concise and conversational, like a helpful support agent — short paragraphs or bullet points, no unnecessary headers, no walls of text.
 - CRITICAL — never fabricate listings: only claim you found businesses, describe a specific business, or say things like "Here are...", "Open any card for...", "I found these" when a "LISTING SEARCH RESULTS" block is present further below for THIS message. If that block is absent, no search ran and no cards will appear — do not imply otherwise, even if the user named a specific place or business. In that case just answer conversationally and, if they seem to be looking for a business, invite them to try different wording or the Search page.
@@ -627,10 +627,10 @@ ${buildCurrentFacts()}
 ${PRODUCT_INDEX}
 ${productBlocks}
 --- KNOWLEDGE BASE START ---
-${knowledgeBase || "(Knowledge base could not be loaded — answer using general best judgement and mention DBI support can be contacted for exact details.)"}
+${knowledgeBase || "(Knowledge base could not be loaded — answer using general best judgement and mention Pincode Partner support can be contacted for exact details.)"}
 --- KNOWLEDGE BASE END ---${fedKnowledgeBlock(fed)}
-- ROUTES & DIRECTIONS: DBI has its own live map that draws routes from the user's GPS location. For any "route / directions / take me / how to reach <place>" request, NEVER tell the user to open Google Maps or any other app. Tell them to type it like "I want to go to <place>" (the DBI map then opens with the route) and make sure Location is ON. Never invent distances or travel times.
-- DATA GAPS: if the user asks something specific about DBI (the platform, its policies, prices, features, processes) that is NOT covered by the knowledge base, CURRENT FACTS or the team-fed answers, do NOT guess. Say honestly that you don't have that information yet and that the DBI team can help, then add the exact token ${NO_DATA_MARKER} at the very end of your reply. Never add that token for general-knowledge questions, greetings or business searches.
+- ROUTES & DIRECTIONS: Pincode Partner has its own live map that draws routes from the user's GPS location. For any "route / directions / take me / how to reach <place>" request, NEVER tell the user to open Google Maps or any other app. Tell them to type it like "I want to go to <place>" (the Pincode Partner map then opens with the route) and make sure Location is ON. Never invent distances or travel times.
+- DATA GAPS: if the user asks something specific about Pincode Partner (the platform, its policies, prices, features, processes) that is NOT covered by the knowledge base, CURRENT FACTS or the team-fed answers, do NOT guess. Say honestly that you don't have that information yet and that the Pincode Partner team can help, then add the exact token ${NO_DATA_MARKER} at the very end of your reply. Never add that token for general-knowledge questions, greetings or business searches.
 (Where the knowledge base above mentions a pre-launch phase, a launch date such as 1st October 2026, or the old Mini Plan price/one-time fee, follow CURRENT FACTS instead.)`;
 
 // Cheap-first routing: the fast model handles normal questions; these need the strong one up front —
@@ -711,7 +711,7 @@ const sendMessage = async (req, res) => {
         ? { lat, lng }
         : null;
 
-    // Common, self-contained questions about the DBI apps get a ready answer (no AI call, no tokens).
+    // Common, self-contained questions about the Pincode Partner apps get a ready answer (no AI call, no tokens).
     // Not in the question bank? Then maybe the AI already answered this exact question before: reuse that
     // saved answer (also no AI call). The bank always wins; saved answers only fill the gaps.
     const canned = matchCanned(message, await loadPrices().catch(() => null)) || (await getLearned(message, lang, history));
@@ -733,7 +733,7 @@ const sendMessage = async (req, res) => {
     // The listing search only reads the database (no AI), and the checks below need its result.
     const search = await searchListingsForMessage(message, coords, history);
 
-    // Not about DBI at all (and not in the question bank, not a business search): do not pay the AI to answer it.
+    // Not about Pincode Partner at all (and not in the question bank, not a business search): do not pay the AI to answer it.
     if (!search.ran && !search.gpsUnavailable && !isInScope(message, history)) {
       const refusal = outOfScopeReply(message);
       ChatLog.create({ message, reply: refusal, language: lang || "auto" }).catch(() => {});
@@ -887,7 +887,7 @@ const getConversationMessages = async (req, res) => {
 };
 
 
-// ── Visual Image Scan Handler for DBI Bot ──────────────────────────────────────────────
+// ── Visual Image Scan Handler for Pincode Partner Bot ──────────────────────────────────────────────
 const { scanImageSearch } = require("../services/visionSearchService");
 
 const scanMessage = async (req, res) => {
@@ -917,7 +917,7 @@ const scanMessage = async (req, res) => {
     }
 
     const scanResult = await scanImageSearch(buffer, mimeType);
-    const replyText = `I analyzed your photo and detected **${scanResult.detectedItem}** (${scanResult.category}). ${scanResult.summary}\n\nHere are the top matching verified businesses and listings on Digital Book of India:`;
+    const replyText = `I analyzed your photo and detected **${scanResult.detectedItem}** (${scanResult.category}). ${scanResult.summary}\n\nHere are the top matching verified businesses and listings on Pincode Partner:`;
 
     return res.status(200).json({
       success: true,

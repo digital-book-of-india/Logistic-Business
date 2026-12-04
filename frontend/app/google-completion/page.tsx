@@ -5,7 +5,7 @@ import { SITE_URL } from "@/lib/schema";
 
 export const metadata: Metadata = {
     title: "Complete Your Profile",
-    description: "Finish setting up your Digital Book of India account after Google sign-in.",
+    description: "Finish setting up your Pincode Partner account after Google sign-in.",
     alternates: { canonical: `${SITE_URL}/google-completion` },
     robots: { index: false, follow: false },
 };

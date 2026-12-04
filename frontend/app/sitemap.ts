@@ -1,9 +1,8 @@
 import type { MetadataRoute } from "next";
-import { DBI_SERVICES, STANDALONE_SERVICE_SLUGS } from "@/lib/servicesData";
 import { isThinListing, businessPathSegment } from "@/lib/schema";
 import { MIN_CITY_LISTINGS, getAllBusinesses, groupByCity } from "@/lib/publicBusinesses";
 
-const SITE_URL = "https://digitalbookofindia.com";
+const SITE_URL = "https://pincodepartner.com";
 const API_URL = process.env.NEXT_PUBLIC_API_URL || "http://localhost:5001/api";
 
 const STATIC_ROUTES: { path: string; priority: number; changeFrequency: MetadataRoute.Sitemap[number]["changeFrequency"] }[] = [
@@ -12,6 +11,25 @@ const STATIC_ROUTES: { path: string; priority: number; changeFrequency: Metadata
     { path: "/accuracy-shield", priority: 0.5, changeFrequency: "monthly" },
     { path: "/business", priority: 0.8, changeFrequency: "daily" },
     { path: "/careers", priority: 0.5, changeFrequency: "monthly" },
+    { path: "/erp-logistics", priority: 0.6, changeFrequency: "monthly" },
+    { path: "/features", priority: 0.6, changeFrequency: "monthly" },
+    { path: "/features/booking-awb", priority: 0.6, changeFrequency: "monthly" },
+    { path: "/features/fleet-trips", priority: 0.6, changeFrequency: "monthly" },
+    { path: "/features/hub-manifest-drs", priority: 0.6, changeFrequency: "monthly" },
+    { path: "/features/live-tracking", priority: 0.6, changeFrequency: "monthly" },
+    { path: "/features/pod-rto", priority: 0.6, changeFrequency: "monthly" },
+    { path: "/features/billing-gst", priority: 0.6, changeFrequency: "monthly" },
+    { path: "/features/cod-management", priority: 0.6, changeFrequency: "monthly" },
+    { path: "/features/eway-bill", priority: 0.6, changeFrequency: "monthly" },
+    { path: "/features/warehouse-inventory", priority: 0.6, changeFrequency: "monthly" },
+    { path: "/features/tariff-rates", priority: 0.6, changeFrequency: "monthly" },
+    { path: "/features/clients-credit", priority: 0.6, changeFrequency: "monthly" },
+    { path: "/features/reports-claims", priority: 0.6, changeFrequency: "monthly" },
+    { path: "/services/ftl-ptl-truck-booking", priority: 0.6, changeFrequency: "monthly" },
+    { path: "/services/warehousing-3pl", priority: 0.6, changeFrequency: "monthly" },
+    { path: "/services/courier-express", priority: 0.6, changeFrequency: "monthly" },
+    { path: "/services/air-sea-cargo", priority: 0.6, changeFrequency: "monthly" },
+    { path: "/services/shipment-tracking", priority: 0.6, changeFrequency: "monthly" },
     { path: "/community", priority: 0.6, changeFrequency: "weekly" },
     { path: "/community-area-head", priority: 0.4, changeFrequency: "monthly" },
     { path: "/community-city-head", priority: 0.4, changeFrequency: "monthly" },
@@ -30,15 +48,6 @@ const STATIC_ROUTES: { path: string; priority: number; changeFrequency: Metadata
     { path: "/privacy", priority: 0.3, changeFrequency: "yearly" },
     { path: "/review", priority: 0.4, changeFrequency: "monthly" },
     { path: "/safety", priority: 0.5, changeFrequency: "monthly" },
-    { path: "/services", priority: 0.7, changeFrequency: "monthly" },
-    { path: "/hercare", priority: 0.6, changeFrequency: "monthly" },
-    { path: "/rakshak", priority: 0.6, changeFrequency: "monthly" },
-    { path: "/medimate", priority: 0.6, changeFrequency: "monthly" },
-    { path: "/tripkhata", priority: 0.6, changeFrequency: "monthly" },
-    { path: "/yaaddilao", priority: 0.6, changeFrequency: "monthly" },
-    { path: "/counterguard", priority: 0.6, changeFrequency: "monthly" },
-    { path: "/watchguard", priority: 0.6, changeFrequency: "monthly" },
-    { path: "/summit-2026", priority: 0.6, changeFrequency: "weekly" },
     { path: "/support", priority: 0.5, changeFrequency: "monthly" },
     { path: "/terms", priority: 0.3, changeFrequency: "yearly" },
     { path: "/upcoming-board", priority: 0.5, changeFrequency: "weekly" },
@@ -105,9 +114,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     const businessEntries = await getBusinessRoutes();
 
     // Services with a standalone page canonicalise there, so only the others are listed.
-    const serviceEntries: MetadataRoute.Sitemap = DBI_SERVICES
-        .filter((s) => !STANDALONE_SERVICE_SLUGS.includes(s.slug))
-        .map((s) => ({ url: `${SITE_URL}/services/${s.slug}` }));
 
     const categoryEntries = await getCategoryRoutes();
 
@@ -116,5 +122,5 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         .filter((g) => g.items.length >= MIN_CITY_LISTINGS)
         .map((g) => ({ url: `${SITE_URL}/city/${g.slug}` }));
 
-    return [...staticEntries, ...categoryEntries, ...cityEntries, ...serviceEntries, ...businessEntries];
+    return [...staticEntries, ...categoryEntries, ...cityEntries, ...businessEntries];
 }

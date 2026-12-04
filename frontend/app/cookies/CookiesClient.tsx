@@ -31,7 +31,7 @@ export default function CookiesClient() {
 
                     <div className="prose prose-invert max-w-none space-y-8 text-muted-foreground leading-relaxed">
                         <section>
-                            <p>Digital Book of India uses cookies and similar technologies to make our website work properly and to understand how people use it.</p>
+                            <p>Pincode Partner uses cookies and similar technologies to make our website work properly and to understand how people use it.</p>
                         </section>
 
                         <section id="section-1">
@@ -41,7 +41,7 @@ export default function CookiesClient() {
                         </section>
 
                         <section id="section-2">
-                            <h2 className="text-2xl font-bold text-foreground mb-4">2. How DBI Uses Cookies</h2>
+                            <h2 className="text-2xl font-bold text-foreground mb-4">2. How Pincode Partner Uses Cookies</h2>
                             <p>We may use cookies and similar technologies to:</p>
                             <ul className="list-disc pl-6 space-y-2 mt-2 mb-4">
                                 <li>keep users signed in;</li>
@@ -69,9 +69,9 @@ export default function CookiesClient() {
 
                         <section id="section-4">
                             <h2 className="text-2xl font-bold text-foreground mb-4">4. Third-Party Services</h2>
-                            <p>Some features of DBI may involve third-party service providers.</p>
+                            <p>Some features of Pincode Partner may involve third-party service providers.</p>
                             <p>These providers may use their own technologies in accordance with their respective privacy and cookie practices.</p>
-                            <p>Third-party services used by DBI may include services relating to analytics, maps, payments, identity/business verification and website infrastructure.</p>
+                            <p>Third-party services used by Pincode Partner may include services relating to analytics, maps, payments, identity/business verification and website infrastructure.</p>
                         </section>
 
                         <section id="section-5">
@@ -90,7 +90,7 @@ export default function CookiesClient() {
                         <section id="section-7">
                             <h2 className="text-2xl font-bold text-foreground mb-4">7. Contact</h2>
                             <p>For questions regarding cookies or privacy, contact us at:</p>
-                            <p><ObfuscatedEmail user="contact" domain="digitalbookofindia.com" className="text-primary underline" /></p>
+                            <p><ObfuscatedEmail user="contact" domain="pincodepartner.com" className="text-primary underline" /></p>
                         </section>
                     </div>
                 </motion.div>

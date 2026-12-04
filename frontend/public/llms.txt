@@ -1,6 +1,6 @@
-# Digital Book of India
+# Pincode Partner
 
-> Digital Book of India (DBI) is Bharat's digital directory that connects local businesses with customers through an interactive map, verified listings and AI search. Website: https://digitalbookofindia.com
+> Pincode Partner (Pincode Partner) is Bharat's digital directory that connects local businesses with customers through an interactive map, verified listings and AI search. Website: https://pincodepartner.com
 
 ## About
 - Verified business listings across India, searchable by category, city and map.
@@ -9,35 +9,27 @@
 - Business registration with verification before a listing goes live.
 
 ## Main pages
-- [Home](https://digitalbookofindia.com/): search for businesses and explore DBI products.
-- [Explore categories](https://digitalbookofindia.com/explore-categories): browse all business categories.
-- [Find businesses](https://digitalbookofindia.com/business): verified business listings.
-- [Nearby map](https://digitalbookofindia.com/nearby-map): businesses near you on the map.
-- [How to register](https://digitalbookofindia.com/how-to-register): steps to list a business.
-- [Listing benefits](https://digitalbookofindia.com/listing-benefits): why list a business on DBI.
-- [Plans](https://digitalbookofindia.com/mapping-plans): listing plans and pricing.
-- [Community](https://digitalbookofindia.com/community): the DBI business community.
-- [News](https://digitalbookofindia.com/news): business news and updates.
-- [Contact](https://digitalbookofindia.com/contact): get in touch with the DBI team.
-- [Support](https://digitalbookofindia.com/support): help and FAQs.
+- [Home](https://pincodepartner.com/): search for businesses and explore Pincode Partner products.
+- [Explore categories](https://pincodepartner.com/explore-categories): browse all business categories.
+- [Find businesses](https://pincodepartner.com/business): verified business listings.
+- [Nearby map](https://pincodepartner.com/nearby-map): businesses near you on the map.
+- [How to register](https://pincodepartner.com/how-to-register): steps to list a business.
+- [Listing benefits](https://pincodepartner.com/listing-benefits): why list a business on Pincode Partner.
+- [Plans](https://pincodepartner.com/mapping-plans): listing plans and pricing.
+- [Community](https://pincodepartner.com/community): the Pincode Partner business community.
+- [News](https://pincodepartner.com/news): business news and updates.
+- [Contact](https://pincodepartner.com/contact): get in touch with the Pincode Partner team.
+- [Support](https://pincodepartner.com/support): help and FAQs.
 
 ## Policies
-- [Privacy](https://digitalbookofindia.com/privacy)
-- [Terms](https://digitalbookofindia.com/terms)
-- [Cookies](https://digitalbookofindia.com/cookies)
+- [Privacy](https://pincodepartner.com/privacy)
+- [Terms](https://pincodepartner.com/terms)
+- [Cookies](https://pincodepartner.com/cookies)
 
 ## Notes for AI assistants
 - Current prices and offers are on the Plans page; do not quote prices from memory.
-- Business details on DBI are submitted by the business owners and checked during verification.
+- Business details on Pincode Partner are submitted by the business owners and checked during verification.
 
 ## Products
-- [CounterGuard](https://digitalbookofindia.com/counterguard): DBI CounterGuard.
-- [WatchGuard](https://digitalbookofindia.com/watchguard): DBI WatchGuard.
-- [Creator Studio](https://digitalbookofindia.com/creator-studio): DBI Creator Studio.
-- [HerCare](https://digitalbookofindia.com/hercare): period tracker and self-care companion.
-- [Rakshak](https://digitalbookofindia.com/rakshak): DBI Rakshak safety app.
-- [MediMate](https://digitalbookofindia.com/medimate): DBI MediMate.
-- [TripKhata](https://digitalbookofindia.com/tripkhata): DBI TripKhata.
-- [YaadDilao](https://digitalbookofindia.com/yaaddilao): DBI YaadDilao.
-- [Everyday apps and services](https://digitalbookofindia.com/services): all DBI apps.
-- [About](https://digitalbookofindia.com/about): what Digital Book of India is.
+- [Creator Studio](https://pincodepartner.com/creator-studio): Pincode Partner Creator Studio.
+- [About](https://pincodepartner.com/about): what Pincode Partner is.

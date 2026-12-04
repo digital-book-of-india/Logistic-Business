@@ -1,4 +1,4 @@
-// Ready answers about what each DBI listing plan includes (no AI call). The facts come from config/plans.js (FEATURES, PLANS),
+// Ready answers about what each Pincode Partner listing plan includes (no AI call). The facts come from config/plans.js (FEATURES, PLANS),
 // the same data the Mapping Plans page shows, so the bot and the page never disagree.
 const { FEATURES, getPlan } = require("../config/plans");
 

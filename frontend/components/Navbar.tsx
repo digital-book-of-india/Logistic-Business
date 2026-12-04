@@ -12,187 +12,64 @@ import { usePathname } from "next/navigation";
 import { useTheme } from "@/components/ThemeProvider";
 import NotificationBell from "./NotificationBell";
 import { getDecryptedItem, removeEncryptedItem } from "@/lib/storage";
-import { getPageDetailHref } from "@/lib/page-routes";
+import { ERP_FEATURES } from "@/lib/platform";
 
 const navItems = [
     { name: "Why Logistics", href: "/why-logistics" },
-    { name: "Join Network", href: "/join-community" },
-    { name: "Freight Plans", href: "/mapping-plans" },
-    // separate franchise site: this link redirects there
-    { name: "Partner Franchise", href: "https://franchise.digitalbookofindia.com" },
+    { name: "ERP Logistics", href: "/erp-logistics" },
+    { name: "Listing Plans", href: "/mapping-plans" },
 ];
 
-const FEATURE_ICONS = [Building2, Map, ShieldCheck, PieChart, Search, Globe, Zap, Target, Sparkles, Rocket];
-const SOLUTION_ICONS = [Rocket, Store, Handshake, Briefcase, Globe, Zap, Target, Sparkles, Building2, Map];
-
-interface NavDropdownProps {
-    title: string;
-    items: NavItem[];
-    isOpen: boolean;
-    onMouseEnter: () => void;
-    onMouseLeave: () => void;
-    expandedCat: string | null;
-    setExpandedCat: (id: string | null) => void;
-    flyoutY: number;
-    setFlyoutY: (y: number) => void;
-}
-
-const NavDropdown = ({
-    title,
-    items,
-    isOpen,
-    onMouseEnter,
-    onMouseLeave,
-    expandedCat,
-    setExpandedCat,
-    flyoutY,
-    setFlyoutY
-}: NavDropdownProps) => {
-    const activeItem = items.find(i => i.categoryId === expandedCat);
-
-    return (
-        <div
-            className="relative py-2"
-            onMouseEnter={onMouseEnter}
-            onMouseLeave={onMouseLeave}
+// "Features" menu: the Logistics ERP features, two columns
+const FeaturesMenu = ({ isOpen, onOpen, onClose }: { isOpen: boolean; onOpen: () => void; onClose: () => void }) => (
+    <div className="relative py-2" onMouseEnter={onOpen} onMouseLeave={onClose}>
+        <Link
+            href="/features"
+            onClick={onClose}
+            onFocus={onOpen}
+            className={`flex items-center gap-1 text-[13.5px] font-semibold transition-colors duration-200 ${
+                isOpen ? "text-[#1e3a8a]" : "text-[#1e40af] hover:text-[#1e3a8a]"
+            }`}
         >
-            <button
-                type="button"
-                suppressHydrationWarning={true}
-                className={`flex items-center gap-1 text-[13.5px] font-semibold transition-colors duration-200 cursor-pointer ${
-                    isOpen ? 'text-[#1e3a8a]' : 'text-[#1e40af] hover:text-[#1e3a8a] active:text-[#60a5fa]'
-                }`}
-            >
-                {title}
-                <ChevronDown size={14} className={`transition-transform duration-300 ${isOpen ? 'rotate-180 text-[#1e3a8a]' : 'text-[#1e40af]/70'}`} />
-            </button>
+            Features
+            <ChevronDown size={14} className={`transition-transform duration-300 ${isOpen ? "rotate-180" : ""}`} />
+        </Link>
 
-            <AnimatePresence>
-                {isOpen && items.length > 0 && (
-                    <motion.div
-                        initial={{ opacity: 0, y: 8 }}
-                        animate={{ opacity: 1, y: 0 }}
-                        exit={{ opacity: 0, y: 8 }}
-                        transition={{ duration: 0.2 }}
-                        className="absolute top-full left-0 mt-1 z-50 flex"
-                    >
-                        {/* Left Panel — Categories */}
-                        <div className="w-80 p-2 rounded-2xl border border-slate-200/90 shadow-[0_12px_32px_rgba(15,23,42,0.08)] backdrop-blur-2xl bg-white/95">
-                            <div className="max-h-[65vh] overflow-y-auto custom-scrollbar relative">
-                                {items.map((item) => {
-                                    const isActive = expandedCat === item.categoryId;
-                                    const hasSubs = item.subcategories.length > 0;
-
-                                    return (
-                                        <Link
-                                            key={item.name}
-                                            href={hasSubs ? '#' : (item.directPageId ? getPageDetailHref(item.directPageId) : '#')}
-                                            onMouseEnter={(e) => {
-                                                setExpandedCat(item.categoryId);
-                                                if (hasSubs) {
-                                                    const parent = e.currentTarget.offsetParent as HTMLElement;
-                                                    if (parent) {
-                                                        setFlyoutY(e.currentTarget.offsetTop);
-                                                    }
-                                                } else {
-                                                    setFlyoutY(0);
-                                                }
-                                            }}
-                                            className={`relative group flex items-center gap-3.5 p-2.5 rounded-xl transition-all duration-200 cursor-pointer ${
-                                                isActive ? 'bg-blue-50/80 text-[#2563eb]' : 'hover:bg-slate-50 text-slate-700'
-                                            }`}
-                                        >
-                                            <div className={`w-8 h-8 rounded-lg flex items-center justify-center transition-all duration-300 ${
-                                                isActive
-                                                    ? 'bg-[#2563eb] text-white shadow-md shadow-blue-500/20 scale-105'
-                                                    : 'bg-slate-100 text-slate-500 group-hover:text-[#2563eb]'
-                                            }`}>
-                                                <item.icon size={15} />
-                                            </div>
-
-                                            <div className="flex-1 flex items-center justify-between">
-                                                <span className={`text-xs font-bold transition-colors ${
-                                                    isActive ? 'text-[#2563eb]' : 'text-slate-800 group-hover:text-[#2563eb]'
-                                                }`}>
-                                                    {item.name}
-                                                </span>
-                                                {hasSubs && (
-                                                    <ChevronRight size={14} className={`transition-all duration-300 ${
-                                                        isActive ? 'text-[#2563eb] translate-x-0.5' : 'text-slate-400'
-                                                    }`} />
-                                                )}
-                                            </div>
-                                        </Link>
-                                    );
-                                })}
-                            </div>
-                        </div>
-
-                        {/* Right Panel — Subcategories flyout */}
-                        <div className="relative pointer-events-none">
-                            <AnimatePresence>
-                                {activeItem && activeItem.subcategories.length > 0 && (
-                                    <motion.div
-                                        initial={{ opacity: 0, x: -10 }}
-                                        animate={{ opacity: 1, x: 0, y: flyoutY }}
-                                        exit={{ opacity: 0, x: -10 }}
-                                        transition={{
-                                            opacity: { duration: 0.2 },
-                                            x: { duration: 0.2 },
-                                            y: { type: "spring", stiffness: 300, damping: 30 }
-                                        }}
-                                        className="w-72 ml-2 p-2 rounded-2xl border border-slate-200/90 shadow-[0_12px_32px_rgba(15,23,42,0.08)] h-fit backdrop-blur-2xl pointer-events-auto bg-white/95"
-                                    >
-                                        <div className="px-3 py-2 text-[10px] font-black uppercase tracking-[0.2em] text-slate-400">
-                                            {activeItem.name}
-                                        </div>
-                                        <div className="max-h-[60vh] overflow-y-auto custom-scrollbar">
-                                            {activeItem.subcategories.map((sub) => (
-                                                <Link
-                                                    key={sub.id}
-                                                    href={getPageDetailHref(sub.id)}
-                                                    className="group flex items-center gap-2 p-1.5 rounded-lg transition-all duration-200 text-slate-700 hover:text-[#2563eb] hover:bg-blue-50/70"
-                                                >
-                                                    <div className="w-5 h-5 rounded-md flex items-center justify-center shrink-0 bg-slate-100 text-slate-400 group-hover:text-[#2563eb]">
-                                                        <Circle size={5} fill="currentColor" />
-                                                    </div>
-                                                    <div className="flex-1 text-[11px] font-medium transition-colors">
-                                                        {sub.name}
-                                                    </div>
-                                                </Link>
-                                            ))}
-                                        </div>
-                                    </motion.div>
-                                )}
-                            </AnimatePresence>
-                        </div>
-                    </motion.div>
-                )}
-            </AnimatePresence>
-        </div>
-    );
-};
-
-interface NavItem {
-    name: string;
-    subcategories: { name: string; id: string }[];
-    icon: any;
-    categoryId: string;
-    directPageId?: string;
-}
+        <AnimatePresence>
+            {isOpen && (
+                <motion.div
+                    initial={{ opacity: 0, y: 8 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    exit={{ opacity: 0, y: 8 }}
+                    transition={{ duration: 0.2 }}
+                    className="absolute left-1/2 top-full z-50 mt-1 grid w-[540px] -translate-x-1/2 grid-cols-2 gap-1 rounded-2xl border border-slate-200/90 bg-white p-2 shadow-[0_12px_32px_rgba(15,23,42,0.1)]"
+                >
+                    {ERP_FEATURES.map((f) => (
+                        <Link
+                            key={f.slug}
+                            href={`/features/${f.slug}`}
+                            onClick={onClose}
+                            className="group flex items-center gap-3 rounded-xl p-2.5 transition-colors hover:bg-blue-50/80"
+                        >
+                            <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-slate-100 text-slate-500 group-hover:bg-[#2563eb] group-hover:text-white">
+                                <f.icon size={15} />
+                            </span>
+                            <span className="text-xs font-bold text-slate-800 group-hover:text-[#2563eb]">{f.name}</span>
+                        </Link>
+                    ))}
+                </motion.div>
+            )}
+        </AnimatePresence>
+    </div>
+);
 
 export default function Navbar() {
     const pathname = usePathname();
     const [scrolled, setScrolled] = useState(false);
     const [mobileOpen, setMobileOpen] = useState(false);
     const [openDropdown, setOpenDropdown] = useState<string | null>(null);
-    const [features, setFeatures] = useState<NavItem[]>([]);
-    const [solutions, setSolutions] = useState<NavItem[]>([]);
     const dropdownRef = useRef<HTMLDivElement>(null);
-    const [expandedCat, setExpandedCat] = useState<string | null>(null);
-    const [flyoutY, setFlyoutY] = useState(0);
-    const [mobileExpandedCat, setMobileExpandedCat] = useState<string | null>(null);
-    const [mobileSectionOpen, setMobileSectionOpen] = useState<string | null>(null);
+    const [mobileFeaturesOpen, setMobileFeaturesOpen] = useState(false);
 
     // Auth State
     const [businessUser, setBusinessUser] = useState<any>(null);
@@ -242,64 +119,6 @@ export default function Navbar() {
     }, []);
 
     useEffect(() => {
-        const fetchData = async () => {
-            try {
-                const [featRes, solRes, pageRes] = await Promise.all([
-                    fetch(`${API}/features`).then(r => r.json()),
-                    fetch(`${API}/solutions`).then(r => r.json()),
-                    fetch(`${API}/page-details`).then(r => r.json()),
-                ]);
-
-                const subcatMap: Record<string, { name: string, id: string }[]> = {};
-                const directCatMap: Record<string, string> = {};
-
-                if (pageRes.success && pageRes.data) {
-                    pageRes.data
-                        .filter((p: any) => p.isActive && p.category)
-                        .forEach((p: any) => {
-                            const catId = p.category._id;
-                            if (p.subcategory && p.subcategory.name && p.subcategory.name !== 'N/A') {
-                                if (!subcatMap[catId]) subcatMap[catId] = [];
-                                if (!subcatMap[catId].some(s => s.name === p.subcategory.name)) {
-                                    subcatMap[catId].push({ name: p.subcategory.name, id: p._id });
-                                }
-                            } else {
-                                directCatMap[catId] = p._id;
-                            }
-                        });
-                }
-
-                if (featRes.success && featRes.data?.length > 0) {
-                    setFeatures(featRes.data
-                        .filter((f: any) => f.isActive && f.category)
-                        .reverse()
-                        .map((f: any, i: number) => ({
-                            name: f.category.name,
-                            categoryId: f.category._id,
-                            subcategories: subcatMap[f.category._id] || [],
-                            directPageId: directCatMap[f.category._id],
-                            icon: FEATURE_ICONS[i % FEATURE_ICONS.length],
-                        }))
-                    );
-                }
-
-                if (solRes.success && solRes.data?.length > 0) {
-                    setSolutions(solRes.data
-                        .filter((s: any) => s.isActive && s.category)
-                        .map((s: any, i: number) => ({
-                            name: s.category.name,
-                            categoryId: s.category._id,
-                            subcategories: subcatMap[s.category._id] || [],
-                            directPageId: directCatMap[s.category._id],
-                            icon: SOLUTION_ICONS[i % SOLUTION_ICONS.length],
-                        }))
-                    );
-                }
-            } catch (err) {
-                // boundary
-            }
-        };
-
         const fetchUser = async () => {
             if (!localStorage.getItem('dbi_cached_user') && !localStorage.getItem('dbi_has_session')) {
                 setAuthLoading(false);
@@ -329,7 +148,6 @@ export default function Navbar() {
             }
         };
 
-        fetchData();
         fetchUser();
     }, [API]);
 
@@ -362,7 +180,7 @@ export default function Navbar() {
                     
                     {/* Brand Logo - 100% Seamlessly Blended (No Grey Box) */}
                     <div className="flex items-center">
-                        <Link href="/" className="flex items-center gap-3 min-w-0 flex-shrink-0 hover:opacity-90 transition-opacity whitespace-nowrap" aria-label="Digital Book of Logistics Home">
+                        <Link href="/" className="flex items-center gap-3 min-w-0 flex-shrink-0 hover:opacity-90 transition-opacity whitespace-nowrap" aria-label="Pincode Partner Home">
                             <BrandLogo />
                         </Link>
                     </div>
@@ -376,28 +194,10 @@ export default function Navbar() {
                             {navItems[0].name}
                         </Link>
 
-                        <NavDropdown
-                            title="Features"
-                            items={features}
+                        <FeaturesMenu
                             isOpen={openDropdown === "Features"}
-                            onMouseEnter={() => { setOpenDropdown("Features"); setExpandedCat(null); setFlyoutY(0); }}
-                            onMouseLeave={() => { setOpenDropdown(null); setExpandedCat(null); setFlyoutY(0); }}
-                            expandedCat={expandedCat}
-                            setExpandedCat={setExpandedCat}
-                            flyoutY={flyoutY}
-                            setFlyoutY={setFlyoutY}
-                        />
-
-                        <NavDropdown
-                            title="Solutions"
-                            items={solutions}
-                            isOpen={openDropdown === "Solutions"}
-                            onMouseEnter={() => { setOpenDropdown("Solutions"); setExpandedCat(null); setFlyoutY(0); }}
-                            onMouseLeave={() => { setOpenDropdown(null); setExpandedCat(null); setFlyoutY(0); }}
-                            expandedCat={expandedCat}
-                            setExpandedCat={setExpandedCat}
-                            flyoutY={flyoutY}
-                            setFlyoutY={setFlyoutY}
+                            onOpen={() => setOpenDropdown("Features")}
+                            onClose={() => setOpenDropdown(null)}
                         />
 
                         {navItems.slice(1).map((item) => (
@@ -545,109 +345,34 @@ export default function Navbar() {
                             className="xl:hidden border-t border-slate-200/80 px-4 pb-8 overflow-y-auto max-h-[85vh] bg-white/95 backdrop-blur-xl shadow-xl"
                         >
                             <div className="pt-4 grid gap-1">
-                                {[
-                                    { title: "Features", data: features },
-                                    { title: "Solutions", data: solutions }
-                                ].map((section) => {
-                                    const isSectionOpen = mobileSectionOpen === section.title;
-                                    return (
-                                        <div key={section.title} className="space-y-0">
-                                            <button
-                                                onClick={() => setMobileSectionOpen(isSectionOpen ? null : section.title)}
-                                                suppressHydrationWarning={true}
-                                                className={`w-full flex items-center justify-between py-2.5 px-2 text-[11px] font-black uppercase tracking-[0.2em] transition-colors ${
-                                                    isSectionOpen ? 'text-[#2563eb]' : 'text-slate-500'
-                                                }`}
+                                <button
+                                    onClick={() => setMobileFeaturesOpen((v) => !v)}
+                                    suppressHydrationWarning={true}
+                                    aria-expanded={mobileFeaturesOpen}
+                                    className={`flex w-full items-center justify-between px-2 py-2.5 text-[11px] font-black uppercase tracking-[0.2em] ${
+                                        mobileFeaturesOpen ? "text-[#2563eb]" : "text-slate-500"
+                                    }`}
+                                >
+                                    Features
+                                    <ChevronDown size={14} className={`transition-transform duration-300 ${mobileFeaturesOpen ? "rotate-180" : ""}`} />
+                                </button>
+                                {mobileFeaturesOpen && (
+                                    <div className="grid gap-1 pb-2">
+                                        {ERP_FEATURES.map((f) => (
+                                            <Link
+                                                key={f.slug}
+                                                href={`/features/${f.slug}`}
+                                                onClick={() => setMobileOpen(false)}
+                                                className="flex items-center gap-2.5 rounded-xl p-2 text-slate-700 hover:bg-slate-50"
                                             >
-                                                {section.title}
-                                                <ChevronDown size={14} className={`transition-transform duration-300 ${isSectionOpen ? 'rotate-180 text-blue-600' : ''}`} />
-                                            </button>
-
-                                            <AnimatePresence>
-                                                {isSectionOpen && (
-                                                    <motion.div
-                                                        initial={{ height: 0, opacity: 0 }}
-                                                        animate={{ height: 'auto', opacity: 1 }}
-                                                        exit={{ height: 0, opacity: 0 }}
-                                                        transition={{ duration: 0.25 }}
-                                                        className="overflow-hidden"
-                                                    >
-                                                        <div className="grid gap-1 pb-2">
-                                                            {section.data.map((item) => {
-                                                                const isExpanded = mobileExpandedCat === item.categoryId;
-                                                                const hasSubs = item.subcategories.length > 0;
-
-                                                                return (
-                                                                    <div key={item.name} className="overflow-hidden">
-                                                                        <Link
-                                                                            href={hasSubs ? '#' : (item.directPageId ? getPageDetailHref(item.directPageId) : '#')}
-                                                                            onClick={(e) => {
-                                                                                if (hasSubs) {
-                                                                                    e.preventDefault();
-                                                                                    setMobileExpandedCat(isExpanded ? null : item.categoryId);
-                                                                                } else if (!item.directPageId) {
-                                                                                    e.preventDefault();
-                                                                                } else {
-                                                                                    setMobileOpen(false);
-                                                                                }
-                                                                            }}
-                                                                            className={`w-full flex items-center justify-between p-2 rounded-xl transition-all ${
-                                                                                isExpanded ? 'bg-blue-50/80 text-[#2563eb]' : 'text-slate-700 hover:bg-slate-50'
-                                                                            }`}
-                                                                        >
-                                                                            <div className="flex items-center gap-2.5">
-                                                                                <div className={`w-7 h-7 rounded-lg flex items-center justify-center shrink-0 ${
-                                                                                    isExpanded ? 'bg-[#2563eb] text-white' : 'bg-slate-100 text-slate-500'
-                                                                                }`}>
-                                                                                    <item.icon size={14} />
-                                                                                </div>
-                                                                                <span className="text-sm font-bold tracking-tight">
-                                                                                    {item.name}
-                                                                                </span>
-                                                                            </div>
-                                                                            {hasSubs && (
-                                                                                <ChevronRight size={14} className={`transition-transform duration-300 ${isExpanded ? 'rotate-90 text-[#2563eb]' : 'text-slate-400'}`} />
-                                                                            )}
-                                                                        </Link>
-
-                                                                        <AnimatePresence>
-                                                                            {isExpanded && hasSubs && (
-                                                                                <motion.div
-                                                                                    initial={{ height: 0, opacity: 0 }}
-                                                                                    animate={{ height: 'auto', opacity: 1 }}
-                                                                                    exit={{ height: 0, opacity: 0 }}
-                                                                                    transition={{ duration: 0.2 }}
-                                                                                    className="overflow-hidden"
-                                                                                >
-                                                                                    <div className="mt-1 ml-5 pl-4 border-l border-slate-200 grid gap-1 py-1">
-                                                                                        {item.subcategories.map((sub) => (
-                                                                                            <Link
-                                                                                                key={sub.id}
-                                                                                                href={getPageDetailHref(sub.id)}
-                                                                                                onClick={() => {
-                                                                                                    setMobileOpen(false);
-                                                                                                    setMobileExpandedCat(null);
-                                                                                                }}
-                                                                                                className="flex items-center gap-2 p-2 rounded-lg text-slate-600 hover:text-[#2563eb] hover:bg-blue-50/50"
-                                                                                            >
-                                                                                                <Circle size={5} fill="currentColor" className="text-slate-400" />
-                                                                                                <span className="text-xs font-medium">{sub.name}</span>
-                                                                                            </Link>
-                                                                                        ))}
-                                                                                    </div>
-                                                                                </motion.div>
-                                                                            )}
-                                                                        </AnimatePresence>
-                                                                    </div>
-                                                                );
-                                                            })}
-                                                        </div>
-                                                    </motion.div>
-                                                )}
-                                            </AnimatePresence>
-                                        </div>
-                                    );
-                                })}
+                                                <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-slate-100 text-slate-500">
+                                                    <f.icon size={14} />
+                                                </span>
+                                                <span className="text-sm font-bold">{f.name}</span>
+                                            </Link>
+                                        ))}
+                                    </div>
+                                )}
 
                                 <div className="h-px bg-slate-200/80 my-2" />
 

@@ -136,7 +136,7 @@ export default function CommunityLoginClient() {
                             <Building2 className="w-7 h-7 stroke-[2.2]" />
                         </div>
                         <div className="inline-block px-3 py-1 rounded-full bg-white border border-slate-200 text-[#1d4ed8] text-[11px] font-bold uppercase tracking-wider mb-2 shadow-xs">
-                            DBI Commercial Portal
+                            Pincode Partner Commercial Portal
                         </div>
                         <h1 className="text-2xl sm:text-3xl font-black text-[#0d1d3a] tracking-tight font-display">
                             Business Login

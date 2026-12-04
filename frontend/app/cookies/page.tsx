@@ -6,7 +6,7 @@ import { SITE_URL } from "@/lib/schema";
 export const metadata: Metadata = {
     title: "Cookies Policy",
     description:
-        "Read Digital Book of India's Cookies Policy to understand how we use cookies, session tracking, and analytics to improve your browsing experience.",
+        "Read Pincode Partner's Cookies Policy to understand how we use cookies, session tracking, and analytics to improve your browsing experience.",
     alternates: { canonical: `${SITE_URL}/cookies` },
 };
 

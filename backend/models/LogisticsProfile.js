@@ -1,6 +1,6 @@
 const mongoose = require('mongoose');
 
-// One document per business. Built from the DBI Logistics Forms & Pricing
+// One document per business. Built from the Pincode Partner Logistics Forms & Pricing
 // Specification (Sections A-G). Phase 1 scope only: structured listing data —
 // no AI matching / RFQ fields here (those live on ShipmentRequest / ProviderMatch
 // / ProviderQuote models when Phase 2+ is built).

@@ -33,7 +33,7 @@ export default function SafetyClient() {
                             Trust & <span className="gradient-text italic pr-4">Safety</span>
                         </h1>
                         <p className="text-muted-foreground text-xl max-w-3xl mx-auto leading-relaxed">
-                            Your security is our priority. We've built a comprehensive safety framework to protect your data and ensure every transaction on DBI is authentic.
+                            Your security is our priority. We've built a comprehensive safety framework to protect your data and ensure every transaction on Pincode Partner is authentic.
                         </p>
                     </motion.div>
 
@@ -98,7 +98,7 @@ export default function SafetyClient() {
                                     <h4 className="text-white font-bold mb-2 flex items-center gap-2">
                                         <AlertTriangle size={18} className="text-amber-500" /> Fraud Prevention
                                     </h4>
-                                    <p className="text-xs text-white/50">Never share your password or OTP with anyone claiming to be from DBI Support.</p>
+                                    <p className="text-xs text-white/50">Never share your password or OTP with anyone claiming to be from Pincode Partner Support.</p>
                                 </div>
                                 <div className="p-6 rounded-2xl bg-black/20 border border-white/5">
                                     <h4 className="text-white font-bold mb-2 flex items-center gap-2">

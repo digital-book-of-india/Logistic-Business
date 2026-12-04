@@ -3,7 +3,7 @@ import LogisticsRegisterClient from "./LogisticsRegisterClient";
 
 export const metadata: Metadata = {
     title: "Logistics Partner Profile",
-    description: "Complete your Logistics Partner profile on Digital Book of India.",
+    description: "Complete your Logistics Partner profile on Pincode Partner.",
     robots: { index: false, follow: true },
 };
 

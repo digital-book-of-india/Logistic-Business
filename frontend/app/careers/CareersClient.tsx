@@ -94,14 +94,14 @@ export default function CareersClient() {
     const coreValues = [
         {
             title: "Digital First",
-            desc: "We are at the forefront of India's digital transformation, building solutions for the next billion users.",
+            desc: "We are bringing India's logistics online, one booking, vehicle and warehouse at a time.",
             icon: Zap,
             color: "text-amber-500",
             bg: "bg-amber-500/10"
         },
         {
             title: "Inclusive Growth",
-            desc: "Our mission is to bring every local vendor and small business into the global digital ecosystem.",
+            desc: "From a single-truck owner to a national carrier, every logistics business should be able to take part.",
             icon: Globe,
             color: "text-blue-500",
             bg: "bg-blue-500/10"
@@ -126,40 +126,30 @@ export default function CareersClient() {
         <div className="min-h-screen bg-white text-[#0d1d3a] selection:bg-[#2563eb]/20">
             <Navbar />
             
-            <main className="pt-32 pb-24">
+            <main className="pt-24 pb-20">
                 {/* Hero Section */}
-                <section className="container mx-auto px-4 max-w-6xl mb-24">
-                    <motion.div 
-                        initial={{ opacity: 0, y: 30 }}
-                        animate={{ opacity: 1, y: 0 }}
-                        transition={{ duration: 0.8 }}
-                        className="text-center relative"
-                    >
-                        <div className="absolute -top-12 left-1/2 -translate-x-1/2 w-48 h-48 bg-[#2563eb]/10 blur-[100px] -z-10" />
-                        
-                        <motion.div
-                            initial={{ scale: 0.9, opacity: 0 }}
-                            animate={{ scale: 1, opacity: 1 }}
-                            transition={{ delay: 0.2 }}
-                            className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#2563eb]/5 border border-[#2563eb]/20 text-[#2563eb] text-xs font-bold uppercase tracking-widest mb-8"
-                        >
-                            <Star size={14} className="fill-[#2563eb]" />
-                            Future-Ready Workforce
-                        </motion.div>
-                        
-                        <h1 className="text-4xl md:text-6xl font-extrabold uppercase tracking-tight mb-6 leading-[1.08] text-[#0d1d3a]">
-                            Shape the <span className="text-[#2563eb]">Digital</span> <br /> 
-                            Bharat <span className="text-[#0d1d3a]">Legacy</span>
-                        </h1>
-                        
-                        <p className="text-slate-600 text-lg md:text-xl max-w-3xl mx-auto leading-relaxed font-medium">
-                            We aren't just hiring employees; we are looking for architects of the new Indian digital economy. Join our mission to empower 1.4 billion dreams.
-                        </p>
-                    </motion.div>
+                <section className="mb-20 bg-gradient-to-b from-[#e8f1fb] to-white px-4 py-14 text-center sm:py-20">
+                    <p className="inline-flex items-center gap-2 rounded-full border border-blue-200 bg-white px-4 py-1.5 text-[11px] font-black uppercase tracking-widest text-[#2563eb]">
+                        <Rocket size={14} /> Careers in logistics technology
+                    </p>
+                    <h1 className="mx-auto mt-5 max-w-3xl text-4xl font-black leading-[1.1] tracking-tight text-[#0d1d3a] md:text-6xl">
+                        Help Move India&apos;s <span className="text-[#2563eb]">Freight Forward</span>
+                    </h1>
+                    <p className="mx-auto mt-5 max-w-2xl text-base font-medium leading-relaxed text-slate-600 md:text-lg">
+                        Build the network and ERP that transporters, warehouses, courier partners and shippers work on every day.
+                    </p>
+                    <a href="#apply" className="mt-8 inline-flex items-center gap-2 rounded-full bg-[#2563eb] px-8 py-3.5 text-sm font-black text-white shadow-lg shadow-blue-600/20 hover:bg-[#1d4ed8]">
+                        Submit your profile <ArrowRight size={16} />
+                    </a>
+                    <ul className="mx-auto mt-10 flex max-w-3xl flex-wrap justify-center gap-2">
+                        {["Technology & Product", "Sales & Growth", "Operations & Support", "Marketing & Creative"].map((team) => (
+                            <li key={team} className="rounded-full border border-slate-200 bg-white px-4 py-2 text-xs font-bold text-slate-700">{team}</li>
+                        ))}
+                    </ul>
                 </section>
 
                 {/* Content Section: Why Join Us */}
-                <section className="container mx-auto px-4 max-w-6xl mb-32">
+                <section className="container mx-auto px-4 max-w-6xl mb-20">
                     <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
                         <motion.div
                             initial={{ opacity: 0, x: -30 }}
@@ -167,10 +157,10 @@ export default function CareersClient() {
                             viewport={{ once: true }}
                         >
                             <h2 className="text-3xl md:text-4xl font-extrabold mb-8 uppercase tracking-tight">
-                                Why Build with <br /><span className="text-[#2563eb]">Digital Book of India</span>?
+                                Why Build with <br /><span className="text-[#2563eb]">Pincode Partner</span>?
                             </h2>
                             <p className="text-slate-500 text-lg mb-8 leading-relaxed">
-                                At DBI, we solve problems that matter. We are building the infrastructure that connects the smallest street vendor to the largest supply chains. 
+                                At Pincode Partner, we solve problems that matter. We are building the infrastructure that connects the local transporter to the largest supply chains. 
                                 <br /><br />
                                 Currently, we are in a rapid growth phase. While we don't have active openings listed right now, we are constantly expanding our teams in Technology, Operations, and Growth. 
                             </p>
@@ -218,12 +208,12 @@ export default function CareersClient() {
                     </div>
                 </section>
 
-                {/* Section: Life at DBI */}
-                <section className="container mx-auto px-4 max-w-6xl mb-32">
+                {/* Section: Life at Pincode Partner */}
+                <section className="container mx-auto px-4 max-w-6xl mb-20">
                     <div className="text-center mb-16">
-                        <h2 className="text-3xl md:text-4xl font-extrabold mb-6 uppercase tracking-tight">Life at <span className="text-[#2563eb]">DBI</span></h2>
+                        <h2 className="text-3xl md:text-4xl font-extrabold mb-6 uppercase tracking-tight">Life at <span className="text-[#2563eb]">Pincode Partner</span></h2>
                         <p className="text-slate-500 text-lg max-w-2xl mx-auto">
-                            Beyond code and spreadsheets, we are a family of dreamers building for India's heartbeat—its local businesses.
+                            Beyond code and spreadsheets, we are a family of dreamers building for the people who keep India's goods moving.
                         </p>
                     </div>
 
@@ -259,11 +249,11 @@ export default function CareersClient() {
                 </section>
 
                 {/* Section: Perks & Benefits */}
-                <section className="container mx-auto px-4 max-w-6xl mb-32 py-20 rounded-3xl bg-[#2563eb]/5 border border-[#2563eb]/10 relative overflow-hidden">
+                <section className="container mx-auto px-4 max-w-6xl mb-20 py-20 rounded-3xl bg-[#2563eb]/5 border border-[#2563eb]/10 relative overflow-hidden">
                     <div className="pointer-events-none absolute -top-24 -right-24 h-72 w-72 rounded-full bg-[#2563eb]/10 blur-3xl" />
                     
                     <div className="relative z-10 text-center mb-16">
-                        <h2 className="text-3xl font-extrabold mb-4 uppercase tracking-tight">Perks of being a <span className="text-[#2563eb]">DBI-ian</span></h2>
+                        <h2 className="text-3xl font-extrabold mb-4 uppercase tracking-tight">Perks of being at <span className="text-[#2563eb]">Pincode Partner</span></h2>
                     </div>
 
                     <div className="flex flex-wrap justify-center gap-8 px-8">
@@ -288,7 +278,7 @@ export default function CareersClient() {
                 </section>
 
                 {/* Section: Recruitment Process */}
-                <section className="container mx-auto px-4 max-w-5xl mb-32 text-center">
+                <section className="container mx-auto px-4 max-w-5xl mb-20 text-center">
                     <h2 className="text-3xl font-extrabold mb-16 uppercase tracking-tight">How we <span className="text-[#2563eb]">Hire</span></h2>
                     <div className="grid grid-cols-1 md:grid-cols-5 gap-4">
                         {[
@@ -296,7 +286,7 @@ export default function CareersClient() {
                             { step: "02", title: "Review", desc: "Our team reviews your experience & skills." },
                             { step: "03", title: "Chat", desc: "A brief cultural & introductory call." },
                             { step: "04", title: "Deep Dive", desc: "Technical or role-specific assessment." },
-                            { step: "05", title: "Onboard", desc: "Welcome to the Digital Book of India!" }
+                            { step: "05", title: "Onboard", desc: "Welcome to the Pincode Partner!" }
                         ].map((item, i) => (
                             <div key={i} className="relative group">
                                 <div className="text-6xl font-black opacity-10 mb-4 group-hover:opacity-20 transition-opacity italic">{item.step}</div>
@@ -311,7 +301,7 @@ export default function CareersClient() {
                         ))}
                     </div>
                 </section>
-                <section className="container mx-auto px-4 max-w-4xl">
+                <section id="apply" className="container mx-auto scroll-mt-28 px-4 max-w-4xl">
                     <motion.div
                         initial={{ opacity: 0, scale: 0.95 }}
                         whileInView={{ opacity: 1, scale: 1 }}
@@ -324,7 +314,7 @@ export default function CareersClient() {
                             <h2 className="text-3xl md:text-4xl font-extrabold mb-4 uppercase tracking-tight">Submit Your Profile</h2>
                             <p className="text-slate-500">
                                 We are opening new positions very soon. Leave your details below and be the first one to know when we launch our next recruitment drive. For direct queries, reach our HR team at{" "}
-                                <ObfuscatedEmail user="hr" domain="digitalbookofindia.com" className="text-[#2563eb] underline" />.
+                                <ObfuscatedEmail user="hr" domain="pincodepartner.com" className="text-[#2563eb] underline" />.
                             </p>
                         </div>
 
@@ -451,7 +441,7 @@ export default function CareersClient() {
                                 </div>
 
                                 <div className="space-y-2">
-                                    <label className="text-xs font-black uppercase tracking-widest text-slate-500 ml-1">Tell us why you want to join DBI</label>
+                                    <label className="text-xs font-black uppercase tracking-widest text-slate-500 ml-1">Tell us why you want to join Pincode Partner</label>
                                     <textarea 
                                         required
                                         value={formData.story}

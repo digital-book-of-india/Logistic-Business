@@ -51,7 +51,7 @@ export default function NotFound() {
                 </div>
 
                 <p className="text-[10px] uppercase tracking-widest font-black text-muted-foreground opacity-30">
-                    Digital Book of India / Navigation Shield
+                    Pincode Partner / Navigation Shield
                 </p>
             </div>
         </div>

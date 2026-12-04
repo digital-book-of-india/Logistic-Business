@@ -7,7 +7,7 @@ import { Users, Target, Globe, Zap, TrendingUp, ShieldCheck, Star, Handshake } f
 export const metadata = {
     title: "Community City Head Program",
     description: "Lead your entire city. Become a City Head to influence metropolitan-scale commercial policies and growth.",
-    alternates: { canonical: "https://digitalbookofindia.com/community-city-head" },
+    alternates: { canonical: "https://pincodepartner.com/community-city-head" },
 };
 
 const details = {
@@ -24,7 +24,7 @@ const details = {
     ],
     commercialBenefits: [
         { title: "City Logistics Network", desc: "Exclusive access to city-wide delivery fleets and smart storage hubs.", icon: "Zap" },
-        { title: "High-Traffic Exposure", desc: "Priority placement on city-wide DBI billboards and digital campaigns.", icon: "TrendingUp" },
+        { title: "High-Traffic Exposure", desc: "Priority placement on city-wide Pincode Partner billboards and digital campaigns.", icon: "TrendingUp" },
         { title: "City Council Access", desc: "Direct representation in metropolitan business development councils.", icon: "ShieldCheck" }
     ],
     roles: [

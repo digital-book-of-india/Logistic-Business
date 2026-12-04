@@ -2,7 +2,7 @@ import { Building2, MapPin, Clock, ShieldCheck, Image as ImageIcon, Users, FileT
 
 export const TRANSLATIONS = {
     en: {
-        registrationTitle: "DBI Business Registration",
+        registrationTitle: "Pincode Partner Business Registration",
         joinNetwork: "Join the trusted network of businesses",
         rejectionReason: "Rejection Reason",
         correctFields: "Please correct the highlighted fields and resubmit.",
@@ -112,7 +112,7 @@ export const TRANSLATIONS = {
             aadhaarUploadError: "Please upload your Aadhaar card copy",
             agreementError: "You must agree to join Bulk Buying and receive Fraud Alerts to proceed with registration.",
             successTitle: "Registration Received",
-            successMessage: "Welcome to the DBI Community! Your membership application has been successfully submitted.",
+            successMessage: "Welcome to the Pincode Partner Community! Your membership application has been successfully submitted.",
             notificationNote: "Please Note: Your business listing will be visible to the public only after successful admin approval.",
             approvalWindow: "Approval Window",
             approvalText: "Our team manually verifies all documents. This typically takes 3 to 4 days.",
@@ -124,7 +124,7 @@ export const TRANSLATIONS = {
         }
     },
     hi: {
-        registrationTitle: "DBI समुदाय पंजीकरण",
+        registrationTitle: "Pincode Partner समुदाय पंजीकरण",
         joinNetwork: "व्यवसायों के विश्वसनीय नेटवर्क में शामिल हों",
         rejectionReason: "अस्वीकृति का कारण",
         correctFields: "कृपया हाइलाइट किए गए फ़ील्ड को ठीक करें और पुनः सबमिट करें।",
@@ -235,7 +235,7 @@ export const TRANSLATIONS = {
             aadhaarUploadError: "कृपया अपने आधार कार्ड की प्रति अपलोड करें",
             agreementError: "पंजीकरण के साथ आगे बढ़ने के लिए आपको थोक खरीदारी में शामिल होने और धोखाधड़ी अलर्ट प्राप्त करने के लिए सहमत होना होगा।",
             successTitle: "पंजीकरण प्राप्त हुआ",
-            successMessage: "DBI समुदाय में आपका स्वागत है! आपकी सदस्यता का आवेदन सफलतापूर्वक सबमिट कर दिया गया है।",
+            successMessage: "Pincode Partner समुदाय में आपका स्वागत है! आपकी सदस्यता का आवेदन सफलतापूर्वक सबमिट कर दिया गया है।",
             notificationNote: "कृपया ध्यान दें: आपकी व्यावसायिक सूची सफल एडमिन अनुमोदन के बाद ही जनता को दिखाई देगी।",
             approvalWindow: "अनुमोदन विंडो",
             approvalText: "हमारी टीम मैन्युअल रूप से सभी दस्तावेजों की पुष्टि करती है। इसमें आमतौर पर 3 से 4 दिन लगते हैं।",

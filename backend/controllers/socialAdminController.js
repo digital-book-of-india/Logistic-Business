@@ -153,10 +153,10 @@ exports.getConversationMessages = async (req, res) => {
 
 exports.createSocialPost = async (req, res) => {
     try {
-        let adminUser = await SocialUser.findOne({ name: 'Digital Book of India (Admin)' });
+        let adminUser = await SocialUser.findOne({ name: 'Pincode Partner (Admin)' });
         if (!adminUser) {
             adminUser = await SocialUser.create({
-                name: 'Digital Book of India (Admin)',
+                name: 'Pincode Partner (Admin)',
                 phone: '0000000000',
                 isVerified: true
             });

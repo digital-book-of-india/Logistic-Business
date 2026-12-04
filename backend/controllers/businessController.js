@@ -471,11 +471,11 @@ exports.registerBusiness = async (req, res, next) => {
                 <div style="font-family:Arial,sans-serif;max-width:600px;margin:auto;padding:0;border:1px solid #e5e7eb;border-radius:12px;overflow:hidden;">
                     <div style="background:#1d4ed8;padding:32px 24px;text-align:center;">
                         <h1 style="color:#ffffff;margin:0;font-size:20px;text-transform:uppercase;letter-spacing:2px;">Payment Successful</h1>
-                        <p style="color:rgba(255,255,255,0.6);margin:8px 0 0;font-size:13px;">Welcome to the DBI Community</p>
+                        <p style="color:rgba(255,255,255,0.6);margin:8px 0 0;font-size:13px;">Welcome to the Pincode Partner Community</p>
                     </div>
                     <div style="padding:28px 32px;">
                         <p style="font-size:15px;color:#374151;">Dear <strong>${business.businessName}</strong>,</p>
-                        <p style="color:#6b7280;line-height:1.6;">Thank you for registering with the <strong>Digital Book of India</strong> community. We have successfully received your payment of <strong>Rs. ${Number(business.amountPaid).toLocaleString('en-IN', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</strong>.</p>
+                        <p style="color:#6b7280;line-height:1.6;">Thank you for registering with the <strong>Pincode Partner</strong> community. We have successfully received your payment of <strong>Rs. ${Number(business.amountPaid).toLocaleString('en-IN', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</strong>.</p>
 
                         <div style="background:#f9fafb;border:1px solid #e5e7eb;border-radius:8px;padding:16px;margin:20px 0;">
                             <h3 style="margin:0 0 12px;color:#374151;font-size:14px;text-transform:uppercase;letter-spacing:1px;">Transaction Details</h3>
@@ -498,7 +498,7 @@ exports.registerBusiness = async (req, res, next) => {
                             : '<p style="color:#6b7280;line-height:1.6;margin-top:0;">Our team will verify your uploaded documents. This typically takes <strong>3 to 4 days</strong>. Once approved, your listing will go live.</p>'}
 
                         <div style="text-align:center;margin:28px 0;">
-                            <a href="${process.env.FRONTEND_URL || 'https://digitalbookofindia.com'}/login?type=business"
+                            <a href="${process.env.FRONTEND_URL || 'https://pincodepartner.com'}/login?type=business"
                                style="background:#1d4ed8;color:#fff;padding:14px 28px;text-decoration:none;border-radius:8px;font-weight:700;font-size:14px;letter-spacing:0.5px;">
                                 ${business.kycStatus === 'pending' ? 'Complete Your KYC' : 'Login to Your Account'}
                             </a>
@@ -510,7 +510,7 @@ exports.registerBusiness = async (req, res, next) => {
                     </div>
                     <div style="background:#f1f5f9;padding:16px;text-align:center;">
                         <p style="color:#64748b;font-size:11px;margin:0;">
-                            DIGITAL BOOK OF INDIA PRIVATE LIMITED &nbsp;•&nbsp; digitalbookofindia.com
+                            DIGITAL BOOK OF INDIA PRIVATE LIMITED &nbsp;•&nbsp; pincodepartner.com
                         </p>
                     </div>
                 </div>
@@ -519,8 +519,8 @@ exports.registerBusiness = async (req, res, next) => {
             const emailOptions = {
                 email: business.officialEmailAddress,
                 subject: business.kycStatus === 'pending'
-                    ? `Payment received — please complete your KYC (${invoiceNo || 'DBI'})`
-                    : `Welcome to DBI — Registration Successful (${invoiceNo || 'DBI'})`,
+                    ? `Payment received — please complete your KYC (${invoiceNo || 'Pincode Partner'})`
+                    : `Welcome to Pincode Partner — Registration Successful (${invoiceNo || 'Pincode Partner'})`,
                 html: successHtml,
                 attachments: []
             };
@@ -660,7 +660,7 @@ exports.sendDigitalCard = async (req, res) => {
             <div style="font-family:Arial,sans-serif;max-width:600px;margin:auto;padding:0;border:1px solid #e5e7eb;border-radius:12px;overflow:hidden;">
                 <div style="background:#1d4ed8;padding:28px 24px;text-align:center;">
                     <h1 style="color:#ffffff;margin:0;font-size:20px;text-transform:uppercase;letter-spacing:2px;">Your Digital Visiting Card</h1>
-                    <p style="color:rgba(255,255,255,0.6);margin:8px 0 0;font-size:13px;">Digital Book of India — Verified Business</p>
+                    <p style="color:rgba(255,255,255,0.6);margin:8px 0 0;font-size:13px;">Pincode Partner — Verified Business</p>
                 </div>
                 <div style="padding:28px 32px;text-align:center;">
                     <p style="font-size:15px;color:#374151;">Dear <strong>${business.businessName}</strong>,</p>
@@ -671,7 +671,7 @@ exports.sendDigitalCard = async (req, res) => {
                     </p>
                 </div>
                 <div style="background:#f1f5f9;padding:16px;text-align:center;">
-                    <p style="color:#64748b;font-size:11px;margin:0;">DIGITAL BOOK OF INDIA PRIVATE LIMITED &nbsp;•&nbsp; digitalbookofindia.com</p>
+                    <p style="color:#64748b;font-size:11px;margin:0;">DIGITAL BOOK OF INDIA PRIVATE LIMITED &nbsp;•&nbsp; pincodepartner.com</p>
                 </div>
             </div>
         `;
@@ -893,13 +893,13 @@ exports.sendOTP = async (req, res, next) => {
             });
         }
 
-        const message = `Your DBI Community verification code is: ${otp}. It will expire in 10 minutes.`;
+        const message = `Your Pincode Partner Community verification code is: ${otp}. It will expire in 10 minutes.`;
         const html = getOTPTemplate(otp);
 
         // Send email
         await sendEmail({
             email,
-            subject: 'Email Verification Code - DBI Community',
+            subject: 'Email Verification Code - Pincode Partner Community',
             message: message,
             html
         });
@@ -1153,7 +1153,7 @@ exports.searchBusinesses = async (req, res, next) => {
             }
         }
 
-        // Smart search (same idea as the DBI bot): filler words in English/Hinglish are ignored,
+        // Smart search (same idea as the Pincode Partner bot): filler words in English/Hinglish are ignored,
         // synonyms and Hindi words are understood, keywords are searched, spelling mistakes are fixed.
         const parsed = q ? parseQuery(q) : [];
         const useCache = !req.user && !searchCache.tooBig;
@@ -1492,11 +1492,11 @@ exports.updateBusinessStatus = async (req, res, next) => {
                     <div style="font-family:Arial,sans-serif;max-width:600px;margin:auto;padding:0;border:1px solid #e5e7eb;border-radius:12px;overflow:hidden;">
                         <div style="background:#1d4ed8;padding:32px 24px;text-align:center;">
                             <h1 style="color:#ffffff;margin:0;font-size:20px;text-transform:uppercase;letter-spacing:2px;">Verification Successful</h1>
-                            <p style="color:rgba(255,255,255,0.6);margin:8px 0 0;font-size:13px;">Digital Book of India — Verified Business</p>
+                            <p style="color:rgba(255,255,255,0.6);margin:8px 0 0;font-size:13px;">Pincode Partner — Verified Business</p>
                         </div>
                         <div style="padding:28px 32px;">
                             <p style="font-size:15px;color:#374151;">Congratulations <strong>${business.businessName}</strong>!</p>
-                            <p style="color:#6b7280;line-height:1.6;">Your business has been verified and successfully listed on <strong>Digital Book of India</strong>. We are pleased to issue your <strong>Verified Digital Certificate</strong>.</p>
+                            <p style="color:#6b7280;line-height:1.6;">Your business has been verified and successfully listed on <strong>Pincode Partner</strong>. We are pleased to issue your <strong>Verified Digital Certificate</strong>.</p>
                             
                             <div style="background:#f9fafb;border:1px solid #e5e7eb;border-radius:8px;padding:16px;margin:20px 0;text-align:center;">
                                 <p style="margin:0 0 8px 0;font-weight:700;color:#111827;">Your Certificate ID: ${business.certificateId}</p>
@@ -1506,7 +1506,7 @@ exports.updateBusinessStatus = async (req, res, next) => {
                             <p style="color:#6b7280;line-height:1.6;">You can find your certificate attached to this email. You can also verify your status by scanning the QR code on the certificate or using the link below:</p>
 
                             <div style="text-align:center;margin:28px 0;">
-                                <a href="https://digitalbookofindia.com/verify/${business.certificateId}" 
+                                <a href="https://pincodepartner.com/verify/${business.certificateId}" 
                                    style="background:#1d4ed8;color:#fff;padding:14px 28px;text-decoration:none;border-radius:8px;font-weight:700;font-size:14px;letter-spacing:0.5px;">
                                     View Verification Page
                                 </a>
@@ -1518,7 +1518,7 @@ exports.updateBusinessStatus = async (req, res, next) => {
                         </div>
                         <div style="background:#f1f5f9;padding:16px;text-align:center;">
                             <p style="color:#64748b;font-size:11px;margin:0;">
-                                DIGITAL BOOK OF INDIA PRIVATE LIMITED &nbsp;•&nbsp; digitalbookofindia.com
+                                DIGITAL BOOK OF INDIA PRIVATE LIMITED &nbsp;•&nbsp; pincodepartner.com
                             </p>
                         </div>
                     </div>
@@ -1540,7 +1540,7 @@ exports.updateBusinessStatus = async (req, res, next) => {
                 try {
                     await sendEmail({
                         email: business.officialEmailAddress,
-                        subject: 'Your Digital Book of India Verification Certificate',
+                        subject: 'Your Pincode Partner Verification Certificate',
                         html: certHtml,
                         attachments: attachments
                     });
@@ -1563,7 +1563,7 @@ exports.updateBusinessStatus = async (req, res, next) => {
                 const rejectionHtml = getRejectionTemplate(business.businessName, business.rejectionReason);
                 await sendEmail({
                     email: business.officialEmailAddress,
-                    subject: 'Action Required: Your Application Status - DBI Community',
+                    subject: 'Action Required: Your Application Status - Pincode Partner Community',
                     message: `Your application has been rejected. Reason: ${business.rejectionReason}`,
                     html: rejectionHtml
                 });
@@ -1815,7 +1815,7 @@ exports.completeKyc = async (req, res, next) => {
                 <div style="font-family:Arial,sans-serif;max-width:600px;margin:auto;padding:0;border:1px solid #e5e7eb;border-radius:12px;overflow:hidden;">
                     <div style="background:#1d4ed8;padding:32px 24px;text-align:center;">
                         <h1 style="color:#ffffff;margin:0;font-size:20px;text-transform:uppercase;letter-spacing:2px;">KYC Completed</h1>
-                        <p style="color:rgba(255,255,255,0.6);margin:8px 0 0;font-size:13px;">Digital Book of India</p>
+                        <p style="color:rgba(255,255,255,0.6);margin:8px 0 0;font-size:13px;">Pincode Partner</p>
                     </div>
                     <div style="padding:28px 32px;">
                         <p style="font-size:15px;color:#374151;">Dear <strong>${business.businessName}</strong>,</p>
@@ -1826,7 +1826,7 @@ exports.completeKyc = async (req, res, next) => {
                         </p>
                     </div>
                     <div style="background:#f1f5f9;padding:16px;text-align:center;">
-                        <p style="color:#64748b;font-size:11px;margin:0;">DIGITAL BOOK OF INDIA PRIVATE LIMITED &nbsp;•&nbsp; digitalbookofindia.com</p>
+                        <p style="color:#64748b;font-size:11px;margin:0;">DIGITAL BOOK OF INDIA PRIVATE LIMITED &nbsp;•&nbsp; pincodepartner.com</p>
                     </div>
                 </div>`,
                 attachments: []
@@ -1964,7 +1964,7 @@ exports.generate2FA = async (req, res, next) => {
         if (!business) return res.status(404).json({ success: false, error: 'Business not found' });
 
         const secret = speakeasy.generateSecret({
-            name: `Digital Book Of India (${business.officialEmailAddress})`
+            name: `Pincode Partner (${business.officialEmailAddress})`
         });
 
         const qrCodeUrl = await qrcode.toDataURL(secret.otpauth_url);
@@ -2147,7 +2147,7 @@ exports.forgotPassword = async (req, res, next) => {
 
             await sendEmail({
                 email,
-                subject: 'Password Reset OTP - DBI Community',
+                subject: 'Password Reset OTP - Pincode Partner Community',
                 html
             });
         } catch (mailErr) {
@@ -2202,7 +2202,7 @@ exports.resetPassword = async (req, res, next) => {
 
             await sendEmail({
                 email,
-                subject: 'Password Reset Successful - DBI',
+                subject: 'Password Reset Successful - Pincode Partner',
                 html
             });
         } catch (mailErr) {
@@ -2260,7 +2260,7 @@ exports.regenerateCertificate = async (req, res, next) => {
             <div style="font-family:Arial,sans-serif;max-width:600px;margin:auto;padding:0;border:1px solid #e5e7eb;border-radius:12px;overflow:hidden;">
                 <div style="background:#1d4ed8;padding:32px 24px;text-align:center;">
                     <h1 style="color:#ffffff;margin:0;font-size:20px;text-transform:uppercase;letter-spacing:2px;">Digital Certificate</h1>
-                    <p style="color:rgba(255,255,255,0.6);margin:8px 0 0;font-size:13px;">Digital Book of India — Verified Business</p>
+                    <p style="color:rgba(255,255,255,0.6);margin:8px 0 0;font-size:13px;">Pincode Partner — Verified Business</p>
                 </div>
                 <div style="padding:28px 32px;">
                     <p style="font-size:15px;color:#374151;">Hello <strong>${business.businessName}</strong>,</p>
@@ -2272,7 +2272,7 @@ exports.regenerateCertificate = async (req, res, next) => {
                     </div>
 
                     <div style="text-align:center;margin:28px 0;">
-                        <a href="https://digitalbookofindia.com/verify/${business.certificateId}" 
+                        <a href="https://pincodepartner.com/verify/${business.certificateId}" 
                            style="background:#1d4ed8;color:#fff;padding:14px 28px;text-decoration:none;border-radius:8px;font-weight:700;font-size:14px;letter-spacing:0.5px;">
                             View Verification Page
                         </a>
@@ -2280,7 +2280,7 @@ exports.regenerateCertificate = async (req, res, next) => {
                 </div>
                 <div style="background:#f1f5f9;padding:16px;text-align:center;">
                     <p style="color:#64748b;font-size:11px;margin:0;">
-                        DIGITAL BOOK OF INDIA PRIVATE LIMITED &nbsp;•&nbsp; digitalbookofindia.com
+                        DIGITAL BOOK OF INDIA PRIVATE LIMITED &nbsp;•&nbsp; pincodepartner.com
                     </p>
                 </div>
             </div>
@@ -2288,7 +2288,7 @@ exports.regenerateCertificate = async (req, res, next) => {
 
         await sendEmail({
             email: business.officialEmailAddress,
-            subject: 'Regenerated: Your Digital Book of India Verification Certificate',
+            subject: 'Regenerated: Your Pincode Partner Verification Certificate',
             html: certHtml,
             attachments: [
                 {

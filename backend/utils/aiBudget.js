@@ -1,5 +1,5 @@
 // Protects the paid AI: a limit on how many AI answers one visitor can trigger, and an optional daily cap for the whole site.
-// Only messages that really go to the AI are counted. Bank answers, saved answers, business-search intros and "not about DBI"
+// Only messages that really go to the AI are counted. Bank answers, saved answers, business-search intros and "not about Pincode Partner"
 // replies are free and never counted. Kept in memory (no Redis needed); with several server instances each has its own count.
 //
 // .env (all optional):
@@ -41,7 +41,7 @@ exports.takeAiBudget = (req, now = Date.now()) => {
         dayCount = 0;
     }
     if (dailyLimit > 0 && dayCount >= dailyLimit) {
-        return { ok: false, message: "DBI Bot has answered a lot of questions today and needs a short break. Please try again tomorrow, or browse DBI directly." };
+        return { ok: false, message: "Pincode Partner Bot has answered a lot of questions today and needs a short break. Please try again tomorrow, or browse Pincode Partner directly." };
     }
 
     const ip = ipOf(req);

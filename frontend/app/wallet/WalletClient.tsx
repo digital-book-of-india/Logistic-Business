@@ -119,7 +119,7 @@ export default function WalletClient() {
                 key: orderData.keyId,
                 amount: orderData.amount * 100,
                 currency: "INR",
-                name: "DBI Digital Wallet",
+                name: "Pincode Partner Digital Wallet",
                 description: `Add money to your wallet`,
                 image: "/assets/DLOGO.webp",
                 order_id: orderData.orderId,
@@ -430,7 +430,7 @@ export default function WalletClient() {
                     <div className="space-y-2 text-center sm:text-left">
                         <h4 className="text-[10px] font-black uppercase tracking-[0.3em] text-indigo-400">Security Commitment</h4>
                         <p className="text-[10px] font-medium leading-relaxed uppercase tracking-tight opacity-50 max-w-2xl italic">
-                            Your DBI Digital Wallet is protected by military-grade encryption. Every transaction is monitored for security. Once a PIN is set, it cannot be recovered without identity verification. Use your wallet for swift, secure multi-restaurant ordering.
+                            Your Pincode Partner Digital Wallet is protected by military-grade encryption. Every transaction is monitored for security. Once a PIN is set, it cannot be recovered without identity verification. Use your wallet for swift, secure multi-restaurant ordering.
                         </p>
                     </div>
                 </motion.div>
@@ -490,7 +490,7 @@ export default function WalletClient() {
                                 <div className="bg-amber-50 border border-amber-200 p-3.5 rounded-2xl flex items-start gap-3">
                                     <AlertCircle className="text-amber-600 shrink-0 mt-0.5" size={16} />
                                     <p className="text-xs font-medium text-amber-800 leading-relaxed">
-                                        Choose a PIN you&apos;ll remember. This will be required for every wallet payment you make on DBI.
+                                        Choose a PIN you&apos;ll remember. This will be required for every wallet payment you make on Pincode Partner.
                                     </p>
                                 </div>
                                 <button

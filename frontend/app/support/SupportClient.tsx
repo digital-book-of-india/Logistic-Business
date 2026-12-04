@@ -42,16 +42,16 @@ export default function SupportClient() {
 
     const faqs = [
         {
-            q: "What is Digital Book of India (DBI)?",
-            a: "Digital Book of India is a comprehensive digital directory and mapping platform designed to empower local Indian businesses by providing them with a verified online identity and global visibility."
+            q: "What is Pincode Partner (Pincode Partner)?",
+            a: "Pincode Partner is a comprehensive digital directory and mapping platform designed to empower local Indian businesses by providing them with a verified online identity and global visibility."
         },
         {
-            q: "How can I register my business on DBI?",
+            q: "How can I register my business on Pincode Partner?",
             a: "You can register by clicking the 'Business Portal' button on the navbar, filling in your business details, and completing the physical and digital verification process."
         },
         {
             q: "Is verification mandatory for all listings?",
-            a: "Yes, to maintain trust and accuracy, every business listed on DBI undergoes a rigorous verification process to ensure authenticity."
+            a: "Yes, to maintain trust and accuracy, every business listed on Pincode Partner undergoes a rigorous verification process to ensure authenticity."
         },
         {
             q: "How long does the verification process take?",
@@ -63,18 +63,18 @@ export default function SupportClient() {
         },
         {
             q: "Can I list my business if I don't have a physical store?",
-            a: "DBI is primarily focused on physical discovery. However, service-based professionals can list their operating areas to be discoverable by local customers."
+            a: "Pincode Partner is primarily focused on physical discovery. However, service-based professionals can list their operating areas to be discoverable by local customers."
         },
         {
             q: "How do I update my business hours or location?",
             a: "You can update your details anytime through your Business Dashboard. Changes will be reflected once they are briefly reviewed by our moderation team."
         },
         {
-            q: "What are the benefits of joining the DBI Community?",
+            q: "What are the benefits of joining the Pincode Partner Community?",
             a: "Members get access to networking forums, early-bird ad credits, participation in national sales, and priority support for business expansion."
         },
         {
-            q: "How does DBI help in local discovery?",
+            q: "How does Pincode Partner help in local discovery?",
             a: "Our proximity-based search engine ensures that your business appears to customers who are physically near your location or searching for services in your specific area."
         },
         {
@@ -286,7 +286,7 @@ export default function SupportClient() {
 
                                     <p className="text-slate-600 text-xs sm:text-sm leading-relaxed mb-6 font-medium">
                                         Encountered an issue with your account or listing? Describe it below or reach out to{" "}
-                                        <ObfuscatedEmail user="support" domain="digitalbookofindia.com" className="text-[#2563eb] font-bold underline" />.
+                                        <ObfuscatedEmail user="support" domain="pincodepartner.com" className="text-[#2563eb] font-bold underline" />.
                                     </p>
 
                                     <form onSubmit={handleSubmit} className="space-y-4">

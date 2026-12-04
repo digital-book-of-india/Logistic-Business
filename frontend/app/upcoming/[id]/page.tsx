@@ -49,7 +49,7 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
         return {
             title: "Upcoming Feature Details",
             description:
-                "Preview an upcoming Digital Book of India feature and register early interest in this soon-to-launch category.",
+                "Preview an upcoming Pincode Partner feature and register early interest in this soon-to-launch category.",
             alternates: { canonical: url },
         robots: { index: true, follow: true },
         };
@@ -58,7 +58,7 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
     const title = detail.title || "Upcoming Feature Details";
     const rawDescription = detail.description
         ? stripHtml(detail.description)
-        : `Preview the upcoming "${title}" category on Digital Book of India and register early interest before launch.`;
+        : `Preview the upcoming "${title}" category on Pincode Partner and register early interest before launch.`;
     const description = rawDescription.length > 160 ? `${rawDescription.slice(0, 157)}...` : rawDescription;
 
     return {

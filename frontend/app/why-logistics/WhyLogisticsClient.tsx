@@ -18,6 +18,9 @@ import {
     ArrowRight,
 } from "lucide-react";
 import Link from "next/link";
+import ErpFeatures from "@/components/ErpFeatures";
+import { Faqs, IconCards, LEAD, Section, SectionTitle, Steps } from "@/components/Sections";
+import { Boxes, Clock, Eye, Handshake, IndianRupee, Package, Search, Smartphone } from "lucide-react";
 import { motion, useReducedMotion } from "framer-motion";
 
 const features = [
@@ -117,7 +120,7 @@ export default function WhyLogisticsClient() {
                                 initial={prefersReducedMotion ? false : { opacity: 0, y: 10 }}
                                 animate={{ opacity: 1, y: 0 }}
                                 transition={{ delay: 0.08 }}
-                                className="text-3xl sm:text-5xl font-display font-bold text-gray-900 leading-tight"
+                                className="text-3xl sm:text-5xl font-display font-black tracking-tight text-[#0d1d3a] leading-tight"
                             >
                                 The Power of a{" "}
                                 <span className="text-blue-600">Verified Logistics Network</span>
@@ -126,9 +129,9 @@ export default function WhyLogisticsClient() {
                                 initial={prefersReducedMotion ? false : { opacity: 0 }}
                                 animate={{ opacity: 1 }}
                                 transition={{ delay: 0.16 }}
-                                className="text-gray-500 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed"
+                                className={`mx-auto max-w-2xl ${LEAD}`}
                             >
-                                Moving freight across India shouldn&apos;t rely on guesswork. Digital Book of Logistics connects businesses with verified fleet operators, courier networks, and warehousing partners — with transparent capabilities, lane coverage, and direct quotes.
+                                Moving freight across India shouldn&apos;t rely on guesswork. Pincode Partner connects businesses with verified fleet operators, courier networks, and warehousing partners — with transparent capabilities, lane coverage, and direct quotes.
                             </motion.p>
                         </div>
 
@@ -154,7 +157,7 @@ export default function WhyLogisticsClient() {
                                     <h3 className="text-base font-bold text-gray-900 leading-snug group-hover:text-blue-700 transition-colors">
                                         {f.title}
                                     </h3>
-                                    <p className="text-sm text-gray-500 leading-relaxed">{f.body}</p>
+                                    <p className="text-sm font-medium leading-relaxed text-[#33456b]">{f.body}</p>
                                 </motion.div>
                             ))}
                         </div>
@@ -211,7 +214,7 @@ export default function WhyLogisticsClient() {
                                         <th className="text-left px-4 sm:px-6 py-3 sm:py-4 text-white font-semibold text-xs sm:text-sm w-1/3">
                                             <span className="flex items-center gap-2">
                                                 <Check size={16} className="shrink-0" />
-                                                Digital Book of Logistics
+                                                Pincode Partner
                                             </span>
                                         </th>
                                     </tr>
@@ -247,6 +250,48 @@ export default function WhyLogisticsClient() {
                         </div>
                     </div>
                 </motion.div>
+
+                <Section white>
+                    <SectionTitle eyebrow="The problem" title="What Slows" accent="Freight Down" text="Many delays and disputes start with missing information. These are the gaps a verified network and one ERP are meant to close." />
+                    <IconCards cards={[
+                        { icon: Search, title: "Hard to find capacity", text: "Teams call broker after broker to find a vehicle or storage on a lane." },
+                        { icon: Eye, title: "No visibility", text: "Nobody can say where the shipment is without making more calls." },
+                        { icon: IndianRupee, title: "Unclear charges", text: "Extra costs appear later because terms were never written down." },
+                        { icon: Clock, title: "Slow paperwork", text: "Proof of delivery and invoices take days to reach the right desk." },
+                    ]} />
+                </Section>
+
+                <Section>
+                    <SectionTitle eyebrow="Who benefits" title="Built Around" accent="Your Role" />
+                    <IconCards cards={[
+                        { icon: Package, title: "Shippers", text: "Find partners by pincode, compare capability and ask for quotes directly." },
+                        { icon: Handshake, title: "Transporters", text: "Be discovered on your lanes and manage trips, drivers and expenses in the ERP." },
+                        { icon: Boxes, title: "Warehouses", text: "Show your space and services, and control stock with inventory tools." },
+                        { icon: Smartphone, title: "Delivery teams", text: "Run sheets, location sharing and proof of delivery from a phone." },
+                    ]} />
+                </Section>
+
+                <Section white>
+                    <SectionTitle eyebrow="How it works" title="From Search to" accent="Delivery" />
+                    <Steps steps={[
+                        { title: "Discover", text: "Search the network for your lane and need." },
+                        { title: "Agree", text: "Speak directly and confirm rate and terms." },
+                        { title: "Operate", text: "Book, manifest and dispatch with records." },
+                        { title: "Close", text: "Proof of delivery, invoice and settlement." },
+                    ]} />
+                </Section>
+
+                <ErpFeatures />
+
+                <Section>
+                    <SectionTitle eyebrow="Questions" title="Why Logistics" accent="FAQ" />
+                    <Faqs faqs={[
+                        { q: "How is this different from a general directory?", a: "It is focused on logistics, so search, categories and details are about lanes, vehicles, storage and delivery." },
+                        { q: "What does a listing cost?", a: "See the Listing Plans page for current plans and terms." },
+                        { q: "Should I still check a partner myself?", a: "Yes. Confirm documents, insurance and terms for your shipment before handing over goods." },
+                        { q: "Can I use the ERP?", a: "Contact us for an ERP demo and we will go through your requirement." },
+                    ]} />
+                </Section>
             </main>
 
             <Footer />

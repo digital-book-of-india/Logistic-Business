@@ -38,7 +38,7 @@ const StepPaymentSuccess: React.FC<StepPaymentSuccessProps> = ({
     if (invoiceUrl) {
       const link = document.createElement('a');
       link.href = invoiceUrl;
-      link.download = `DBI-Invoice-${invoiceNo || 'Receipt'}.pdf`;
+      link.download = `PincodePartner-Invoice-${invoiceNo || 'Receipt'}.pdf`;
       document.body.appendChild(link);
       link.click();
       document.body.removeChild(link);
@@ -156,8 +156,8 @@ const StepPaymentSuccess: React.FC<StepPaymentSuccessProps> = ({
           </div>
           <p className="text-sm text-slate-700 font-medium leading-relaxed mb-4">
             {isHi
-              ? "अपनी सेवाएं, फ्लीट/वाहन क्षमता, कवरेज रूट, वेयरहाउस और दरें जोड़ें ताकि ग्राहक DBI पर आपसे सीधे शिपमेंट के लिए कोटेशन मांग सकें।"
-              : "Add your services, fleet / vehicle capacity, coverage routes, warehouse details and pricing so customers can discover you and request shipment quotations on DBI."}
+              ? "अपनी सेवाएं, फ्लीट/वाहन क्षमता, कवरेज रूट, वेयरहाउस और दरें जोड़ें ताकि ग्राहक Pincode Partner पर आपसे सीधे शिपमेंट के लिए कोटेशन मांग सकें।"
+              : "Add your services, fleet / vehicle capacity, coverage routes, warehouse details and pricing so customers can discover you and request shipment quotations on Pincode Partner."}
           </p>
           <div className="flex flex-col sm:flex-row gap-3">
             <button

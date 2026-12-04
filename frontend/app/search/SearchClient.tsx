@@ -3476,7 +3476,7 @@ function SearchResults() {
                     </div>
                   </div>
 
-                  {/* No Digital Book of India match: a Mappls place may still be what they are looking for */}
+                  {/* No Pincode Partner match: a Mappls place may still be what they are looking for */}
                   {initialQuery && <MapplsPlaces query={initialQuery} near={mapplsNear} className="w-full mt-8" />}
 
                   {/* Not filtered by the failed search, so there is always something to browse */}
@@ -3677,7 +3677,7 @@ function SearchResults() {
                       </div>
                     )}
 
-                    {/* Places from Mappls' own database (not Digital Book of India listings) */}
+                    {/* Places from Mappls' own database (not Pincode Partner listings) */}
                     {initialQuery && (
                       <MapplsPlaces
                         query={initialQuery}

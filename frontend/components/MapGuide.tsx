@@ -92,9 +92,9 @@ export default function MapGuide() {
                         {/* Soft blue aura behind screenshot */}
                         <div className="absolute inset-0 rounded-3xl bg-blue-400/20 blur-[50px] -z-0 pointer-events-none" />
 
-                        <div className="relative w-full max-w-[620px] aspect-[1516/1038] rounded-2xl sm:rounded-3xl overflow-hidden shadow-[0_20px_45px_-10px_rgba(30,58,138,0.2)] border border-slate-200/90 bg-white">
+                        <div className="relative w-full max-w-[620px] aspect-[1521/1034] rounded-2xl sm:rounded-3xl overflow-hidden shadow-[0_20px_45px_-10px_rgba(30,58,138,0.2)] border border-slate-200/90 bg-white">
                             <Image
-                                src="/assets/map-guide-search.webp"
+                                src="/assets/map-guide-pincode.webp"
                                 alt="Explore India's Logistics Map Interactive Experience"
                                 fill
                                 priority

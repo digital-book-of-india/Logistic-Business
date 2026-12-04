@@ -195,7 +195,7 @@ export default function CertificateVerificationClient() {
                                 <div className="absolute -inset-4 bg-blue-200/50 rounded-full blur-2xl group-hover:bg-blue-300/50 transition-all"></div>
                                 <Image
                                     src="/premium_verified_badge.webp"
-                                    alt="DBI Verified"
+                                    alt="Pincode Partner Verified"
                                     width={160}
                                     height={160}
                                     className="w-36 h-36 relative z-10 drop-shadow-xl"
@@ -205,9 +205,9 @@ export default function CertificateVerificationClient() {
                                 />
                             </div>
                             <div className="max-w-md">
-                                <h3 className="text-2xl font-black text-[#0d1d3a] mb-2">Digital Book of India Trust Seal</h3>
+                                <h3 className="text-2xl font-black text-[#0d1d3a] mb-2">Pincode Partner Trust Seal</h3>
                                 <p className="text-slate-600 text-sm leading-relaxed font-medium">
-                                    This business has been reviewed and approved. It is a recognized member of the Digital Book of India community.
+                                    This business has been reviewed and approved. It is a recognized member of the Pincode Partner community.
                                 </p>
                             </div>
                         </div>

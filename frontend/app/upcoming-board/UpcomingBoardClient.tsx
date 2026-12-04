@@ -202,7 +202,7 @@ export default function UpcomingBoardClient() {
                             transition={{ delay: 0.1 }}
                             className="text-sm sm:text-base lg:text-[17px] text-slate-600 max-w-2xl mx-auto leading-[1.8] font-medium"
                         >
-                            Explore cutting-edge tools, intelligent trade automation, and commerce solutions arriving soon to Digital Book of India.
+                            Explore cutting-edge tools, intelligent trade automation, and commerce solutions arriving soon to Pincode Partner.
                         </motion.p>
                     </div>
 

@@ -213,7 +213,7 @@ export default function ReviewOrdersClient() {
                 key: process.env.NEXT_PUBLIC_RAZORPAY_KEY_ID,
                 amount: orderData.amount * 100,
                 currency: "INR",
-                name: "DBI Quick Recharge",
+                name: "Pincode Partner Quick Recharge",
                 description: `Top up for your order bundle`,
                 image: "/assets/DLOGO.webp",
                 order_id: orderData.orderId,
@@ -412,7 +412,7 @@ export default function ReviewOrdersClient() {
                     </div>
                     <div className="relative z-10 flex justify-between items-center">
                         <div className="space-y-1">
-                            <p className="text-[10px] font-black uppercase tracking-[0.2em] text-indigo-400">DBI Digital Wallet</p>
+                            <p className="text-[10px] font-black uppercase tracking-[0.2em] text-indigo-400">Pincode Partner Digital Wallet</p>
                             <p className="text-3xl font-black tracking-tight italic">₹{wallet?.balance?.toFixed(2) || '0.00'}</p>
                         </div>
                         <div className="text-right">

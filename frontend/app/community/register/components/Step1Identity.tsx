@@ -10,18 +10,6 @@ import { Textarea } from "@/components/ui/textarea";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { RegistrationFormData, Language } from "./types";
 
-// This site only onboards logistics & transportation businesses, so the
-// category picker below only ever suggests logistics subcategories.
-const POPULAR_CATEGORIES: string[] = [
-    "Packers & Movers", "Truck Transportation", "Full Truck Load (FTL)", "LTL",
-    "Supply Chain Management", "Multimodal Logistics", "Road Cargo Transportation",
-    "Freight Forwarding", "International Shipping", "Cold Storage", "Warehouse & Storage",
-    "Mini Truck Rental", "Industrial Goods Transportation", "Courier & Parcel",
-    "Express Delivery", "Air Cargo", "Customs Clearance", "Railway Freight",
-    "Container Transportation", "Last-Mile Delivery", "E-commerce Logistics",
-    "Loading & Unloading", "Fleet Management",
-];
-
 interface IdentityStepProps {
     formData: RegistrationFormData;
     setFormData: React.Dispatch<React.SetStateAction<RegistrationFormData>>;
@@ -40,7 +28,6 @@ interface IdentityStepProps {
     showCatSuggestions: boolean;
     setShowCatSuggestions: (val: boolean) => void;
     isCatLoading: boolean;
-    googleCategories: any[];
     mainCategories: any[];
     catSuggestionRef: React.RefObject<HTMLDivElement>;
     areaInput: string;
@@ -66,7 +53,7 @@ const IdentityStep: React.FC<IdentityStepProps> = ({
     handleInputChange, handleKeyUp, handleBlur, toggleVoiceInput,
     isListening, listeningField, catSearchTerm, setCatSearchTerm,
     showCatSuggestions, setShowCatSuggestions, isCatLoading,
-    googleCategories, mainCategories, catSuggestionRef,
+    mainCategories, catSuggestionRef,
     areaInput, setAreaInput, addServiceArea, removeServiceArea,
     addServiceLocation, removeServiceLocation, updateServiceLocation,
     keywordInput, setKeywordInput, keywordSuggestions,
@@ -417,104 +404,12 @@ const IdentityStep: React.FC<IdentityStepProps> = ({
                 {/* Business Category */}
                 <div className="grid gap-2 pt-8 border-t border-slate-200">
                     <Label className="text-slate-500">{t('labels.businessCategory')} <span className="text-red-500">*</span></Label>
-                    <div className="relative" ref={catSuggestionRef}>
-                        {!formData.isCustomCategory ? (
-                            <div className="relative group/mic">
-                                <Input value={catSearchTerm} onChange={(e) => { setCatSearchTerm(e.target.value); setShowCatSuggestions(true); setFormData(prev => ({ ...prev, businessCategory: e.target.value })); }} onKeyUp={handleKeyUp} onBlur={handleBlur} name="catSearchTerm" onFocus={() => setShowCatSuggestions(true)} placeholder={t('placeholders.categorySearch')} className="bg-white border-slate-200 text-slate-900 shadow-sm focus-visible:ring-blue-600/50 pr-20 h-12" />
-                                <div className="absolute inset-y-0 right-0 flex items-center pr-3 gap-2">
-                                    <button type="button" onClick={() => toggleVoiceInput('catSearchTerm')} className={`transition-colors ${isListening && listeningField === 'catSearchTerm' ? 'text-blue-600 animate-pulse' : 'text-slate-500 hover:text-blue-600'}`}>
-                                        <Mic className="w-4 h-4" />
-                                    </button>
-                                    <div className="w-[1px] h-4 bg-slate-100" />
-                                    {isCatLoading ? <Loader2 className="w-4 h-4 animate-spin text-blue-600" /> : <Search className="w-4 h-4 text-slate-600" />}
-                                </div>
-                            </div>
-                        ) : (
-                            <div className="flex flex-col gap-3">
-                                {formData.customCategoryName && (
-                                    <div className="flex items-center gap-2 bg-blue-600/20 border border-blue-600/30 px-3 py-2 rounded-lg w-fit animate-in fade-in zoom-in duration-300">
-                                        <CheckCircle2 className="w-4 h-4 text-blue-600" />
-                                        <span className="text-slate-900 font-bold text-sm">{formData.customCategoryName}</span>
-                                        <button type="button" onClick={() => setFormData(prev => ({ ...prev, customCategoryName: "" }))} className="hover:text-red-400 transition-colors ml-1">
-                                            <X className="w-3 h-3" />
-                                        </button>
-                                    </div>
-                                )}
-                                <div className="flex items-center gap-3">
-                                    <div className="relative flex-1 group/mic">
-                                        <Input name="customCategoryName" value={formData.customCategoryName} onChange={handleInputChange} placeholder={language === 'hi' ? "अपनी श्रेणी का नाम यहाँ लिखें..." : "Type your category name here..."} className="bg-blue-600/5 border-blue-600/30 text-white focus-visible:ring-blue-600/50 pr-10 h-14 font-bold text-lg" autoFocus />
-                                        <button type="button" onClick={() => toggleVoiceInput('customCategoryName')} className={`absolute right-3 top-1/2 -translate-y-1/2 transition-colors ${isListening && listeningField === 'customCategoryName' ? 'text-blue-600 animate-pulse' : 'text-slate-500 hover:text-blue-600'}`}>
-                                            <Mic size={18} />
-                                        </button>
-                                    </div>
-                                    <Button type="button" variant="outline" onClick={() => { setFormData(prev => ({ ...prev, isCustomCategory: false, customCategoryName: "" })); setCatSearchTerm(""); }} className="h-14 border-slate-200 hover:bg-slate-50 text-slate-600">
-                                        {language === 'hi' ? "वापस खोजें" : "Back to Search"}
-                                    </Button>
-                                </div>
-                                <p className="text-[10px] text-blue-600/70 font-black uppercase tracking-widest bg-blue-600/10 px-3 py-1.5 rounded-lg border border-blue-600/20 w-fit">
-                                    {language === 'hi' ? "सूचना: यह श्रेणी एडमिन द्वारा सत्यापित की जाएगी" : "Note: This category will be verified by admin"}
-                                </p>
-                            </div>
-                        )}
-                        {fieldErrors.businessCategory && !formData.isCustomCategory && <p className="text-red-400 text-xs mt-1 ml-1 font-medium">{fieldErrors.businessCategory}</p>}
-                        
-                        <AnimatePresence>
-                            {showCatSuggestions && (catSearchTerm.length > 0 || mainCategories.length > 0) && (
-                                <motion.div initial={{ opacity: 0, y: -10 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -10 }} className="absolute z-[100] w-full mt-2 bg-white border border-slate-200 rounded-xl shadow-2xl backdrop-blur-xl max-h-[400px] overflow-y-auto scrollbar-hide overflow-x-hidden">
-                                    {(() => {
-                                        const term = catSearchTerm.trim().toLowerCase();
-                                        const popular = POPULAR_CATEGORIES.filter((c) => !term || c.toLowerCase().includes(term)).slice(0, term ? 8 : 14);
-                                        if (popular.length === 0) return null;
-                                        return (
-                                            <div className="p-2 border-b border-slate-100 bg-amber-50/40">
-                                                <div className="px-3 py-1 text-[10px] font-black uppercase tracking-widest text-amber-600">POPULAR CATEGORIES</div>
-                                                <div className="flex flex-wrap gap-2 px-3 py-2">
-                                                    {popular.map((name) => (
-                                                        <button
-                                                            key={name}
-                                                            type="button"
-                                                            onClick={() => { setFormData(prev => ({ ...prev, isCustomCategory: false, businessCategory: name, subcategory: [] })); setCatSearchTerm(name); setShowCatSuggestions(false); }}
-                                                            className="px-3 py-1.5 rounded-full bg-white border border-slate-200 text-[12.5px] font-bold text-slate-700 shadow-sm hover:bg-blue-600 hover:text-white hover:border-blue-600 transition-colors"
-                                                        >
-                                                            {name}
-                                                        </button>
-                                                    ))}
-                                                </div>
-                                            </div>
-                                        );
-                                    })()}
-                                    {googleCategories.length > 0 && (
-                                        <div className="p-2 border-b border-white/5">
-                                            <div className="px-3 py-1 text-[10px] font-black uppercase tracking-widest text-blue-600">GOOGLE CATEGORIES</div>
-                                            {googleCategories.map((cat) => (
-                                                <div key={cat._id} onClick={() => { setFormData(prev => ({ ...prev, isCustomCategory: false, businessCategory: cat.name, subcategory: [] })); setCatSearchTerm(cat.name); setShowCatSuggestions(false); }} className="px-4 py-3 hover:bg-slate-50 transition-colors cursor-pointer flex items-center gap-3 rounded-lg">
-                                                    <Plus className="w-4 h-4 text-blue-600" />
-                                                    <span className="text-slate-900 font-medium">{tc(cat.name)}</span>
-                                                </div>
-                                            ))}
-                                        </div>
-                                    )}
-                                    <div className="p-2">
-                                        <div className="px-3 py-1 text-[10px] font-black uppercase tracking-widest text-blue-600">MAIN CATEGORIES</div>
-                                        {mainCategories.filter(c => c.name.toLowerCase().includes(catSearchTerm.toLowerCase())).slice(0, 15).map((cat) => (
-                                            <div key={cat._id} onClick={() => { setFormData(prev => ({ ...prev, isCustomCategory: false, businessCategory: cat.name, subcategory: [] })); setCatSearchTerm(cat.name); setShowCatSuggestions(false); }} className="px-4 py-3 hover:bg-slate-50 transition-colors cursor-pointer flex items-center gap-3 rounded-lg">
-                                                <Plus className="w-4 h-4 text-blue-600" />
-                                                <span className="text-slate-900 font-medium">{tc(cat.name)}</span>
-                                            </div>
-                                        ))}
-                                    </div>
-                                    {catSearchTerm.trim() && (
-                                        <div onClick={() => { setFormData(prev => ({ ...prev, isCustomCategory: true, customCategoryName: catSearchTerm })); setShowCatSuggestions(false); }} className="p-4 border-t border-white/5 hover:bg-slate-50 cursor-pointer flex items-center gap-3 transition-colors bg-blue-600/10">
-                                            <Plus className="w-4 h-4 text-blue-600" />
-                                            <span className="text-slate-900 text-sm">Add "{catSearchTerm}" as Custom Category</span>
-                                        </div>
-                                    )}
-                                </motion.div>
-                            )}
-                        </AnimatePresence>
+                    {/* This is a logistics-only network: the category is fixed and cannot be changed */}
+                    <div className="flex h-12 items-center gap-2.5 rounded-md border border-blue-200 bg-blue-50 px-3 shadow-sm">
+                        <CheckCircle2 className="w-4 h-4 text-blue-600" />
+                        <span className="text-sm font-bold text-slate-900">{tc(formData.businessCategory)}</span>
                     </div>
-
-
+                    {fieldErrors.businessCategory && <p className="text-red-400 text-xs mt-1 ml-1 font-medium">{fieldErrors.businessCategory}</p>}
                 </div>
 
                 {/* Business Description */}

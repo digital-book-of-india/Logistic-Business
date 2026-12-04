@@ -33,12 +33,12 @@ export async function generateMetadata(): Promise<Metadata> {
         title: `Explore ${label} Business Categories in India`,
         description:
             // Not a raw A-Z list of category names: that read as auto-generated in search snippets.
-            `Browse ${label} business categories on Digital Book of India: hotels, restaurants, hospitals, shops, services and more. ` +
+            `Browse ${label} business categories on Pincode Partner: hotels, restaurants, hospitals, shops, services and more. ` +
             `Find local businesses across Bharat by category, city or pin code.`,
         keywords: [
             "business categories India",
             "local business directory categories",
-            "Digital Book of India categories",
+            "Pincode Partner categories",
             ...names.slice(0, 60),
         ],
         alternates: { canonical: `${SITE_URL}/explore-categories` },

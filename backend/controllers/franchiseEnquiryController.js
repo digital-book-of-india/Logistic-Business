@@ -13,12 +13,12 @@ const esc = (v) => String(v).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&
 
 const buildConfirmationHtml = (doc) => `
 <div style="font-family:Arial,sans-serif;max-width:560px;margin:auto;border:1px solid #e2e8f0;border-radius:12px;overflow:hidden">
-  <div style="background:#0066FF;color:#fff;padding:20px 24px"><h2 style="margin:0">Digital Book of India Franchise</h2></div>
+  <div style="background:#0066FF;color:#fff;padding:20px 24px"><h2 style="margin:0">Pincode Partner Franchise</h2></div>
   <div style="padding:24px;color:#334155;font-size:15px;line-height:1.6">
     <p>Hi ${esc(doc.name)},</p>
-    <p>Thank you for your interest in the <b>${esc(doc.plan || 'DBI Franchise')}</b>. We have received your details for pincode <b>${esc(doc.pincode)}</b> (${esc(doc.city)}, ${esc(doc.state)}).</p>
+    <p>Thank you for your interest in the <b>${esc(doc.plan || 'Pincode Partner Franchise')}</b>. We have received your details for pincode <b>${esc(doc.pincode)}</b> (${esc(doc.city)}, ${esc(doc.state)}).</p>
     <p>Our franchise team will call you shortly to discuss the next steps. If you have a question in the meantime, call or WhatsApp us on <b>+91 98180 73779</b>.</p>
-    <p style="margin-top:24px">Regards,<br/>Team Digital Book of India</p>
+    <p style="margin-top:24px">Regards,<br/>Team Pincode Partner</p>
   </div>
 </div>`;
 
@@ -94,7 +94,7 @@ exports.submitEnquiry = async (req, res) => {
     // Confirmation email to the applicant (non-blocking)
     sendEmail({
       email: doc.email,
-      subject: 'We received your franchise enquiry - Digital Book of India',
+      subject: 'We received your franchise enquiry - Pincode Partner',
       html: buildConfirmationHtml(doc)
     }).catch((e) => console.error('[FRANCHISE ENQUIRY] Confirmation email failed:', e.message));
 

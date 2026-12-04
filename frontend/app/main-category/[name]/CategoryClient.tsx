@@ -79,7 +79,7 @@ function CategorySubcategories({ initialSubcategories }: { initialSubcategories?
                             </h1>
                             <div className="h-1 w-24 bg-primary mx-auto rounded-full mb-6 shadow-[0_0_15px_rgba(0,157,255,0.5)]" />
                             <p className="text-muted-foreground text-sm md:text-lg max-w-2xl mx-auto font-medium">
-                                Select a specialty under <span className="text-primary font-bold">{categoryName}</span> to find verified businesses near you. Every specialty below narrows your search to a specific type of {categoryName.toLowerCase()} business, each with GST-verified listing details and, where completed, DBI&apos;s identity verification.
+                                Select a specialty under <span className="text-primary font-bold">{categoryName}</span> to find verified businesses near you. Every specialty below narrows your search to a specific type of {categoryName.toLowerCase()} business, each with GST-verified listing details and, where completed, Pincode Partner&apos;s identity verification.
                             </p>
                         </motion.div>
                     </div>

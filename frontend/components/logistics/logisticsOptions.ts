@@ -1,4 +1,4 @@
-// Option lists taken verbatim from the DBI Logistics Forms & Pricing Specification
+// Option lists taken verbatim from the Pincode Partner Logistics Forms & Pricing Specification
 // (Sections A-G). Kept as plain data so the form stays easy to keep in sync with
 // the spec, and so the public listing card can render the same labels back.
 

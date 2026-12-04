@@ -8,10 +8,6 @@ import {
   ROUTE_SEARCH_INTENT,
   WHERE_AM_I,
   GPS_HELP,
-  PRICE_INTENT,
-  PRICE_REPLY,
-  detectProducts,
-  type AskAction,
   extractRouteKeyword,
   extractDestination,
   askMapRouteSearch,
@@ -34,7 +30,7 @@ const thinkFor = async (startedAt: number) => {
     if (wait > 0) await new Promise((r) => setTimeout(r, wait));
 };
 
-// All "Ask DBI" behaviour in one place: text questions, near-me / route / location, image scan and voice.
+// All "Ask Pincode Partner" behaviour in one place: text questions, near-me / route / location, image scan and voice.
 export function useAskDbi() {
   const router = useRouter();
   const [messages, setMessages] = useState<AskMessage[]>([]);
@@ -63,19 +59,6 @@ export function useAskDbi() {
       if (echo) add({ role: "user", content: trimmed, timestamp: Date.now() });
 
       try {
-        // Price questions about CounterGuard / WatchGuard: never quote a price, offer the enquiry form instead.
-        // The product can come from this message or from the last few messages ("what is the price?").
-        const recent = messagesRef.current.slice(-4).map((m) => m.content).join(" \n ");
-        const mentioned = detectProducts(trimmed);
-        const context = mentioned.length ? mentioned : detectProducts(recent);
-        if (PRICE_INTENT.test(trimmed) && context.length) {
-          await thinkFor(askedAt);
-          say(PRICE_REPLY, {
-            actions: [{ kind: "enquiry", product: context.length > 1 ? "both" : context[0] }],
-          });
-          return;
-        }
-
         // "Is there a Chinese restaurant on my route?" -> search along the route drawn on the map
         if (ROUTE_SEARCH_INTENT.test(trimmed)) {
           const keyword = extractRouteKeyword(trimmed);
@@ -151,22 +134,15 @@ export function useAskDbi() {
           });
           const data = await res.json();
           if (data.success && data.reply) {
-            const products = detectProducts(trimmed + " \n " + (data.reply.content || ""));
-            const actions: AskAction[] = products.length
-              ? [
-                  { kind: "enquiry", product: products.length > 1 ? "both" : products[0] },
-                ]
-              : [];
-            // the PDF presentations are not offered in the chat; only the pricing / enquiry form button stays
             await thinkFor(askedAt);
-            add(actions.length ? { ...data.reply, actions } : data.reply);
+            add(data.reply);
           }
           else say(data.message || "Sorry, I couldn't generate a reply. Please try again.");
         } catch (err: any) {
           say(
             err?.name === "AbortError"
               ? "That's taking longer than expected. Please try asking again."
-              : "Failed to connect to DBI. Please check your connection and try again."
+              : "Failed to connect to Pincode Partner. Please check your connection and try again."
           );
         } finally {
           clearTimeout(timeoutId);
@@ -178,7 +154,7 @@ export function useAskDbi() {
     [loading, add, say, router]
   );
 
-  // ── Image scan: photo -> matching DBI listings ──
+  // ── Image scan: photo -> matching Pincode Partner listings ──
   const scanImage = useCallback(
     async (file: File) => {
       if (loading) return;

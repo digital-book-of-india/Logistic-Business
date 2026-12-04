@@ -18,7 +18,7 @@ import {
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 
-// Only things that are true: 4000+ is the size of DBI's business category list; no listing counts on purpose.
+// Only things that are true: 4000+ is the size of Pincode Partner's business category list; no listing counts on purpose.
 const COMMUNITY_STATS = [
     { label: "Business Categories", value: "4000+", icon: Sparkles, iconStyle: "text-[#2563eb] bg-blue-50 border-blue-200/80", hoverBorder: "hover:border-blue-400", hoverShadow: "hover:shadow-[0_16px_36px_rgba(37,99,235,0.14)]", glow: "bg-blue-100/40" },
     { label: "Business Listings", value: "Verified", icon: ShieldCheck, iconStyle: "text-indigo-600 bg-indigo-50 border-indigo-200/80", hoverBorder: "hover:border-indigo-400", hoverShadow: "hover:shadow-[0_16px_36px_rgba(79,70,229,0.14)]", glow: "bg-indigo-100/40" },
@@ -101,7 +101,7 @@ export default function CommunityClient() {
                                     Trust &amp; Safety <span className="font-serif italic font-normal text-[#2563eb]">First</span>
                                 </h3>
                                 <p className="text-slate-600 text-sm sm:text-[15px] leading-[1.8] font-medium mb-8">
-                                    Every member of the DBI community is verified through a rigorous multi-step compliance check. We ensure that all business interactions are safe, reliable, and legally sound.
+                                    Every member of the Pincode Partner community is verified through a rigorous multi-step compliance check. We ensure that all business interactions are safe, reliable, and legally sound.
                                 </p>
                             </div>
                             <Button variant="link" className="p-0 text-[#2563eb] font-black uppercase tracking-widest text-xs gap-2 group/btn hover:no-underline w-fit" asChild>
@@ -129,7 +129,7 @@ export default function CommunityClient() {
                                     Collaborative <span className="font-serif italic font-normal text-amber-600">Growth</span>
                                 </h3>
                                 <p className="text-slate-600 text-sm sm:text-[15px] leading-[1.8] font-medium mb-8">
-                                    Join localized merchant hubs, leverage collective bulk-buying agreements, and receive real-time fraud advisories. DBI helps local enterprises compete on a national stage.
+                                    Join localized merchant hubs, leverage collective bulk-buying agreements, and receive real-time fraud advisories. Pincode Partner helps local enterprises compete on a national stage.
                                 </p>
                             </div>
                             <Button variant="link" className="p-0 text-amber-600 font-black uppercase tracking-widest text-xs gap-2 group/btn hover:no-underline w-fit" asChild>

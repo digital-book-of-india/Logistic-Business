@@ -5,8 +5,8 @@ import AreaHeadProposal from "@/components/AreaHeadProposal";
 
 export const metadata = {
     title: "Community Area Head Program",
-    description: "Join the DBI Leadership Layer. Become an Area Head for your specific category and region, building a powerful business lobby.",
-    alternates: { canonical: "https://digitalbookofindia.com/community-area-head" },
+    description: "Join the Pincode Partner Leadership Layer. Become an Area Head for your specific category and region, building a powerful business lobby.",
+    alternates: { canonical: "https://pincodepartner.com/community-area-head" },
 };
 
 export default function CommunityAreaHeadPage() {

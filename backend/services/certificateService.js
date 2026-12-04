@@ -73,7 +73,7 @@ async function generateCertificate({
                 // Fallback elegant background
                 doc.rect(0, 0, W, H).fill('#ffffff');
                 doc.rect(10, 10, W-20, H-20).lineWidth(3).stroke('#0F2A44');
-                doc.fontSize(25).fillColor('#0F2A44').text('DIGITAL BOOK OF INDIA', 0, 50, { align: 'center' });
+                doc.fontSize(25).fillColor('#0F2A44').text('PINCODE PARTNER', 0, 50, { align: 'center' });
             }
 
             // 2. Business Name (Center)
@@ -89,16 +89,16 @@ async function generateCertificate({
             // 3. QR Code Placement (measured against the dashed 'QR VERIFICATION AREA' box
             // in the template: box spans x 616-702, y 363-457 in PDF points, so an 85pt QR
             // centers at x=616, y=368)
-            const verifyUrl = `https://www.digitalbookofindia.com/verify/${certificateId}`;
+            const verifyUrl = `https://www.pincodepartner.com/verify/${certificateId}`;
             const qrBuffer = await generateQRCodeBuffer(verifyUrl);
             if (qrBuffer) {
                 doc.image(qrBuffer, 616, 368, { width: 85 });
             } else {
                 // Fallback: Add verification URL as text if QR generation fails
-                doc.fontSize(8).fillColor('#666666').text(`Verify at: digitalbookofindia.com/verify/${certificateId}`, 610, 400, { width: 115, align: 'center' });
+                doc.fontSize(8).fillColor('#666666').text(`Verify at: pincodepartner.com/verify/${certificateId}`, 610, 400, { width: 115, align: 'center' });
             }
 
-            // 4. Bottom Data (ID, Verified Since, DBI ID)
+            // 4. Bottom Data (ID, Verified Since, Pincode Partner ID)
             // Setting a clean Bold font for the meta data
             doc.font('Helvetica-Bold').fontSize(10).fillColor('#0F2A44');
 
@@ -111,7 +111,7 @@ async function generateCertificate({
             const verifiedDateStr = formatDate(verificationDate);
             const validTillStr = formatDate(validTill);
 
-            // Format DBI ID to look professional if it's a long MongoID
+            // Format Pincode Partner ID to look professional if it's a long MongoID
             const formattedDbiId = (dbiBusinessId && dbiBusinessId.length > 20) 
                 ? `DBI-BUS-${dbiBusinessId.slice(-8).toUpperCase()}` 
                 : dbiBusinessId;
@@ -128,7 +128,7 @@ async function generateCertificate({
             // Verified Since (Middle Box) — dotted underline centered at x=443
             doc.text(verifiedDateStr, 373, metaY, metaOpts);
 
-            // DBI Business ID (Right Box) — dotted underline centered at x=607
+            // Pincode Partner Business ID (Right Box) — dotted underline centered at x=607
             doc.text(formattedDbiId || '', 537, metaY, metaOpts);
 
             // 5. Authorized Signature (Optional: If you have a signature image)

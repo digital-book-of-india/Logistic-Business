@@ -7,7 +7,7 @@ const marketplaceApiService = require('../services/marketplaceApiService');
 const { redisClient } = require('../config/redis');
 
 /**
- * Resolves a Marketplace-signed customer session into a local DBI User,
+ * Resolves a Marketplace-signed customer session into a local Pincode Partner User,
  * mirroring how the marketplace backend accepts our tokens via its own
  * resolveDbiSession/dbiApiService. Verified via a live call to Marketplace's
  * GET /auth/me (cached 5 min in Redis, best-effort), then found-or-created
@@ -44,7 +44,7 @@ const resolveMarketplaceSession = async (token) => {
         user = await User.create({
             name: mpUser.name || 'Marketplace User',
             email,
-            // DBI's phone field is required+unique; a federated account
+            // Pincode Partner's phone field is required+unique; a federated account
             // doesn't necessarily have one, so a deterministic placeholder
             // keyed to the marketplace account satisfies the constraint
             // without a schema/index change.

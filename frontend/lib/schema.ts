@@ -1,8 +1,8 @@
 // Shared entity anchors for JSON-LD across the whole site. Every page-level schema
 // should reference these @id values (via `isPartOf`/`publisher`/`about`) rather than
 // restating the Organization/WebSite objects — this is what ties every page back to
-// one consistent "Digital Book of India" entity in the eyes of AI crawlers.
-export const SITE_URL = "https://digitalbookofindia.com";
+// one consistent "Pincode Partner" entity in the eyes of AI crawlers.
+export const SITE_URL = "https://pincodepartner.com";
 export const ORG_ID = `${SITE_URL}/#organization`;
 export const WEBSITE_ID = `${SITE_URL}/#website`;
 
@@ -90,14 +90,14 @@ export function openingHoursSpec(
 // (written by backend/seed/seed-test-content.js). That claim is only kept when the business is
 // really verified (`isVerified`); otherwise it is dropped from what visitors and crawlers see.
 const VERIFIED_SENTENCE =
-    /\s*The business is listed and verified on Digital Book of (?:India|Logistics), so its address, timings, contact details and customer reviews are all available in one place\.?/i;
+    /\s*The business is listed and verified on Pincode Partner of (?:India|Logistics), so its address, timings, contact details and customer reviews are all available in one place\.?/i;
 
 export function stripUnbackedVerified(text: string, isVerified?: boolean): string {
     return isVerified ? text : text.replace(VERIFIED_SENTENCE, "").trim();
 }
 
 export function dropUnbackedVerifiedPoints(points: string[], isVerified?: boolean): string[] {
-    return isVerified ? points : points.filter((p) => !/^verified listing on digital book of (?:india|logistics)/i.test(p.trim()));
+    return isVerified ? points : points.filter((p) => !/^verified listing on Pincode Partner of (?:india|logistics)/i.test(p.trim()));
 }
 
 // --- Business URL slugs -----------------------------------------------------------------

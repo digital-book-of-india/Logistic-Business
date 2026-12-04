@@ -152,13 +152,13 @@ function LoginContent({ setIsCheckingAuthGlobal }: { setIsCheckingAuthGlobal: (v
 
     /**
      * Same account, either platform: a Marketplace-only account has no
-     * record in DBI's own database, so this verifies the credentials
+     * record in Pincode Partner's own database, so this verifies the credentials
      * directly against the Marketplace backend, then mirrors the resulting
-     * session into a local DBI user via /auth/session/sync-marketplace (see
+     * session into a local Pincode Partner user via /auth/session/sync-marketplace (see
      * backend/models/User.js's authProvider: 'Marketplace'). The sync
-     * response sets the same httpOnly DBI session cookie a normal login
+     * response sets the same httpOnly Pincode Partner session cookie a normal login
      * does (credentials: 'include'), so this browser ends up signed in to
-     * DBI exactly as if it had logged in there directly.
+     * Pincode Partner exactly as if it had logged in there directly.
      */
     const loginWithMarketplace = async (email: string, password: string): Promise<boolean> => {
         try {
@@ -213,7 +213,7 @@ function LoginContent({ setIsCheckingAuthGlobal }: { setIsCheckingAuthGlobal: (v
                 return;
             }
 
-            // No DBI account with these credentials -- the same email/password
+            // No Pincode Partner account with these credentials -- the same email/password
             // may still be a Marketplace account.
             if (loginType === "user") {
                 const synced = await loginWithMarketplace(formData.email, formData.password);
@@ -251,7 +251,7 @@ function LoginContent({ setIsCheckingAuthGlobal }: { setIsCheckingAuthGlobal: (v
                             <span className="text-[#2563eb]">Grow Together</span>
                         </h2>
                         <p className="mt-3 text-sm text-slate-600 leading-relaxed font-medium">
-                            Digital Book of India is a unified digital ecosystem where verified businesses, customers, services and opportunities come together on one trusted platform.
+                            Pincode Partner is a unified digital ecosystem where verified businesses, customers, services and opportunities come together on one trusted platform.
                         </p>
                     </div>
 

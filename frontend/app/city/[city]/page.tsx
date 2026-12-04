@@ -22,7 +22,7 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
     if (!group) notFound();
     const place = group.state ? `${group.name}, ${group.state}` : group.name;
     const url = `${SITE_URL}/city/${group.slug}`;
-    const description = `${group.items.length} business listings in ${place} on Digital Book of India: browse by category and open each listing for address, contact details and location.`;
+    const description = `${group.items.length} business listings in ${place} on Pincode Partner: browse by category and open each listing for address, contact details and location.`;
     return {
         title: `Businesses in ${group.name}`,
         description,
@@ -32,7 +32,7 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
             group.items.length >= MIN_CITY_LISTINGS
                 ? { index: true, follow: true }
                 : { index: false, follow: true },
-        openGraph: { title: `Businesses in ${group.name}`, description, url, siteName: "Digital Book of India", type: "website" },
+        openGraph: { title: `Businesses in ${group.name}`, description, url, siteName: "Pincode Partner", type: "website" },
     };
 }
 
@@ -118,7 +118,7 @@ export default async function CityPage({ params }: { params: Params }) {
                     Businesses in <span className="text-[#2563eb]">{group.name}</span>
                 </h1>
                 <p className="mt-1 max-w-3xl text-sm text-slate-500">
-                    {items.length} business {items.length === 1 ? "listing" : "listings"} in {place} on Digital Book of
+                    {items.length} business {items.length === 1 ? "listing" : "listings"} in {place} on Pincode Partner of
                     India. Open a listing to see its address, contact details and location on the map.
                 </p>
 

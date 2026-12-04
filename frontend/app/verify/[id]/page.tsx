@@ -9,7 +9,7 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
     const { id } = await params;
     return {
         title: "Certificate Verification",
-        description: "Verify the authenticity of a Digital Book of India business certificate.",
+        description: "Verify the authenticity of a Pincode Partner business certificate.",
         alternates: { canonical: `${SITE_URL}/verify/${id}` },
         robots: { index: false, follow: false },
     };

@@ -7,7 +7,7 @@ type Params = Promise<{ sessionId: string }>;
 
 export const metadata: Metadata = {
     title: "Client Verification",
-    description: "Securely upload documents to complete business verification on Digital Book of India.",
+    description: "Securely upload documents to complete business verification on Pincode Partner.",
     alternates: { canonical: `${SITE_URL}/register-client` },
     robots: { index: false, follow: false },
 };

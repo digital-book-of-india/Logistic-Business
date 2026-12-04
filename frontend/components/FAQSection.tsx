@@ -31,7 +31,7 @@ function renderAnswer(text: string) {
 }
 
 const faqs = [
-    { q: "What is Digital Book of Logistics?", a: "Digital Book of Logistics is a verified logistics directory that connects shippers with transporters, FTL/PTL fleet operators, warehouses, and courier partners across India through interactive maps and detailed capability profiles." },
+    { q: "What is Pincode Partner?", a: "Pincode Partner is a verified logistics directory that connects shippers with transporters, FTL/PTL fleet operators, warehouses, and courier partners across India through interactive maps and detailed capability profiles." },
     { q: "How can I register my logistics business?", a: "Sign up and complete your partner profile including services offered, fleet payload specs, lanes, and warehousing capacity. Verified profiles go live after KYC and document review." },
     { q: "What logistics modes and services are supported?", a: "Partners can list Road (FTL/PTL), Air, Rail, Sea, and Multimodal freight, plus courier & parcel, last-mile delivery, packers & movers, cold chain, and 3PL warehousing." },
     { q: "How do shippers find carriers and warehouses?", a: "Shippers can discover verified logistics partners by city, pincode, route corridor, cargo type, vehicle body type, or interactive map exploration." },
@@ -42,7 +42,7 @@ const faqs = [
     { q: "How often is partner availability updated?", a: "Fleet availability and route coverage can be updated in real time by logistics partners, alongside periodic platform checks." },
     { q: "Is my business data secure on the platform?", a: "Yes. We use encryption and standard security protocols to keep your business, fleet, and enquiry data protected." },
     { q: "How does the nearby logistics map work?", a: "The Nearby Map uses your location (with permission) to show verified transporters, warehouses, and hubs around you or along your selected route." },
-    { q: "Can I use Digital Book of Logistics on mobile?", a: "Yes — the platform is responsive across mobile browsers and supports voice search and GPS auto-detection." },
+    { q: "Can I use Pincode Partner on mobile?", a: "Yes — the platform is responsive across mobile browsers and supports voice search and GPS auto-detection." },
 ];
 
 export default function FAQSection() {
@@ -111,7 +111,7 @@ export default function FAQSection() {
 
                         {/* Subtitle[cite: 9, 10] */}
                         <p className="mt-3 text-xs sm:text-sm text-slate-500 font-medium leading-relaxed max-w-sm mx-auto lg:mx-0">
-                            Find quick answers to the most common questions about Digital Book of Logistics, fleet onboarding, and shipping services.
+                            Find quick answers to the most common questions about Pincode Partner, fleet onboarding, and shipping services.
                         </p>
 
                         {/* View All FAQs Button[cite: 9, 10] */}

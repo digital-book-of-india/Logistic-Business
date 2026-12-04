@@ -72,8 +72,8 @@
 
 //     const handleShare = async () => {
 //         const shareData = {
-//             title: business?.brandName || business?.businessName || "Digital Book of India",
-//             text: business?.description || "Check out this business on Digital Book of India",
+//             title: business?.brandName || business?.businessName || "Pincode Partner",
+//             text: business?.description || "Check out this business on Pincode Partner",
 //             url: window.location.href,
 //         };
 
@@ -1095,10 +1095,10 @@ function BusinessDetail({ initialBusiness }: { initialBusiness?: any }) {
 
   const handleShare = async () => {
     const shareData = {
-      title: business?.brandName || business?.businessName || "Digital Book of India",
+      title: business?.brandName || business?.businessName || "Pincode Partner",
       text:
         business?.description ||
-        "Check out this business on Digital Book of India",
+        "Check out this business on Pincode Partner",
       url: window.location.href,
     };
     try {

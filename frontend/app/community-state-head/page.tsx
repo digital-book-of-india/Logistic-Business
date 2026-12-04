@@ -7,7 +7,7 @@ import { Flag, Target, Users, Zap, TrendingUp, ShieldCheck, Star, Handshake, Glo
 export const metadata = {
     title: "Community State Head Program",
     description: "Represent your entire state. Become a State Head to lead statewide industrial policy and digital expansion.",
-    alternates: { canonical: "https://digitalbookofindia.com/community-state-head" },
+    alternates: { canonical: "https://pincodepartner.com/community-state-head" },
 };
 
 const details = {

@@ -33,7 +33,7 @@ export default function NearbyMapClient() {
     if (!process.env.NEXT_PUBLIC_MAPPLS_MAP_KEY && !process.env.NEXT_PUBLIC_MAPBOX_TOKEN) {
         return (
             <div className="min-h-screen bg-[#f3f7fb] flex items-center justify-center px-4">
-                <h1 className="sr-only">Nearby Business Map — Digital Book of India</h1>
+                <h1 className="sr-only">Nearby Business Map — Pincode Partner</h1>
                 <div className="w-full max-w-md rounded-3xl bg-white border border-slate-200 shadow-[0_14px_40px_-22px_rgba(13,29,58,0.3)] p-8 text-center">
                     <p className="text-lg font-black text-[#0d1d3a]">Map is unavailable right now</p>
                     <p className="mt-2 text-sm text-slate-500">
@@ -63,7 +63,7 @@ export default function NearbyMapClient() {
     return (
         <Suspense fallback={<MapLoader label="Loading Map Infrastructure..." />}>
             <div className="min-h-screen bg-[#f3f7fb] overflow-hidden">
-                <h1 className="sr-only">Nearby Business Map — Digital Book of India</h1>
+                <h1 className="sr-only">Nearby Business Map — Pincode Partner</h1>
                 <NearbyMap onClose={() => router.back()} />
             </div>
         </Suspense>

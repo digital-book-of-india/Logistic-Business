@@ -9,7 +9,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { getApiBase } from "@/lib/askDbi";
 
-// DBI's own channels (same links as the site footer), each with its brand colour
+// Pincode Partner's own channels (same links as the site footer), each with its brand colour
 const CHANNELS = [
     { label: "X", href: "https://x.com/DigitalBookOfIN", Icon: Twitter, color: "#0f172a" },
     { label: "Facebook", href: "https://www.facebook.com/digitalbookofindia", Icon: Facebook, color: "#1877f2" },
@@ -78,7 +78,7 @@ function CreatorEnquiryForm() {
             <div className="rounded-3xl border border-emerald-200 bg-emerald-50 p-8 text-center dark:border-emerald-900 dark:bg-emerald-950/40">
                 <CheckCircle2 className="mx-auto h-12 w-12 text-emerald-600" />
                 <p className="mt-3 text-xl font-black text-emerald-900 dark:text-emerald-200">Thank you, we have your enquiry.</p>
-                <p className="mt-1 text-sm font-medium text-emerald-800 dark:text-emerald-300">The DBI team will get back to you. We have also sent a confirmation to your email.</p>
+                <p className="mt-1 text-sm font-medium text-emerald-800 dark:text-emerald-300">The Pincode Partner team will get back to you. We have also sent a confirmation to your email.</p>
             </div>
         );
     }
@@ -86,7 +86,7 @@ function CreatorEnquiryForm() {
     return (
         <form onSubmit={submit} noValidate className="rounded-3xl border border-border bg-card p-6 shadow-sm sm:p-8">
             <h2 className="text-xl font-extrabold sm:text-2xl">Want to collaborate? Send us an enquiry</h2>
-            <p className="mt-1 text-sm text-muted-foreground">Tell us about your channel and the DBI team will contact you.</p>
+            <p className="mt-1 text-sm text-muted-foreground">Tell us about your channel and the Pincode Partner team will contact you.</p>
 
             <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2">
                 <div>
@@ -149,10 +149,10 @@ export default function CreatorStudioClient() {
                     </Link>
 
                     <motion.div initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }}>
-                        <h1 className="sr-only">DBI Creator Studio: coming soon</h1>
+                        <h1 className="sr-only">Pincode Partner Creator Studio: coming soon</h1>
                         <Image
                             src="/assets/creator-studio/banner.webp"
-                            alt="DBI Creator Studio, coming soon. If you are a creator and want to collaborate with us, you can connect with us on any of our channels: X, Facebook, Instagram and LinkedIn."
+                            alt="Pincode Partner Creator Studio, coming soon. If you are a creator and want to collaborate with us, you can connect with us on any of our channels: X, Facebook, Instagram and LinkedIn."
                             width={1600}
                             height={533}
                             priority
@@ -166,7 +166,7 @@ export default function CreatorStudioClient() {
                         <p className="mx-auto max-w-xl text-base text-muted-foreground sm:text-lg">
                             If you are a creator and want to <strong className="text-foreground">collaborate</strong> with us, you can connect with us on any of our channels.
                         </p>
-                        <ul className="mt-5 flex flex-wrap items-center justify-center gap-2.5" aria-label="DBI channels">
+                        <ul className="mt-5 flex flex-wrap items-center justify-center gap-2.5" aria-label="Pincode Partner channels">
                             {CHANNELS.map(({ label, href, Icon, color }) => (
                                 <li key={label}>
                                     <a

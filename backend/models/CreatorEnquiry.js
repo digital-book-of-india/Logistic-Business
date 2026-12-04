@@ -1,6 +1,6 @@
 const mongoose = require('mongoose');
 
-// "Collaborate with DBI" enquiries from creators, sent from the DBI Creator Studio page.
+// "Collaborate with Pincode Partner" enquiries from creators, sent from the Pincode Partner Creator Studio page.
 const CreatorEnquirySchema = new mongoose.Schema({
   name: { type: String, required: true, trim: true, maxlength: 200 },
   phone: { type: String, required: true, trim: true, maxlength: 20 },

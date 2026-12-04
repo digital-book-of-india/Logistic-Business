@@ -3,7 +3,7 @@ import WalletClient from "./WalletClient";
 
 export const metadata: Metadata = {
     title: "Wallet",
-    description: "Manage your Digital Book of India wallet balance and transactions.",
+    description: "Manage your Pincode Partner wallet balance and transactions.",
     robots: { index: false, follow: false },
 };
 

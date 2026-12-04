@@ -20,14 +20,12 @@ import { useRouter } from "next/navigation";
 import Link from "next/link";
 import { useAskDbi } from "@/components/ask/useAskDbi";
 import AskListingCards from "@/components/ask/AskListingCards";
-import { EnquiryModal, type EnquiryProduct } from "@/components/ask/EnquiryForm";
-import { PRODUCT_INFO } from "@/lib/askDbi";
 import { CHIP_QUESTIONS } from "@/lib/chipQuestions";
 import { PRODUCT_LINKS, productsIn, type ProductLink } from "@/lib/productLinks";
 import {
     AnimatedIndiaRouteMap,
     LogisticsPhoneMock,
-    ShipmentTrackerDemo,
+    ShipmentTracker,
 } from "@/components/LogisticsHeroVisuals";
 
 const PLACEHOLDER =
@@ -130,7 +128,6 @@ function BotText({ text }: { text: string }) {
 export default function HeroSection() {
     const router = useRouter();
     const [input, setInput] = useState("");
-    const [enquiry, setEnquiry] = useState<EnquiryProduct | null>(null);
     const endRef = useRef<HTMLDivElement>(null);
     const { messages, loading, listening, transcribing, send, toggleVoice, reset } = useAskDbi();
 
@@ -233,7 +230,7 @@ export default function HeroSection() {
         </form>
     );
 
-    // /?ask=... (from the CounterGuard / WatchGuard pages) opens the AI chat with that question
+    // /?ask=... opens the AI chat with that question
     useEffect(() => {
         const q = new URLSearchParams(window.location.search).get("ask");
         if (!q) return;
@@ -271,16 +268,12 @@ export default function HeroSection() {
             <div className="relative z-10 container mx-auto px-4 sm:px-6 lg:px-8 max-w-[1280px]">
                 <div className="relative">
                     {/* Animated India Route Map | content | Logistics Phone Mock */}
-                    <div className="lg:grid lg:grid-cols-[210px_minmax(0,1fr)_240px] xl:grid-cols-[235px_minmax(0,1fr)_260px] lg:items-center lg:gap-5">
-                    <div className="hidden lg:block">
+                    <div className="lg:grid lg:grid-cols-[250px_minmax(0,1fr)_220px] xl:grid-cols-[300px_minmax(0,1fr)_250px] lg:items-center lg:gap-5">
+                    <div className="hidden lg:block xl:-ml-10">
                         <AnimatedIndiaRouteMap />
                     </div>
 
                     <div className="mx-auto flex w-full max-w-3xl flex-col items-center text-center">
-                        {/* On phones and tablets show compact route map badge above heading */}
-                        <div className="mb-3 w-44 sm:w-52 lg:hidden">
-                            <AnimatedIndiaRouteMap />
-                        </div>
                         <div className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-3.5 py-1.5 text-[10.5px] font-black uppercase tracking-[0.16em] text-[#1e3a8a] shadow-sm">
                             <IndiaFlag /> INDIA&apos;S VERIFIED LOGISTICS NETWORK
                         </div>
@@ -324,6 +317,10 @@ export default function HeroSection() {
                                 </motion.button>
                             ))}
                         </div>
+                        {/* Phones and tablets: smaller route map below the ask box */}
+                        <div className="mt-6 w-full max-w-[330px] lg:hidden">
+                            <AnimatedIndiaRouteMap />
+                        </div>
                     </div>
 
                     <div className="hidden lg:block">
@@ -331,8 +328,8 @@ export default function HeroSection() {
                     </div>
                     </div>
 
-                    {/* Shipment Tracking Demo (Animated Status Timeline) */}
-                    <ShipmentTrackerDemo />
+                    {/* Shipment Tracking */}
+                    <ShipmentTracker />
 
                     {/* Register CTA */}
                     <div className="mt-7 flex justify-center">
@@ -349,7 +346,6 @@ export default function HeroSection() {
                         </Link>
                     </div>                </div>
             </div>
-            {enquiry &&<EnquiryModal product={enquiry} onClose={() => setEnquiry(null)} />}
 
             {/* Full-page chat: opens as soon as a question is asked */}
             <AnimatePresence>
@@ -424,32 +420,6 @@ export default function HeroSection() {
                                                 >
                                                     <MapPin className="h-3.5 w-3.5" /> {m.mapLink.label}
                                                 </Link>
-                                            )}
-                                            {m.role === "assistant" && m.actions && m.actions.length > 0 && (
-                                                <div className="mt-2 flex flex-wrap gap-2">
-                                                    {m.actions.map((a, ai) =>
-                                                        a.kind === "pdf" ? (
-                                                            <a
-                                                                key={ai}
-                                                                href={PRODUCT_INFO[a.product].pdf}
-                                                                target="_blank"
-                                                                rel="noopener noreferrer"
-                                                                className="inline-flex items-center gap-1.5 rounded-full border border-slate-300 bg-white px-3.5 py-1.5 text-xs font-bold text-slate-800 shadow-sm hover:bg-slate-50"
-                                                            >
-                                                                <FileText size={13} /> {PRODUCT_INFO[a.product].name} presentation (PDF)
-                                                            </a>
-                                                        ) : (
-                                                            <button
-                                                                key={ai}
-                                                                type="button"
-                                                                onClick={() => setEnquiry(a.product)}
-                                                                className="inline-flex items-center gap-1.5 rounded-full bg-[#1d4ed8] px-3.5 py-1.5 text-xs font-bold text-white shadow-sm hover:bg-[#1e40af]"
-                                                            >
-                                                                Get pricing / enquiry form
-                                                            </button>
-                                                        )
-                                                    )}
-                                                </div>
                                             )}
                                             {m.role === "assistant" && (() => {
                                                 const asked = messages[i - 1]?.role === "user" ? messages[i - 1].content : "";

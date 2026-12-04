@@ -7,7 +7,7 @@ import { Heart, Target, Users, Zap, TrendingUp, ShieldCheck, Star, Handshake, Gl
 export const metadata = {
     title: "Community India Head Program",
     description: "The ultimate leadership tier. Become a National Visionary to define the future of India's digital commerce.",
-    alternates: { canonical: "https://digitalbookofindia.com/community-india-head" },
+    alternates: { canonical: "https://pincodepartner.com/community-india-head" },
 };
 
 const details = {
@@ -23,9 +23,9 @@ const details = {
         { title: "National Impact Projects", desc: "Spearhead infrastructure-grade initiatives that redefine India's economic landscape.", icon: "Handshake" }
     ],
     commercialBenefits: [
-        { title: "National Logistics Grid", desc: "Highest-level access to DBI's nationwide supply chain and global hubs.", icon: "Zap" },
-        { title: "Prime National Exposure", desc: "Top-tier visibility in DBI's national campaigns, TV spots, and global events.", icon: "TrendingUp" },
-        { title: "Policy Leadership", desc: "Chief advisor to DBI's national industrial council board.", icon: "ShieldCheck" }
+        { title: "National Logistics Grid", desc: "Highest-level access to Pincode Partner's nationwide supply chain and global hubs.", icon: "Zap" },
+        { title: "Prime National Exposure", desc: "Top-tier visibility in Pincode Partner's national campaigns, TV spots, and global events.", icon: "TrendingUp" },
+        { title: "Policy Leadership", desc: "Chief advisor to Pincode Partner's national industrial council board.", icon: "ShieldCheck" }
     ],
     roles: [
         { title: "National Guardian", desc: "The final authority on India's industrial category legacy and digital future.", icon: "Heart" },

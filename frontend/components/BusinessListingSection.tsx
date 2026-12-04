@@ -35,7 +35,7 @@ const benefits = [
     },
     { 
         title: "Verified Credibility", 
-        desc: "Establish authentic brand reputation through the official DBI Swadeshi Trust Seal.", 
+        desc: "Establish authentic brand reputation through the official Pincode Partner Swadeshi Trust Seal.", 
         icon: ShieldCheck,
     },
     { 
@@ -81,7 +81,7 @@ export default function BusinessListingSection() {
                         </h1>
                         
                         <p className="text-slate-600 mt-3 max-w-2xl mx-auto text-xs sm:text-sm md:text-base font-medium leading-relaxed">
-                            In today&apos;s digital era, having a verified online identity is critical. Digital Book of India enables entrepreneurs to broadcast their presence on our high-performance interactive map with guaranteed authenticity.
+                            In today&apos;s digital era, having a verified online identity is critical. Pincode Partner enables entrepreneurs to broadcast their presence on our high-performance interactive map with guaranteed authenticity.
                         </p>
                     </motion.div>
                 </div>

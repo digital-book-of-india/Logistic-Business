@@ -220,7 +220,7 @@ export default function CheckoutClient() {
                 key: process.env.NEXT_PUBLIC_RAZORPAY_KEY_ID,
                 amount: orderData.amount * 100,
                 currency: "INR",
-                name: "DBI Quick Recharge",
+                name: "Pincode Partner Quick Recharge",
                 description: `Top up for your order`,
                 image: "/assets/DLOGO.webp",
                 order_id: orderData.orderId,
@@ -386,7 +386,7 @@ export default function CheckoutClient() {
                 key: process.env.NEXT_PUBLIC_RAZORPAY_KEY_ID,
                 amount: Math.round(grandTotal * 100),
                 currency: "INR",
-                name: settings?.businessName || "Digital Book of India",
+                name: settings?.businessName || "Pincode Partner",
                 description: `Payment for Order at ${settings?.businessName || "Partner Restaurant"}`,
                 image: "/assets/DLOGO.webp",
                 handler: async function (response: any) {
@@ -709,7 +709,7 @@ export default function CheckoutClient() {
                         </div>
                         <div className="relative z-10 flex justify-between items-center">
                             <div className="space-y-1">
-                                <p className={`text-[10px] font-black uppercase tracking-[0.2em] ${isLight ? 'text-blue-600' : 'text-indigo-400'}`}>DBI Digital Wallet</p>
+                                <p className={`text-[10px] font-black uppercase tracking-[0.2em] ${isLight ? 'text-blue-600' : 'text-indigo-400'}`}>Pincode Partner Digital Wallet</p>
                                 <p className={`text-3xl font-black tracking-tight italic ${isLight ? 'text-slate-900' : 'text-white'}`}>₹{wallet?.balance?.toFixed(2) || '0.00'}</p>
                             </div>
                             <div className="text-right">

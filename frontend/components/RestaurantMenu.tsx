@@ -654,7 +654,7 @@ export default function RestaurantMenu({ partnerId, businessName, isLight }: Res
                 {/* <div className="space-y-3 md:space-y-4">
                     <div className="flex items-center gap-2 md:gap-3">
                         <div className="w-8 md:w-12 h-0.5 bg-[#4894fe]" />
-                        <span className="text-[8px] md:text-[10px] font-black uppercase tracking-[0.3em] md:tracking-[0.4em] text-[#4894fe]">Digital Book of India â€” Official Partner</span>
+                        <span className="text-[8px] md:text-[10px] font-black uppercase tracking-[0.3em] md:tracking-[0.4em] text-[#4894fe]">Pincode Partner â€” Official Partner</span>
                     </div>
                     <h2 className={`text-3xl md:text-6xl font-black italic uppercase tracking-tighter leading-[0.8] ${isLight ? 'text-slate-900' : 'text-white'}`}>
                         {businessName}<br />

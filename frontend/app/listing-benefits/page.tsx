@@ -5,7 +5,7 @@ import BusinessListingSection from "@/components/BusinessListingSection";
 export const metadata = {
     title: "Easy Business Listing",
     description: "Effortlessly list your business on India's #1 digital directory and boost your online visibility.",
-    alternates: { canonical: "https://digitalbookofindia.com/listing-benefits" },
+    alternates: { canonical: "https://pincodepartner.com/listing-benefits" },
 };
 
 export default function ListingBenefitsPage() {

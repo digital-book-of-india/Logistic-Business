@@ -31,4 +31,4 @@ Disallow: /community/status
 Disallow: /review-orders
 Disallow: /search
 
-Sitemap: https://digitalbookofindia.com/sitemap.xml
+Sitemap: https://pincodepartner.com/sitemap.xml

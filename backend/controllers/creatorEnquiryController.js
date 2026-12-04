@@ -16,12 +16,12 @@ const PLATFORM_LABEL = { youtube: 'YouTube', instagram: 'Instagram', facebook: '
 
 const confirmationHtml = (doc) => `
 <div style="font-family:Arial,sans-serif;max-width:560px;margin:auto;border:1px solid #e2e8f0;border-radius:12px;overflow:hidden">
-  <div style="background:#6d28d9;color:#fff;padding:20px 24px"><h2 style="margin:0">DBI Creator Studio</h2></div>
+  <div style="background:#6d28d9;color:#fff;padding:20px 24px"><h2 style="margin:0">Pincode Partner Creator Studio</h2></div>
   <div style="padding:24px;color:#334155;font-size:15px;line-height:1.6">
     <p>Hi ${esc(doc.name)},</p>
-    <p>Thank you for your interest in collaborating with Digital Book of India. We have received your enquiry.</p>
+    <p>Thank you for your interest in collaborating with Pincode Partner. We have received your enquiry.</p>
     <p>Our team will get back to you on <b>${esc(doc.phone)}</b> or at this email address.</p>
-    <p style="margin-top:24px">Regards,<br/>Team Digital Book of India<br/><a href="mailto:contact@digitalbookofindia.com">contact@digitalbookofindia.com</a></p>
+    <p style="margin-top:24px">Regards,<br/>Team Pincode Partner<br/><a href="mailto:contact@digitalbookofindia.com">contact@digitalbookofindia.com</a></p>
   </div>
 </div>`;
 
@@ -66,7 +66,7 @@ exports.submitEnquiry = async (req, res) => {
     // Confirmation email to the creator (non-blocking)
     sendEmail({
       email: doc.email,
-      subject: 'We received your DBI Creator Studio enquiry - Digital Book of India',
+      subject: 'We received your Pincode Partner Creator Studio enquiry - Pincode Partner',
       html: confirmationHtml(doc)
     }).catch((e) => console.error('[CREATOR ENQUIRY] Confirmation email failed:', e.message));
 

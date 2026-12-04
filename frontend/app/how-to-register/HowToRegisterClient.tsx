@@ -311,7 +311,7 @@ export default function HowToRegisterClient() {
                                     {[
                                         { title: "Incorrect Pin Location", desc: "Do not pin residential coordinates if your store is commercial. GPS radius is strictly validated." },
                                         { title: "Blurry or Dark Photography", desc: "Unreadable signboards or stock internet images will lead to immediate rejection." },
-                                        { title: "Mismatched Trade Entity Name", desc: "Ensure your DBI profile title aligns character-by-character with government records." },
+                                        { title: "Mismatched Trade Entity Name", desc: "Ensure your Pincode Partner profile title aligns character-by-character with government records." },
                                         { title: "Irrelevant Category Selection", desc: "Listing in unrelated industry categories harms SEO and risks account suspension." }
                                     ].map((item, i) => (
                                         <div key={i} className="flex items-start gap-4 p-3.5 rounded-2xl bg-white border border-slate-200/80 shadow-xs">
@@ -349,7 +349,7 @@ export default function HowToRegisterClient() {
                             </h2>
                             
                             <p className="text-xs sm:text-sm text-slate-600 font-medium max-w-xl mx-auto leading-relaxed">
-                                Join verified business owners across Bharat. Digital Book of India is more than a directory; it&apos;s your growth partner in the local discovery ecosystem.
+                                Join verified business owners across Bharat. Pincode Partner is more than a directory; it&apos;s your growth partner in the local discovery ecosystem.
                             </p>
                             
                             <div className="pt-3">

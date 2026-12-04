@@ -69,7 +69,7 @@ export default function SubscriptionButton({ businessId, onSuccess }: { business
             const options = {
                 key: createData.keyId,
                 subscription_id: createData.subscriptionId,
-                name: "Digital Book of India",
+                name: "Pincode Partner",
                 description: "Yearly Premium Subscription",
                 image: "/assets/icon-square-512.png",
                 handler: async function (response: any) {

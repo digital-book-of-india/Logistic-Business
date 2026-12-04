@@ -10,16 +10,16 @@ import { PLAN_FAMILIES } from "@/lib/plans";
 export const metadata: Metadata = {
     title: "Mapping Plans",
     description:
-        "Digital Book of India plans for IMEs, Micro Enterprises, Small Enterprises, Medium Enterprises and Utility businesses, monthly or yearly. Pick the plan that fits your annual turnover and get a verified listing.",
+        "Pincode Partner plans for IMEs, Micro Enterprises, Small Enterprises, Medium Enterprises and Utility businesses, monthly or yearly. Pick the plan that fits your annual turnover and get a verified listing.",
     alternates: { canonical: `${SITE_URL}/mapping-plans` },
 };
 
-// Describes DBI's actual listing/verification service and lists the real plans with their prices (excluding GST).
+// Describes Pincode Partner's actual listing/verification service and lists the real plans with their prices (excluding GST).
 const serviceJsonLd = {
     "@context": "https://schema.org",
     "@type": "Service",
     serviceType: "Business Listing & Verification",
-    name: "DBI Business Mapping Plans",
+    name: "Pincode Partner Business Mapping Plans",
     provider: organizationRef,
     areaServed: "IN",
     url: `${SITE_URL}/mapping-plans`,

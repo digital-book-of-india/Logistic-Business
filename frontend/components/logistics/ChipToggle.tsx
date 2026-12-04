@@ -1,7 +1,7 @@
 "use client";
 
 // Small reusable "pill" multi-select control, matching the chip-toggle pattern
-// already used across the DBI registration forms (selected = solid blue).
+// already used across the Pincode Partner registration forms (selected = solid blue).
 export default function ChipToggle({
     options,
     selected,

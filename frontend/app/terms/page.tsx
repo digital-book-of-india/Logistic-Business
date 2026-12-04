@@ -6,7 +6,7 @@ import { SITE_URL } from "@/lib/schema";
 export const metadata: Metadata = {
     title: "Terms of Service",
     description:
-        "Review Digital Book of India's Terms of Service outlining usage rules, governance standards, and liability guidelines for our platform.",
+        "Review Pincode Partner's Terms of Service outlining usage rules, governance standards, and liability guidelines for our platform.",
     alternates: { canonical: `${SITE_URL}/terms` },
 };
 

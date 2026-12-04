@@ -18,7 +18,7 @@ class SmsService {
             }
 
             // Construct the message as per DLT template
-            const messageTemplate = `Dear User, your login One Time Password (OTP) is ${otp}. Do not disclose it to anyone for security reasons. Valid for 10 minutes. - digital book of india`;
+            const messageTemplate = `Dear User, your login One Time Password (OTP) is ${otp}. Do not disclose it to anyone for security reasons. Valid for 10 minutes. - Pincode Partner`;
             
             console.log(`Sending SMS to ${phone}...`);
             const response = await axios.get(this.apiUrl, {

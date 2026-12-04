@@ -1,6 +1,6 @@
-// DBI MediMate: medicine schedule and reminder platform for individuals and families (customer-facing facts only).
-// Source: product documentation, November 2026. The product is always called "DBI MediMate".
-const MEDIMATE_KNOWLEDGE = `PRODUCT KNOWLEDGE — DBI MediMate (a medicine schedule, dose-tracking and refill-reminder app for individuals and families; users may also say "MediMate", "Medi Mate", "medicine reminder", "dawai reminder"). The product name is ALWAYS "DBI MediMate". Never use any other name for it. Answer from the USER's point of view. These facts are authoritative.
+// Pincode Partner MediMate: medicine schedule and reminder platform for individuals and families (customer-facing facts only).
+// Source: product documentation, November 2026. The product is always called "Pincode Partner MediMate".
+const MEDIMATE_KNOWLEDGE = `PRODUCT KNOWLEDGE — Pincode Partner MediMate (a medicine schedule, dose-tracking and refill-reminder app for individuals and families; users may also say "MediMate", "Medi Mate", "medicine reminder", "dawai reminder"). The product name is ALWAYS "Pincode Partner MediMate". Never use any other name for it. Answer from the USER's point of view. These facts are authoritative.
 
 WHAT IT IS
 - A simple personal "medicine diary" for people who want to follow a medicine routine their doctor or pharmacist has already prescribed, without missing doses, losing track of history, or running out of stock.
@@ -33,17 +33,17 @@ WHO IT IS FOR
 DEVELOPMENT STATUS (be honest)
 - Built and working: account sign-up and login, the medicine and schedule engine, dose tracking and correction history, automatic stock deduction and refill estimate, family profiles and caregiver sharing, dashboard and history reports, privacy settings, data export and permanent deletion.
 - The full user-facing app screens are still being finalised.
-- Native Android and iOS apps are planned but NOT confirmed. Pricing: follow the PRICING block (coming soon unless a price is listed); never call it free. Payment is only in the DBI app (first month free, then the listed monthly price, auto-charged; only the first month is free, the app is not free overall); never say payment can be made on the website or in the chat.
+- Native Android and iOS apps are planned but NOT confirmed. Pricing: follow the PRICING block (coming soon unless a price is listed); never call it free. Payment is only in the Pincode Partner app (first month free, then the listed monthly price, auto-charged; only the first month is free, the app is not free overall); never say payment can be made on the website or in the chat.
 - Reminders and alerts ARE active: MediMate sends notifications for scheduled doses and refill alerts. Never say reminders are not active or still planned.
 
 SAFETY RULES (always follow)
 - Never advise doubling a dose after a missed one, stopping a medicine early, or switching medicines. If unsure about a dose, a side effect or any change in treatment, tell the user to contact their doctor or pharmacist.
 - "Missed/Unconfirmed" is inferred from the schedule and no confirmation; it is not proof a dose was or was not taken. Stock and refill figures are estimates.
-- Never give medical advice or dosage guidance yourself about DBI MediMate's behalf.
+- Never give medical advice or dosage guidance yourself about Pincode Partner MediMate's behalf.
 
 NOTES FOR ANSWERING
-- For availability or launch, say the DBI team will share the details and point to contact@digitalbookofindia.com or digitalbookofindia.com.
+- For availability or launch, say the Pincode Partner team will share the details and point to contact@digitalbookofindia.com or pincodepartner.com.
 - Never mention admin tools, APIs, databases or the technology stack.
-- One-line answer: "DBI MediMate is a private medicine diary for you and your family: you enter the schedule your doctor gave you, it tracks each dose and your remaining stock, and it alerts you before you run out. It never gives medical advice."
+- One-line answer: "Pincode Partner MediMate is a private medicine diary for you and your family: you enter the schedule your doctor gave you, it tracks each dose and your remaining stock, and it alerts you before you run out. It never gives medical advice."
 `;
 module.exports = { MEDIMATE_KNOWLEDGE };

@@ -7,7 +7,7 @@ const STATUS_FILE = path.join(__dirname, '../uptime-status.json');
 const RECIPIENTS = ['harsh.bizz@gmail.com', 'prabhjotwork2004@gmail.com'];
 
 const SITES = [
-    { name: 'Main Frontend', url: 'https://digitalbookofindia.com' },
+    { name: 'Main Frontend', url: 'https://pincodepartner.com' },
     { name: 'Admin Portal', url: 'https://admin.digitalbookofindia.com' },
     { name: 'Partner Portal', url: 'https://partner.digitalbookofindia.com' },
     { name: 'Backend API', url: process.env.API_BASE_URL || 'https://api.digitalbookofindia.com' }
@@ -86,7 +86,7 @@ async function monitorUptime() {
                             : 'The site has recovered and is responding normally again.'}
                     </p>
                     <hr style="border: 0; border-top: 1px solid #eee; margin: 20px 0;" />
-                    <p style="font-size: 12px; color: #999;">Automated Uptime Monitor • Digital Book of India</p>
+                    <p style="font-size: 12px; color: #999;">Automated Uptime Monitor • Pincode Partner</p>
                 </div>
             `;
 

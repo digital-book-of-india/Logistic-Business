@@ -584,7 +584,7 @@ export const QUESTION_DIRECTORY: Record<string, FunnelStep[]> = {
             ]
         }
     ],
-    "DBI Pay": [
+    "Pincode Partner Pay": [
         {
             _id: "pay_1",
             question: "Primary transaction type?",

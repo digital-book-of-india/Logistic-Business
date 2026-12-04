@@ -206,7 +206,7 @@ export default function AccuracyShieldClient() {
                             transition={{ duration: 0.5, delay: 0.1 }}
                             className="text-sm sm:text-base lg:text-lg text-slate-600 max-w-2xl mx-auto leading-relaxed font-medium"
                         >
-                            Trust is not an afterthought; it is our foundation. The DBI Accuracy Shield is a multi-layered verification architecture ensuring pure data integrity across Indian commerce.
+                            Trust is not an afterthought; it is our foundation. The Pincode Partner Accuracy Shield is a multi-layered verification architecture ensuring pure data integrity across Indian commerce.
                         </motion.p>
                     </div>
 

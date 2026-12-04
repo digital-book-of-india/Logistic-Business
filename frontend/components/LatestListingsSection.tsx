@@ -390,7 +390,7 @@ function LatestListingsSection({
         <div>
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-50 border border-blue-100 text-[#2563eb] text-xs font-bold mb-2">
             <Sparkles size={14} className="text-amber-500 fill-amber-400" />
-            Verified On DBI Platform
+            Verified On Pincode Partner Platform
           </div>
           <h2 className="text-2xl sm:text-3xl font-black text-[#0d1d3a] tracking-tight">
             {isFiltered ? (

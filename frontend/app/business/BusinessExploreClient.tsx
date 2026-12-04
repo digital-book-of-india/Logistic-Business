@@ -83,7 +83,7 @@ const features = [
     },
     {
         title: "Swadeshi Trust Badge",
-        desc: "Get verified by Digital Book of India. A verified badge builds immediate trust and credibility with customers looking for authentic local services.",
+        desc: "Get verified by Pincode Partner. A verified badge builds immediate trust and credibility with customers looking for authentic local services.",
         icon: ShieldCheck,
         iconColor: "text-emerald-600 bg-emerald-50 border-emerald-200/80 group-hover:bg-emerald-600 group-hover:text-white",
         hoverBorder: "hover:border-emerald-400",
@@ -137,7 +137,7 @@ const steps = [
     {
         step: "01",
         title: "Join the Community",
-        desc: "Register your account on the DBI Community Portal to begin your verified digital journey.",
+        desc: "Register your account on the Pincode Partner Community Portal to begin your verified digital journey.",
         icon: Users,
         color: "text-blue-600 bg-blue-50 border-blue-200",
         border: "hover:border-blue-400"
@@ -152,8 +152,8 @@ const steps = [
     },
     {
         step: "03",
-        title: "Get DBI Verified",
-        desc: "Our verification team validates your documents to grant the coveted DBI Swadeshi Trust Seal.",
+        title: "Get Pincode Partner Verified",
+        desc: "Our verification team validates your documents to grant the coveted Pincode Partner Swadeshi Trust Seal.",
         icon: ShieldCheck,
         color: "text-emerald-600 bg-emerald-50 border-emerald-200",
         border: "hover:border-emerald-400"
@@ -236,7 +236,7 @@ export default function BusinessExploreClient() {
                                 </h1>
 
                                 <p className="text-sm sm:text-base lg:text-[17.5px] text-slate-600 max-w-2xl mx-auto lg:mx-0 leading-[1.8] font-medium">
-                                    Digital Book of India is on a mission to organize local commerce across Bharat. Build a certified digital identity, showcase verified credentials, and reach high-intent customers in your region.
+                                    Pincode Partner is on a mission to organize local commerce across Bharat. Build a certified digital identity, showcase verified credentials, and reach high-intent customers in your region.
                                 </p>
 
                                 <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
@@ -297,7 +297,7 @@ export default function BusinessExploreClient() {
                                         </h3>
 
                                         <p className="text-xs sm:text-sm text-slate-600 font-medium leading-relaxed">
-                                            Every business on Digital Book of India undergoes strict physical and digital audits. We build a bulletproof trust ecosystem for vendors, enterprise buyers, and retail consumers.
+                                            Every business on Pincode Partner undergoes strict physical and digital audits. We build a bulletproof trust ecosystem for vendors, enterprise buyers, and retail consumers.
                                         </p>
 
                                         {/* Floating Trust Badge with Depth */}
@@ -314,7 +314,7 @@ export default function BusinessExploreClient() {
                                                     <span className="w-2 h-2 rounded-full bg-emerald-500 animate-ping" />
                                                     <p className="text-[10px] uppercase font-black text-emerald-600 tracking-wider">VERIFIED MERCHANT</p>
                                                 </div>
-                                                <p className="text-xs font-black text-[#0b192c]">DBI SWADESHI SEAL</p>
+                                                <p className="text-xs font-black text-[#0b192c]">Pincode Partner SWADESHI SEAL</p>
                                             </div>
                                         </motion.div>
                                     </div>
@@ -353,7 +353,7 @@ export default function BusinessExploreClient() {
                             transition={{ delay: 0.2 }}
                             className="text-sm sm:text-base text-slate-600 font-medium leading-relaxed max-w-3xl mx-auto"
                         >
-                            Our goal is to bring the authentic Swadeshi spirit into the digital age. By listing on DBI, you aren&apos;t just registering a web link—you become a recognized pillar in India&apos;s trusted commerce network.
+                            Our goal is to bring the authentic Swadeshi spirit into the digital age. By listing on Pincode Partner, you aren&apos;t just registering a web link—you become a recognized pillar in India&apos;s trusted commerce network.
                         </motion.p>
                     </div>
                 </section>
@@ -492,7 +492,7 @@ export default function BusinessExploreClient() {
                                 Your Path to <span className="text-[#2563eb] font-serif italic normal-case font-bold">Verification</span>
                             </h2>
                             <p className="text-sm sm:text-base text-slate-600 font-medium leading-relaxed">
-                                A simple 3-step structured process to establish your authorized presence on Digital Book of India.
+                                A simple 3-step structured process to establish your authorized presence on Pincode Partner.
                             </p>
                         </div>
 
@@ -541,7 +541,7 @@ export default function BusinessExploreClient() {
                                 <span className="text-[#2563eb] font-serif italic normal-case font-bold">Verified Network</span>
                             </h2>
                             <p className="text-sm sm:text-base text-slate-600 font-medium leading-relaxed">
-                                At Digital Book of India, we prioritize authenticity over inflated volume. Every listing is audited for genuine physical existence, providing Indian citizens with dependable local trade access.
+                                At Pincode Partner, we prioritize authenticity over inflated volume. Every listing is audited for genuine physical existence, providing Indian citizens with dependable local trade access.
                             </p>
 
                             <div className="space-y-3.5 pt-2">

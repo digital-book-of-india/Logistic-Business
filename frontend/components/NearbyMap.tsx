@@ -1303,7 +1303,7 @@ export default function NearbyMap({ onClose }: { onClose: () => void }) {
     const handleShare = async (biz: Business) => {
         const shareData = {
             title: biz.brandName || biz.businessName,
-            text: `Check out ${biz.brandName || biz.businessName} on Digital Book of Logistics!`,
+            text: `Check out ${biz.brandName || biz.businessName} on Pincode Partner!`,
             url: `${window.location.origin}/business/${biz._id}`,
         };
         try {
@@ -1625,7 +1625,7 @@ export default function NearbyMap({ onClose }: { onClose: () => void }) {
     };
 
     // Draws the route from the user's live GPS position to any destination (a business or a
-    // place the visitor named, e.g. coming from the DBI Bot "I want to go to Mahipalpur").
+    // place the visitor named, e.g. coming from the Pincode Partner Bot "I want to go to Mahipalpur").
     const routeToDestination = async (
         dest: { lat: number; lng: number; name: string },
         via: { lat: number; lng: number; name: string }[] = [],
@@ -1840,7 +1840,7 @@ export default function NearbyMap({ onClose }: { onClose: () => void }) {
         }
     };
 
-    // ?dest=<place name> (from the DBI Bot): find the place, then route to it from the live GPS fix
+    // ?dest=<place name> (from the Pincode Partner Bot): find the place, then route to it from the live GPS fix
     const paramDest = searchParams.get("dest");
     const destRoutedRef = useRef<string | null>(null);
     useEffect(() => {
@@ -1869,7 +1869,7 @@ export default function NearbyMap({ onClose }: { onClose: () => void }) {
     }, [paramDest, mapLoaded]);
 
     // ── KEYWORD SEARCH ALONG THE ACTIVE ROUTE ────────────────────────────────────
-    // The DBI Bot asks (window event) "is there a Chinese restaurant on my route?". We sweep the
+    // The Pincode Partner Bot asks (window event) "is there a Chinese restaurant on my route?". We sweep the
     // corridor around the drawn route, keep businesses within ROUTE_CORRIDOR_KM that match the
     // keyword, highlight them on the map and hand the list back to the bot.
     const routeHighlightMarkersRef = useRef<mapboxgl.Marker[]>([]);
@@ -2268,7 +2268,7 @@ export default function NearbyMap({ onClose }: { onClose: () => void }) {
                                                         href="/community/register"
                                                         className="text-blue-600 hover:underline text-xs font-bold"
                                                     >
-                                                        Register your business on Digital Book of Logistics →
+                                                        Register your business on Pincode Partner →
                                                     </Link>
                                                 </div>
                                             )}

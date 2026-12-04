@@ -71,7 +71,7 @@ class GlobalErrorBoundary extends Component<Props, State> {
             </Button>
 
             <p className="text-[10px] uppercase tracking-widest font-black text-slate-400">
-              Digital Book of India / System Shield
+              Pincode Partner / System Shield
             </p>
           </div>
 

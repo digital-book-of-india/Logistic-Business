@@ -19,7 +19,7 @@ const getReviewThankYouEmail = ({ name, rating, quote }) => {
       <h1 style="color:${isNegative ? '#f59e0b' : '#10b981'};margin:0;font-size:28px;">
         ${isNegative ? '🙏 We Hear You' : '⭐ Thank You!'}
       </h1>
-      <p style="color:#94a3b8;margin-top:8px;font-size:14px;">Digital Book of India</p>
+      <p style="color:#94a3b8;margin-top:8px;font-size:14px;">Pincode Partner</p>
     </div>
 
     <p style="font-size:16px;line-height:1.7;color:rgba(255,255,255,0.85);">Dear <strong>${name}</strong>,</p>
@@ -54,7 +54,7 @@ const getReviewThankYouEmail = ({ name, rating, quote }) => {
     </div>
     <p style="font-size:15px;color:rgba(255,255,255,0.7);">
       Your review helps other businesses and users discover and trust our platform. 
-      We are grateful to have you as part of the Digital Book of India community! 🌟
+      We are grateful to have you as part of the Pincode Partner community! 🌟
     </p>
     `}
 
@@ -64,9 +64,9 @@ const getReviewThankYouEmail = ({ name, rating, quote }) => {
     </div>
 
     <div style="text-align:center;margin-top:32px;">
-      <a href="https://digitalbookofindia.com" 
+      <a href="https://pincodepartner.com" 
          style="background:#10b981;color:#ffffff;padding:14px 32px;border-radius:12px;text-decoration:none;font-weight:bold;font-size:14px;display:inline-block;">
-        Visit Digital Book of India
+        Visit Pincode Partner
       </a>
     </div>
 

@@ -29,7 +29,7 @@ exports.submitApplication = async (req, res, next) => {
         try {
             await sendEmail({
                 email: application.email,
-                subject: 'Application Received - DBI Business Suites',
+                subject: 'Application Received - Pincode Partner Business Suites',
                 html: getBusinessSuitesApplicationTemplate(application)
             });
         } catch (emailErr) {
@@ -80,7 +80,7 @@ exports.joinWaitlist = async (req, res, next) => {
             try {
                 await sendEmail({
                     email: waitlist.email,
-                    subject: `Welcome to the Elite - DBI ${waitlist.plan} Plan`,
+                    subject: `Welcome to the Elite - Pincode Partner ${waitlist.plan} Plan`,
                     html: getBusinessSuitesWaitlistTemplate(waitlist.email)
                 });
             } catch (emailErr) {

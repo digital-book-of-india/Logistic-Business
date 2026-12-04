@@ -5,7 +5,7 @@ const getOTPTemplate = (otp) => {
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>DBI Verification Code</title>
+        <title>Pincode Partner Verification Code</title>
         <style>
             body {
                 font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
@@ -86,7 +86,7 @@ const getOTPTemplate = (otp) => {
                 <h1>Verification <span style="font-style: italic; opacity: 0.9;">Code</span></h1>
             </div>
             <div class="content">
-                <p>Welcome to the DBI Community! Use the following code to verify your official email address and unlock your business portal.</p>
+                <p>Welcome to the Pincode Partner Community! Use the following code to verify your official email address and unlock your business portal.</p>
                 <div class="otp-container">
                     <h2 class="otp-code">${otp}</h2>
                 </div>
@@ -96,7 +96,7 @@ const getOTPTemplate = (otp) => {
                 </p>
             </div>
             <div class="footer">
-                <p>© 2026 <span class="brand">DBI</span> - DIGITAL BOOK OF INDIA</p>
+                <p>© 2026 <span class="brand">Pincode Partner</span> - PINCODE PARTNER</p>
                 <p>Trusted Network of Verified Businesses</p>
             </div>
         </div>
@@ -112,7 +112,7 @@ const getRegistrationSuccessTemplate = (businessName) => {
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Registration Received - DBI Community</title>
+        <title>Registration Received - Pincode Partner Community</title>
         <style>
             body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f1f5f9; margin: 0; padding: 0; color: #0f172a; }
             .container { max-width: 600px; margin: 40px auto; background: #ffffff; border-radius: 24px; overflow: hidden; border: 1px solid #e2e8f0; box-shadow: 0 20px 40px rgba(15,23,42,0.08); }
@@ -133,7 +133,7 @@ const getRegistrationSuccessTemplate = (businessName) => {
             </div>
             <div class="content">
                 <p>Hello <strong>${businessName}</strong>,</p>
-                <p>Thank you for registering with the <strong>DBI (Digital Book of India) Community</strong>. Your application has been successfully received and is now in our verification queue.</p>
+                <p>Thank you for registering with the <strong>Pincode Partner (Pincode Partner) Community</strong>. Your application has been successfully received and is now in our verification queue.</p>
                 
                 <div class="highlight-box">
                     <p style="margin: 0; color: #0f172a; font-weight: 600;">Verification status: <span style="color: #d97706;">Pending Approval</span></p>
@@ -143,13 +143,13 @@ const getRegistrationSuccessTemplate = (businessName) => {
                 <p>Our team is manually and automatically checking your documents to ensure the integrity of our verified business network. Please wait for your business approval; we will notify you once the process is complete.</p>
                 
                 <div style="text-align: center; margin: 35px 0;">
-                    <a href="https://digitalbookofindia.com/login" style="background: #2563eb; color: #ffffff !important; padding: 16px 32px; border-radius: 12px; text-decoration: none; font-weight: 700; font-size: 14px; text-transform: uppercase; letter-spacing: 1px; display: inline-block; box-shadow: 0 10px 20px rgba(37, 99, 235, 0.3);">Login to Dashboard</a>
+                    <a href="https://pincodepartner.com/login" style="background: #2563eb; color: #ffffff !important; padding: 16px 32px; border-radius: 12px; text-decoration: none; font-weight: 700; font-size: 14px; text-transform: uppercase; letter-spacing: 1px; display: inline-block; box-shadow: 0 10px 20px rgba(37, 99, 235, 0.3);">Login to Dashboard</a>
                 </div>
 
                 <p>Thank you for your patience as we work to build a more secure and transparent digital marketplace.</p>
             </div>
             <div class="footer">
-                <p>© 2026 <span class="brand">DBI</span> - DIGITAL BOOK OF INDIA</p>
+                <p>© 2026 <span class="brand">Pincode Partner</span> - PINCODE PARTNER</p>
                 <p>Trusted Network of Verified Businesses</p>
             </div>
         </div>
@@ -165,7 +165,7 @@ const getRejectionTemplate = (businessName, reason) => {
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Application Status Update - DBI Community</title>
+        <title>Application Status Update - Pincode Partner Community</title>
         <style>
             body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f1f5f9; margin: 0; padding: 0; color: #0f172a; }
             .container { max-width: 600px; margin: 40px auto; background: #ffffff; border-radius: 24px; overflow: hidden; border: 1px solid #e2e8f0; box-shadow: 0 20px 40px rgba(15,23,42,0.08); }
@@ -192,7 +192,7 @@ const getRejectionTemplate = (businessName, reason) => {
             </div>
             <div class="content">
                 <p>Hello <strong>${businessName}</strong>,</p>
-                <p>Your application for the <strong>DBI Community</strong> has been reviewed. Unfortunately, we cannot approve it at this time due to the following reason(s):</p>
+                <p>Your application for the <strong>Pincode Partner Community</strong> has been reviewed. Unfortunately, we cannot approve it at this time due to the following reason(s):</p>
                 
                 <div class="reason-box">
                     <p style="margin: 0; color: #0f172a; font-weight: 600;">Reason for rejection:</p>
@@ -200,7 +200,7 @@ const getRejectionTemplate = (businessName, reason) => {
                 </div>
 
                 <div class="button-wrapper">
-                    <a href="https://digitalbookofindia.com/login" class="btn">Update My Details</a>
+                    <a href="https://pincodepartner.com/login" class="btn">Update My Details</a>
                 </div>
 
                 <div class="steps">
@@ -216,7 +216,7 @@ const getRejectionTemplate = (businessName, reason) => {
                 <p style="margin-top: 30px;">Our team will re-evaluate your application within 24 hours of resubmission.</p>
             </div>
             <div class="footer">
-                <p>© 2026 <span class="brand">DBI</span> - DIGITAL BOOK OF INDIA</p>
+                <p>© 2026 <span class="brand">Pincode Partner</span> - PINCODE PARTNER</p>
                 <p>Trusted Network of Verified Businesses</p>
             </div>
         </div>
@@ -233,7 +233,7 @@ const getClaimApprovedClaimerTemplate = (claimerName, businessName, resetLink) =
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Ownership Confirmed – DBI</title>
+        <title>Ownership Confirmed – Pincode Partner</title>
         <style>
             body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f1f5f9; margin: 0; padding: 0; color: #0f172a; }
             .container { max-width: 600px; margin: 40px auto; background: #ffffff; border-radius: 24px; overflow: hidden; border: 1px solid #e2e8f0; box-shadow: 0 20px 40px rgba(15,23,42,0.08); }
@@ -264,7 +264,7 @@ const getClaimApprovedClaimerTemplate = (claimerName, businessName, resetLink) =
             <div class="header">
                 <span class="trophy">🎉</span>
                 <h1>Ownership <span style="font-style:italic;opacity:0.9;">Confirmed</span></h1>
-                <p>Your claim has been reviewed and approved by DBI Admin</p>
+                <p>Your claim has been reviewed and approved by Pincode Partner Admin</p>
             </div>
             <div class="content">
                 <p>Hello <strong>${claimerName}</strong>,</p>
@@ -274,7 +274,7 @@ const getClaimApprovedClaimerTemplate = (claimerName, businessName, resetLink) =
                     <p>🏢 Business: <span>${businessName}</span></p>
                 </div>
 
-                <p>You are now the <strong>verified owner</strong> of this business on DBI. To secure your account and gain full access to your business dashboard, you must reset your password immediately using the link below.</p>
+                <p>You are now the <strong>verified owner</strong> of this business on Pincode Partner. To secure your account and gain full access to your business dashboard, you must reset your password immediately using the link below.</p>
 
                 <div class="btn-wrapper">
                     <a href="${resetLink}" class="btn">🔐 Reset My Password</a>
@@ -288,7 +288,7 @@ const getClaimApprovedClaimerTemplate = (claimerName, businessName, resetLink) =
                     <h3>Next Steps</h3>
                     <ol>
                         <li>Click <strong>Reset My Password</strong> above to set a new password.</li>
-                        <li>Log in to your DBI Business Dashboard.</li>
+                        <li>Log in to your Pincode Partner Business Dashboard.</li>
                         <li>Review and update your business profile information.</li>
                         <li>Enable <strong>Two-Factor Authentication (2FA)</strong> for extra security.</li>
                     </ol>
@@ -297,7 +297,7 @@ const getClaimApprovedClaimerTemplate = (claimerName, businessName, resetLink) =
                 <p style="font-size:13px; color: #64748b;">If you did not submit this claim or believe this is an error, please contact our support team immediately.</p>
             </div>
             <div class="footer">
-                <p>© 2026 <span class="brand">DBI</span> — DIGITAL BOOK OF INDIA</p>
+                <p>© 2026 <span class="brand">Pincode Partner</span> — PINCODE PARTNER</p>
                 <p>Trusted Network of Verified Businesses</p>
             </div>
         </div>
@@ -314,7 +314,7 @@ const getClaimRejectedClaimerTemplate = (claimerName, businessName, reason) => {
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Claim Status Update – DBI</title>
+        <title>Claim Status Update – Pincode Partner</title>
         <style>
             body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f1f5f9; margin: 0; padding: 0; color: #0f172a; }
             .container { max-width: 600px; margin: 40px auto; background: #ffffff; border-radius: 24px; overflow: hidden; border: 1px solid #e2e8f0; box-shadow: 0 20px 40px rgba(15,23,42,0.08); }
@@ -359,7 +359,7 @@ const getClaimRejectedClaimerTemplate = (claimerName, businessName, reason) => {
                 <p style="font-size:13px; color: #64748b;">If you were not the one who submitted this claim, please disregard this email. No action has been taken on your account.</p>
             </div>
             <div class="footer">
-                <p>© 2026 <span class="brand">DBI</span> — DIGITAL BOOK OF INDIA</p>
+                <p>© 2026 <span class="brand">Pincode Partner</span> — PINCODE PARTNER</p>
                 <p>Trusted Network of Verified Businesses</p>
             </div>
         </div>
@@ -376,7 +376,7 @@ const getClaimApprovedOwnerAlertTemplate = (businessName, claimerName) => {
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Business Ownership Transferred – DBI</title>
+        <title>Business Ownership Transferred – Pincode Partner</title>
         <style>
             body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f1f5f9; margin: 0; padding: 0; color: #0f172a; }
             .container { max-width: 600px; margin: 40px auto; background: #ffffff; border-radius: 24px; overflow: hidden; border: 1px solid #e2e8f0; box-shadow: 0 20px 40px rgba(15,23,42,0.08); }
@@ -402,10 +402,10 @@ const getClaimApprovedOwnerAlertTemplate = (businessName, claimerName) => {
             <div class="header">
                 <span class="icon">⚠️</span>
                 <h1>Ownership <span style="font-style:italic;opacity:0.9;">Transferred</span></h1>
-                <p>Administrative notice regarding your DBI business listing</p>
+                <p>Administrative notice regarding your Pincode Partner business listing</p>
             </div>
             <div class="content">
-                <p>This is an <strong>official notice</strong> from DBI Admin.</p>
+                <p>This is an <strong>official notice</strong> from Pincode Partner Admin.</p>
 
                 <div class="alert-box">
                     <p>🏢 Business: <span>${businessName}</span></p>
@@ -416,13 +416,13 @@ const getClaimApprovedOwnerAlertTemplate = (businessName, claimerName) => {
 
                 <div class="info-box">
                     <h3>What happened</h3>
-                    <p>A verified claim was submitted and approved through the DBI platform. The new owner's credentials have been activated and the business profile is now under their management. This is an automated administrative notice for your records.</p>
+                    <p>A verified claim was submitted and approved through the Pincode Partner platform. The new owner's credentials have been activated and the business profile is now under their management. This is an automated administrative notice for your records.</p>
                 </div>
 
-                <p style="font-size:13px; color: #64748b;">If you believe this transfer was made in error, please contact DBI support immediately with your business registration documents.</p>
+                <p style="font-size:13px; color: #64748b;">If you believe this transfer was made in error, please contact Pincode Partner support immediately with your business registration documents.</p>
             </div>
             <div class="footer">
-                <p>© 2026 <span class="brand">DBI</span> — DIGITAL BOOK OF INDIA</p>
+                <p>© 2026 <span class="brand">Pincode Partner</span> — PINCODE PARTNER</p>
                 <p>Trusted Network of Verified Businesses</p>
             </div>
         </div>
@@ -439,7 +439,7 @@ const getClaimRejectedOwnerAlertTemplate = (businessName, claimerName) => {
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Claim Attempt Rejected – DBI</title>
+        <title>Claim Attempt Rejected – Pincode Partner</title>
         <style>
             body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f1f5f9; margin: 0; padding: 0; color: #0f172a; }
             .container { max-width: 600px; margin: 40px auto; background: #ffffff; border-radius: 24px; overflow: hidden; border: 1px solid #e2e8f0; box-shadow: 0 20px 40px rgba(15,23,42,0.08); }
@@ -468,14 +468,14 @@ const getClaimRejectedOwnerAlertTemplate = (businessName, claimerName) => {
                 <p>A claim attempt on your listing was reviewed and rejected</p>
             </div>
             <div class="content">
-                <p>This is an <strong>official security notice</strong> from DBI Admin.</p>
+                <p>This is an <strong>official security notice</strong> from Pincode Partner Admin.</p>
 
                 <div class="safe-box">
                     <p>🏢 Business: <span>${businessName}</span></p>
                     <p style="margin-top:8px;">🚫 Attempted by: <span>${claimerName}</span></p>
                 </div>
 
-                <p>Someone recently submitted an ownership claim for your business listing on DBI. After a thorough review, our admin team has <strong style="color:#60a5fa;">rejected the claim</strong>. Your business remains safely under your ownership — no changes have been made to your account.</p>
+                <p>Someone recently submitted an ownership claim for your business listing on Pincode Partner. After a thorough review, our admin team has <strong style="color:#60a5fa;">rejected the claim</strong>. Your business remains safely under your ownership — no changes have been made to your account.</p>
 
                 <div class="info-box">
                     <h3>You are still the owner</h3>
@@ -485,7 +485,7 @@ const getClaimRejectedOwnerAlertTemplate = (businessName, claimerName) => {
                 <p style="font-size:13px; color: #64748b;">If you have any concerns about the security of your account, we recommend enabling Two-Factor Authentication (2FA) from your business dashboard.</p>
             </div>
             <div class="footer">
-                <p>© 2026 <span class="brand">DBI</span> — DIGITAL BOOK OF INDIA</p>
+                <p>© 2026 <span class="brand">Pincode Partner</span> — PINCODE PARTNER</p>
                 <p>Trusted Network of Verified Businesses</p>
             </div>
         </div>
@@ -501,7 +501,7 @@ const getUserNotificationTemplate = (userName, title, message, icon = '🔔', co
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>${title} - DBI</title>
+        <title>${title} - Pincode Partner</title>
         <style>
             body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f8fafc; margin: 0; padding: 0; color: #1e293b; }
             .container { max-width: 600px; margin: 40px auto; background: #ffffff; border-radius: 24px; overflow: hidden; border: 1px solid #e2e8f0; box-shadow: 0 10px 25px rgba(0,0,0,0.05); }
@@ -547,14 +547,14 @@ const getUserNotificationTemplate = (userName, title, message, icon = '🔔', co
                 ${disclaimer ? `<p class="disclaimer">${disclaimer}</p>` : ''}
 
                 <div style="text-align: center; margin: 35px 0;">
-                    <a href="https://digitalbookofindia.com/login" style="background: ${color}; color: #ffffff !important; padding: 16px 32px; border-radius: 12px; text-decoration: none; font-weight: 700; font-size: 14px; text-transform: uppercase; letter-spacing: 1px; display: inline-block; box-shadow: 0 10px 20px rgba(0,0,0,0.1);">Go to Account</a>
+                    <a href="https://pincodepartner.com/login" style="background: ${color}; color: #ffffff !important; padding: 16px 32px; border-radius: 12px; text-decoration: none; font-weight: 700; font-size: 14px; text-transform: uppercase; letter-spacing: 1px; display: inline-block; box-shadow: 0 10px 20px rgba(0,0,0,0.1);">Go to Account</a>
                 </div>
 
                 <p style="margin-top: 20px;">If you have any questions regarding this notification, please feel free to reach out to our support team.</p>
-                <p>Thank you for being a valued member of the DBI Community.</p>
+                <p>Thank you for being a valued member of the Pincode Partner Community.</p>
             </div>
             <div class="footer">
-                <p>© 2026—2027 <span class="brand">DBI</span> — DIGITAL BOOK OF INDIA</p>
+                <p>© 2026—2027 <span class="brand">Pincode Partner</span> — PINCODE PARTNER</p>
                 <p>Ensuring Security and Excellence</p>
             </div>
         </div>
@@ -570,7 +570,7 @@ const getResetOTPTemplate = (userName, otp) => {
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Reset Your Password - DBI</title>
+        <title>Reset Your Password - Pincode Partner</title>
         <style>
             body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f0f2f5; margin: 0; padding: 0; color: #1c1e21; }
             .wrapper { width: 100%; table-layout: fixed; background-color: #f0f2f5; padding-bottom: 40px; }
@@ -594,7 +594,7 @@ const getResetOTPTemplate = (userName, otp) => {
             <div class="main">
                 <div class="header">
                     <h1>RECOVERY</h1>
-                    <p>DIGITAL BOOK OF INDIA</p>
+                    <p>PINCODE PARTNER</p>
                 </div>
                 <div class="content">
                     <h2>Hello, ${userName}</h2>
@@ -608,7 +608,7 @@ const getResetOTPTemplate = (userName, otp) => {
                     <p class="security-note">If you did not request this password reset, please secure your account or contact our support team immediately.</p>
                 </div>
                 <div class="footer">
-                    <p>© 2026—2027 <b>DBI</b> — Digital Book of India</p>
+                    <p>© 2026—2027 <b>Pincode Partner</b> — Pincode Partner</p>
                     <p>Securing the future of Indian Commerce</p>
                 </div>
             </div>
@@ -625,7 +625,7 @@ const getWalletPinResetOTPTemplate = (userName, otp) => {
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Wallet Security Alert - DBI</title>
+        <title>Wallet Security Alert - Pincode Partner</title>
         <style>
             body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f1f5f9; margin: 0; padding: 0; color: #0f172a; }
             .container { max-width: 600px; margin: 40px auto; background: #ffffff; border-radius: 32px; overflow: hidden; border: 1px solid #e2e8f0; box-shadow: 0 30px 60px rgba(0,0,0,0.5); }
@@ -658,7 +658,7 @@ const getWalletPinResetOTPTemplate = (userName, otp) => {
                 <p class="warn">If you did not request this OTP, DO NOT share it with anyone. Your wallet balance is secure.</p>
             </div>
             <div class="footer">
-                <p>© 2026—2027 <b>DBI</b> — Digital Book of India</p>
+                <p>© 2026—2027 <b>Pincode Partner</b> — Pincode Partner</p>
                 <p>The Most Secure Way to Pay</p>
             </div>
         </div>
@@ -674,7 +674,7 @@ const getBusinessSuitesWaitlistTemplate = (email) => {
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Welcome to the Elite - DBI Business Suites</title>
+        <title>Welcome to the Elite - Pincode Partner Business Suites</title>
         <style>
             body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f1f5f9; margin: 0; padding: 0; color: #0f172a; }
             .container { max-width: 600px; margin: 40px auto; background: #ffffff; border-radius: 32px; overflow: hidden; border: 1px solid #e2e8f0; box-shadow: 0 30px 60px rgba(0,0,0,0.5); }
@@ -701,7 +701,7 @@ const getBusinessSuitesWaitlistTemplate = (email) => {
                 <p>We will notify you as soon as we begin onboarding the next batch of enterprise partners. Thank you for choosing excellence.</p>
             </div>
             <div class="footer">
-                <p>© 2026—2027 <span class="brand">DBI</span> — Digital Book of India</p>
+                <p>© 2026—2027 <span class="brand">Pincode Partner</span> — Pincode Partner</p>
                 <p>The Future of Enterprise Operations</p>
             </div>
         </div>
@@ -717,7 +717,7 @@ const getBusinessSuitesApplicationTemplate = (data) => {
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Application Received - DBI Business Suites</title>
+        <title>Application Received - Pincode Partner Business Suites</title>
         <style>
             body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f1f5f9; margin: 0; padding: 0; color: #0f172a; }
             .container { max-width: 600px; margin: 40px auto; background: #ffffff; border-radius: 32px; overflow: hidden; border: 1px solid #e2e8f0; box-shadow: 0 30px 60px rgba(0,0,0,0.5); }
@@ -777,7 +777,7 @@ const getBusinessSuitesApplicationTemplate = (data) => {
                 </div>
             </div>
             <div class="footer">
-                <p>© 2026—2027 <span class="brand">DBI</span> — Digital Book of India</p>
+                <p>© 2026—2027 <span class="brand">Pincode Partner</span> — Pincode Partner</p>
                 <p>Enterprise Solutions Division</p>
             </div>
         </div>

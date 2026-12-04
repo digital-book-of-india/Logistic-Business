@@ -225,7 +225,7 @@ export default function ReviewClient() {
                                             Share Your <span className="text-[#2563eb]">Experience</span>
                                         </h1>
                                         <p className="mt-2.5 text-xs sm:text-sm text-slate-600 max-w-md mx-auto leading-relaxed font-medium">
-                                            How has Digital Book of India helped you connect and grow? Let others learn from your verified journey.
+                                            How has Pincode Partner helped you connect and grow? Let others learn from your verified journey.
                                         </p>
                                     </div>
 

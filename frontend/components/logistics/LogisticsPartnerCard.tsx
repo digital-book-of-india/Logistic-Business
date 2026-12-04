@@ -60,7 +60,7 @@ export type LogisticsListingCard = {
 
 // The cheapest / most representative indicative rate to show on the card.
 // Pricing is always labelled indicative — never shown as a final quote
-// (per the DBI Logistics Forms & Pricing Specification safeguards).
+// (per the Pincode Partner Logistics Forms & Pricing Specification safeguards).
 export const pricingHeadline = (entries: any[] = []) => {
     if (!entries.length) return { label: "Request a quote", detail: null as string | null };
     const withAmount = entries.find((e) => e.rateType === "Fixed price" || e.rateType === "Starting from");

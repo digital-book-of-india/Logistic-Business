@@ -24,7 +24,7 @@ const StepCertificateSuccess: React.FC<StepCertificateSuccessProps> = ({
     if (certificateUrl) {
       const link = document.createElement('a');
       link.href = certificateUrl;
-      link.download = `${businessName || 'DBI'}-certificate.pdf`;
+      link.download = `${businessName || 'Pincode Partner'}-certificate.pdf`;
       document.body.appendChild(link);
       link.click();
       document.body.removeChild(link);
@@ -90,8 +90,8 @@ const StepCertificateSuccess: React.FC<StepCertificateSuccessProps> = ({
             </h3>
             <p className="text-sm font-semibold text-slate-700">
               {isHi
-                ? "डिजिटल बुक ऑफ इंडिया द्वारा सत्यापित"
-                : "Verified by Digital Book of India"}
+                ? "पिनकोड पार्टनर द्वारा सत्यापित"
+                : "Verified by Pincode Partner"}
             </p>
           </div>
         </div>

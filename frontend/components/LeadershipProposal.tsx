@@ -331,14 +331,14 @@ export default function LeadershipProposal({
                     <div className="absolute -bottom-24 -left-16 w-56 h-56 rounded-full border-[18px] border-white/5 pointer-events-none" />
                     <div className="relative z-10">
                         <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 border border-white/15 text-[#93c5fd] text-[11px] font-extrabold uppercase tracking-[0.18em] mb-5">
-                            <Crown size={13} /> Top 1% of the DBI Guild
+                            <Crown size={13} /> Top 1% of the Pincode Partner Guild
                         </span>
                         <h3 className="text-2xl sm:text-4xl lg:text-5xl font-black tracking-tight leading-tight mb-5">
                             Evolving the <span className="font-serif italic font-normal text-[#93c5fd]">National Ecosystem</span>
                         </h3>
                         <p className="text-sm sm:text-base text-slate-300 font-medium mb-8 max-w-2xl mx-auto leading-relaxed">
                             {level} Leadership is a strategic appointment for high-qualified industry veterans.
-                            You represent the top 1% of the DBI Guild, driving regional growth and industrial standards.
+                            You represent the top 1% of the Pincode Partner Guild, driving regional growth and industrial standards.
                         </p>
                         <Link
                             href="/contact"

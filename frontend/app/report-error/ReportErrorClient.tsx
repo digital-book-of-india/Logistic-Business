@@ -97,7 +97,7 @@ export default function ReportErrorClient() {
                             </h1>
                             <p className="mt-4 text-sm sm:text-base font-medium text-slate-600 leading-relaxed max-w-xl mx-auto">
                                 Help us keep our business listings accurate. If you found incorrect information, please let us know below, or email{" "}
-                                <ObfuscatedEmail user="report" domain="digitalbookofindia.com" className="text-[#2563eb] font-semibold underline decoration-blue-300 underline-offset-2 hover:decoration-[#2563eb]" />.
+                                <ObfuscatedEmail user="report" domain="pincodepartner.com" className="text-[#2563eb] font-semibold underline decoration-blue-300 underline-offset-2 hover:decoration-[#2563eb]" />.
                             </p>
                         </motion.header>
 

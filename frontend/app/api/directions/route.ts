@@ -12,7 +12,7 @@ export async function GET(request: Request) {
     // Mappls has live traffic for Indian roads (Mapbox has none on most side roads)
     const MAPPLS_KEY = process.env.MAPPLS_REST_KEY || '';
     // the static key is domain-restricted; server calls must present the registered domain
-    const MAPPLS_REFERER = process.env.MAPPLS_REFERER || 'https://digitalbookofindia.com/';
+    const MAPPLS_REFERER = process.env.MAPPLS_REFERER || 'https://pincodepartner.com/';
     if (!MAPPLS_KEY) {
         return NextResponse.json({ error: 'Missing Mappls Key' }, { status: 500 });
     }

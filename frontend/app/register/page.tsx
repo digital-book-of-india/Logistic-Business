@@ -5,7 +5,7 @@ import { SITE_URL } from "@/lib/schema";
 
 export const metadata: Metadata = {
     title: "Register",
-    description: "Create a Digital Book of India account.",
+    description: "Create a Pincode Partner account.",
     alternates: { canonical: `${SITE_URL}/register` },
     robots: { index: false, follow: true },
 };

@@ -92,7 +92,7 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
         return {
             title: "Business Listing",
             description:
-                "Verified business listing on Digital Book of India — Bharat's premium digital directory.",
+                "Verified business listing on Pincode Partner — Bharat's premium digital directory.",
             alternates: { canonical: url },
         };
     }
@@ -100,7 +100,7 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
     const name = business.brandName || business.businessName || "Business Listing";
     const rawDescription =
         (business.description && stripUnbackedVerified(business.description, business.isVerified)) ||
-        `${name} on Digital Book of India — business listing with contact details, location and services${business.city ? ` in ${business.city}` : ""}.`;
+        `${name} on Pincode Partner — business listing with contact details, location and services${business.city ? ` in ${business.city}` : ""}.`;
     const description = rawDescription.length > 160 ? `${rawDescription.slice(0, 157)}...` : rawDescription;
     const image = resolveImageUrl(business);
     const url = `${SITE_URL}/business/${businessPathSegment(id, name)}`;
@@ -116,7 +116,7 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
             title: name,
             description,
             url,
-            siteName: "Digital Book of India",
+            siteName: "Pincode Partner",
             images: [{ url: image, width: 1200, height: 630, alt: name }],
             type: "website",
         },
@@ -143,8 +143,8 @@ function buildJsonLd(business: BusinessData, id: string) {
         name,
         url,
         image,
-        // The listing is part of the DBI website. (Do NOT set `brand` to the DBI
-        // Organization: that would say the business itself is branded "Digital Book of India".)
+        // The listing is part of the Pincode Partner website. (Do NOT set `brand` to the Pincode Partner
+        // Organization: that would say the business itself is branded "Pincode Partner".)
         isPartOf: { "@id": WEBSITE_ID },
         ...(hours.length ? { openingHoursSpecification: hours } : {}),
         ...(business.description

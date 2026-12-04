@@ -2,11 +2,11 @@ const ProductPricing = require('../models/ProductPricing');
 
 const KEYS = ['hercare', 'rakshak', 'medimate', 'tripkhata', 'yaaddilao'];
 const NAMES = {
-  hercare: 'DBI HerCare',
-  rakshak: 'DBI Rakshak',
-  medimate: 'DBI MediMate',
-  tripkhata: 'DBI TripKhata',
-  yaaddilao: 'DBI YaadDilao'
+  hercare: 'Pincode Partner HerCare',
+  rakshak: 'Pincode Partner Rakshak',
+  medimate: 'Pincode Partner MediMate',
+  tripkhata: 'Pincode Partner TripKhata',
+  yaaddilao: 'Pincode Partner YaadDilao'
 };
 const str = (v, max) => (typeof v === 'string' ? v.trim().slice(0, max) : '');
 
@@ -40,9 +40,9 @@ exports.pricingPrompt = async () => {
     if (!p.price) return `- ${NAMES[k]}: pricing is COMING SOON (not announced yet).`;
     return `- ${NAMES[k]}: ${p.price}${p.period ? ' ' + p.period : ''}${p.note ? ' (' + p.note + ')' : ''}.`;
   });
-  return `PRICING of the DBI everyday apps (authoritative, overrides anything else; these apps are NOT free):
+  return `PRICING of the Pincode Partner everyday apps (authoritative, overrides anything else; these apps are NOT free):
 ${lines.join('\n')}
-- Only quote a price exactly as listed above. If it says COMING SOON, say pricing is coming soon and the DBI team will announce it; never guess, estimate or call the app free.
+- Only quote a price exactly as listed above. If it says COMING SOON, say pricing is coming soon and the Pincode Partner team will announce it; never guess, estimate or call the app free.
 `;
 };
 

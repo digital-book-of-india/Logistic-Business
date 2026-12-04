@@ -20,7 +20,8 @@
 const dns = require('dns');
 
 // MongoDB SRV DNS resolution fix
-dns.setServers(['8.8.8.8', '1.1.1.1']);
+// Disabled: public DNS times out on this network, so Atlas SRV lookup never resolves
+// dns.setServers(['8.8.8.8', '1.1.1.1']);
 
 const mongoose = require('mongoose');
 

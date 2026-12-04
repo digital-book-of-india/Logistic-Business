@@ -22,7 +22,7 @@ const poppins = Poppins({
     variable: "--font-poppins",
 });
 
-const SITE_URL = "https://digitalbookofindia.com";
+const SITE_URL = "https://pincodepartner.com";
 const GA_ID = process.env.NEXT_PUBLIC_GA_ID;
 const GTM_ID = process.env.NEXT_PUBLIC_GTM_ID;
 
@@ -42,29 +42,29 @@ export const viewport = {
 
 export const metadata: Metadata = {
     title: {
-        default: "Digital Book of Logistics | India's Verified Logistics & Freight Network",
-        template: "%s | Digital Book of Logistics",
+        default: "Pincode Partner | India's Verified Logistics & Freight Network",
+        template: "%s | Pincode Partner",
     },
     description:
-        "Digital Book of Logistics is India's verified logistics network connecting shippers with transporters, FTL/PTL fleet operators, warehouses, and courier partners.",
+        "Pincode Partner is India's verified logistics network connecting shippers with transporters, FTL/PTL fleet operators, warehouses, and courier partners.",
     keywords: [
-        "Digital Book of Logistics",
+        "Pincode Partner",
         "Indian logistics directory",
         "FTL PTL freight India",
         "verified transporters near me",
         "warehousing and 3PL India",
     ],
     openGraph: {
-        title: "Digital Book of Logistics | India's Verified Logistics & Freight Network",
+        title: "Pincode Partner | India's Verified Logistics & Freight Network",
         description: "India's verified logistics directory for freight, warehousing, courier, and fleet partners.",
         url: SITE_URL,
-        siteName: "Digital Book of Logistics",
+        siteName: "Pincode Partner",
         images: [
             {
                 url: "/assets/og-image.jpg",
                 width: 1200,
                 height: 630,
-                alt: "Digital Book of Logistics — Track, Connect, Deliver",
+                alt: "Pincode Partner — Track, Connect, Deliver",
             },
         ],
         locale: "en_IN",
@@ -72,7 +72,7 @@ export const metadata: Metadata = {
     },
     twitter: {
         card: "summary_large_image",
-        title: "Digital Book of Logistics | India's Verified Logistics & Freight Network",
+        title: "Pincode Partner | India's Verified Logistics & Freight Network",
         description: "India's verified logistics directory for freight, warehousing, courier, and fleet partners.",
         images: ["/assets/og-image.jpg"],
     },
@@ -103,7 +103,7 @@ export const metadata: Metadata = {
 // Stable @id anchors so every other schema on the site (LocalBusiness, FAQPage,
 // AboutPage, ContactPage, CollectionPage, etc.) can reference the same Organization
 // and WebSite entities instead of restating them — this is what lets AI crawlers
-// resolve "Digital Book of India" as one consistent entity across the whole graph.
+// resolve "Pincode Partner" as one consistent entity across the whole graph.
 const ORG_ID = `${SITE_URL}/#organization`;
 const WEBSITE_ID = `${SITE_URL}/#website`;
 
@@ -111,7 +111,7 @@ const organizationJsonLd = {
     "@context": "https://schema.org",
     "@type": "Organization",
     "@id": ORG_ID,
-    name: "Digital Book of Logistics",
+    name: "Pincode Partner",
     alternateName: "Logistics",
     url: SITE_URL,
     logo: {
@@ -121,7 +121,7 @@ const organizationJsonLd = {
         height: 512,
     },
     description:
-        "Digital Book of Logistics is India's verified logistics directory connecting shippers with transporters, warehouses, and courier partners.",
+        "Pincode Partner is India's verified logistics directory connecting shippers with transporters, warehouses, and courier partners.",
     email: "contact@digitalbookofindia.com",
     telephone: "+919818073779",
     foundingDate: "2026-02",
@@ -151,7 +151,7 @@ const websiteJsonLd = {
     "@context": "https://schema.org",
     "@type": "WebSite",
     "@id": WEBSITE_ID,
-    name: "Digital Book of Logistics",
+    name: "Pincode Partner",
     url: SITE_URL,
     inLanguage: "en-IN",
     publisher: { "@id": ORG_ID },
@@ -233,7 +233,7 @@ export default function RootLayout({
                             const fixImages = () => {
                                 document.querySelectorAll('img').forEach(img => {
                                     if (img.src && img.src.includes('favicon.svg') && !img.alt) {
-                                        img.alt = 'Digital Book of Logistics Favicon';
+                                        img.alt = 'Pincode Partner Favicon';
                                     }
                                 });
                             };

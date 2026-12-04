@@ -117,7 +117,7 @@ exports.verifyRecharge = async (req, res) => {
             // Send Push Notification
             await sendPushNotification(transaction.userId, {
                 title: 'Wallet Recharged! 💰',
-                body: `₹${transaction.amount.toFixed(2)} has been successfully added to your DBI Wallet. Your new balance is ₹${wallet.balance.toFixed(2)}.`,
+                body: `₹${transaction.amount.toFixed(2)} has been successfully added to your Pincode Partner Wallet. Your new balance is ₹${wallet.balance.toFixed(2)}.`,
                 type: 'Payment',
                 data: { type: 'WALLET_RECHARGE', balance: wallet.balance.toString() }
             });
@@ -212,7 +212,7 @@ exports.forgotPin = async (req, res) => {
         // Send Email
         await sendEmail({
             email: user.email,
-            subject: 'Wallet PIN Reset OTP - DBI',
+            subject: 'Wallet PIN Reset OTP - Pincode Partner',
             html: getWalletPinResetOTPTemplate(user.fullname || 'User', otp)
         });
 

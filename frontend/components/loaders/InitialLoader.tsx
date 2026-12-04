@@ -99,7 +99,7 @@ export default function InitialLoader() {
                     {/* Text Content */}
                     <div className="text-center relative z-10 w-full px-4">
                         <h2 className="text-2xl sm:text-3xl md:text-4xl font-display font-black uppercase tracking-[0.25em] sm:tracking-[0.3em] mb-3 text-[#0d1d3a]">
-                            Digital Book
+                            Pincode Partner
                         </h2>
                         <div className="flex items-center justify-center gap-3">
                             <motion.div

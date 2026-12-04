@@ -53,6 +53,8 @@ if (process.env.NODE_ENV === 'development') {
 
 // Configure CORS origins with robust matching
 const defaultOrigins = [
+  'https://pincodepartner.com',
+  'https://www.pincodepartner.com',
   'https://digitalbookofindia.com',
   'https://www.digitalbookofindia.com',
   'https://form.digitalbookofindia.com',
@@ -82,6 +84,8 @@ app.use(
     origin: function (origin, callback) {
       if (!origin) return callback(null, true);
       const isAllowedDomain =
+        origin === 'https://pincodepartner.com' ||
+        origin.endsWith('.pincodepartner.com') ||
         origin.endsWith('digitalbookofindia.com') ||
         origin.includes('localhost') ||
         origin.includes('127.0.0.1');
@@ -141,7 +145,6 @@ const mainCategories = require('./routes/mainCategoryRoutes');
 const categories = require('./routes/categoryRoutes');
 const subcategories = require('./routes/subcategoryRoutes');
 const features = require('./routes/featureRoutes');
-const solutions = require('./routes/solutionRoutes');
 const business = require('./routes/businessRoutes');
 const pageDetails = require('./routes/pageDetailRoutes');
 const contact = require('./routes/contactRoutes');
@@ -166,7 +169,6 @@ const partner = require('./routes/partnerRoutes');
 const newsletter = require('./routes/newsletterRoutes');
 const offers = require('./routes/offerRoutes');
 const eventEnquiries = require('./routes/eventEnquiryRoutes');
-const news = require('./routes/newsRoutes');
 const shifts = require('./routes/shiftRoutes');
 const social = require('./routes/socialRoutes');
 const socialAdmin = require('./routes/socialAdminRoutes');
@@ -178,7 +180,6 @@ const { startLiveListingWorker } = require('./utils/liveListingWorker');
 mainCategories.use('/:mainCategoryId/main-subcategories', mainSubcategories);
 categories.use('/:categoryId/subcategories', subcategories);
 categories.use('/:categoryId/features', features);
-categories.use('/:categoryId/solutions', solutions);
 
 // Mount routers
 app.use('/api/auth', auth);
@@ -187,7 +188,6 @@ app.use('/api/categories', categories);
 app.use('/api/main-subcategories', mainSubcategories);
 app.use('/api/subcategories', subcategories);
 app.use('/api/features', features);
-app.use('/api/solutions', solutions);
 app.use('/api/business', business);
 app.use('/api/page-details', pageDetails);
 app.use('/api/contact', contact);
@@ -219,13 +219,12 @@ app.use('/api/security-enquiries', rateLimiter(30, 60), require('./routes/securi
 app.use('/api/creator-enquiries', rateLimiter(30, 60), require('./routes/creatorEnquiryRoutes'));
 app.use('/api/product-pricing', rateLimiter(120, 60), require('./routes/productPricingRoutes'));
 app.use('/api/v1/infra', require('./routes/infraRoutes'));
-app.use('/api/news', news);
 app.use('/api/shifts', shifts);
 app.use('/api/social', social);
 app.use('/api/admin/social', socialAdmin);
 app.use('/api/chat', require('./routes/chatRoutes'));
 
-// DBI AI Grok Bot Endpoints
+// Pincode Partner AI Grok Bot Endpoints
 app.use('/api/bot', botRoutes);
 app.use('/api/bot/admin', botAdminRoutes);
 
@@ -249,7 +248,7 @@ app.get('/api/my-ip', async (req, res) => {
 });
 
 app.get('/', (req, res) => {
-  res.json({ service: 'Digital Book of India API', status: 'operational' });
+  res.json({ service: 'Pincode Partner API', status: 'operational' });
 });
 
 const PORT = process.env.PORT || 5001;

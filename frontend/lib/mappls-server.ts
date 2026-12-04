@@ -2,7 +2,7 @@
 // never sent to the browser. It is domain-restricted in the Mappls console, so every call
 // presents the registered domain.
 const MAPPLS_KEY = process.env.MAPPLS_REST_KEY || '';
-const MAPPLS_REFERER = process.env.MAPPLS_REFERER || 'https://digitalbookofindia.com/';
+const MAPPLS_REFERER = process.env.MAPPLS_REFERER || 'https://pincodepartner.com/';
 
 export const hasMapplsKey = () => !!MAPPLS_KEY;
 

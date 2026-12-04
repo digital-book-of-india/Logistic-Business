@@ -265,7 +265,7 @@ async function generateInvoice({ customerName, customerAddress, customerGSTIN, p
         doc.font('Helvetica-Bold').fontSize(9).fillColor('#ffffff')
             .text('DIGITAL BOOK OF INDIA PRIVATE LIMITED', M, 802, { width: INNER, align: 'center' });
         doc.font('Helvetica').fontSize(7.5).fillColor('rgba(255,255,255,0.45)')
-            .text('Trusted Network of Verified Businesses  •  digitalbookofindia.com', M, 816, { width: INNER, align: 'center' });
+            .text('Trusted Network of Verified Businesses  •  pincodepartner.com', M, 816, { width: INNER, align: 'center' });
 
         doc.end();
 

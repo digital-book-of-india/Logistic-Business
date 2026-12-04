@@ -12,10 +12,10 @@ const str = (v, max = 500) => (typeof v === 'string' ? v.trim().slice(0, max) : 
 const esc = (v) => String(v).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
 const PRODUCT_LABEL = {
-  counterguard: 'DBI CounterGuard',
-  watchguard: 'DBI WatchGuard',
-  both: 'DBI CounterGuard + DBI WatchGuard',
-  unsure: 'DBI CounterGuard / WatchGuard'
+  counterguard: 'Pincode Partner CounterGuard',
+  watchguard: 'Pincode Partner WatchGuard',
+  both: 'Pincode Partner CounterGuard + Pincode Partner WatchGuard',
+  unsure: 'Pincode Partner CounterGuard / WatchGuard'
 };
 
 // Product pages: an enquiry about "both" or "not sure" shows up in BOTH product lists so nothing is missed.
@@ -26,12 +26,12 @@ const PRODUCT_FILTER = {
 
 const confirmationHtml = (doc) => `
 <div style="font-family:Arial,sans-serif;max-width:560px;margin:auto;border:1px solid #e2e8f0;border-radius:12px;overflow:hidden">
-  <div style="background:#0066FF;color:#fff;padding:20px 24px"><h2 style="margin:0">Digital Book of India</h2></div>
+  <div style="background:#0066FF;color:#fff;padding:20px 24px"><h2 style="margin:0">Pincode Partner</h2></div>
   <div style="padding:24px;color:#334155;font-size:15px;line-height:1.6">
     <p>Hi ${esc(doc.name)},</p>
     <p>Thank you for your interest in <b>${esc(PRODUCT_LABEL[doc.product])}</b>. We have received your enquiry.</p>
     <p>Pricing is different for each product and shop, so our team will contact you on <b>${esc(doc.phone)}</b> with the pricing and details.</p>
-    <p style="margin-top:24px">Regards,<br/>Team Digital Book of India<br/><a href="mailto:contact@digitalbookofindia.com">contact@digitalbookofindia.com</a></p>
+    <p style="margin-top:24px">Regards,<br/>Team Pincode Partner<br/><a href="mailto:contact@digitalbookofindia.com">contact@digitalbookofindia.com</a></p>
   </div>
 </div>`;
 
@@ -77,7 +77,7 @@ exports.submitEnquiry = async (req, res) => {
     // Confirmation email to the customer (non-blocking)
     sendEmail({
       email: doc.email,
-      subject: `We received your ${PRODUCT_LABEL[product]} enquiry - Digital Book of India`,
+      subject: `We received your ${PRODUCT_LABEL[product]} enquiry - Pincode Partner`,
       html: confirmationHtml(doc)
     }).catch((e) => console.error('[SECURITY ENQUIRY] Confirmation email failed:', e.message));
 

@@ -10,7 +10,7 @@ const getContactThankYouEmail = ({ name, subject, message }) => `
 
     <div style="text-align:center;margin-bottom:30px;">
       <h1 style="color:#10b981;margin:0;font-size:28px;">📩 Message Received!</h1>
-      <p style="color:#94a3b8;margin-top:8px;font-size:14px;">Digital Book of India — Support Team</p>
+      <p style="color:#94a3b8;margin-top:8px;font-size:14px;">Pincode Partner — Support Team</p>
     </div>
 
     <p style="font-size:16px;line-height:1.7;color:rgba(255,255,255,0.85);">Dear <strong>${name}</strong>,</p>
@@ -47,7 +47,7 @@ const getContactThankYouEmail = ({ name, subject, message }) => `
     </p>
 
     <div style="text-align:center;margin:32px 0 16px;">
-      <a href="https://digitalbookofindia.com" 
+      <a href="https://pincodepartner.com" 
          style="background:#10b981;color:#ffffff;padding:14px 32px;border-radius:12px;text-decoration:none;font-weight:bold;font-size:14px;display:inline-block;">
         Visit Our Website
       </a>
@@ -55,11 +55,11 @@ const getContactThankYouEmail = ({ name, subject, message }) => `
 
     <p style="color:#475569;font-size:12px;text-align:center;margin-top:24px;">
       Warm Regards,<br/>
-      <strong style="color:#94a3b8;">The DBI Support Team</strong><br/>
+      <strong style="color:#94a3b8;">The Pincode Partner Support Team</strong><br/>
       Digital Book of India Private Limited
     </p>
     <p style="color:#334155;font-size:11px;text-align:center;">
-      © 2025 Digital Book of India. All rights reserved.
+      © 2025 Pincode Partner. All rights reserved.
     </p>
   </div>
 </body>
@@ -119,7 +119,7 @@ exports.submitContact = async (req, res, next) => {
         try {
           await sendEmail({
             email,
-            subject: `We've Received Your Message — DBI Support`,
+            subject: `We've Received Your Message — Pincode Partner Support`,
             html: getContactThankYouEmail({ name, subject, message })
           });
         } catch (mailErr) {

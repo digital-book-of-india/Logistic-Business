@@ -35,7 +35,7 @@ const StepVictoryPreview: React.FC<StepVictoryPreviewProps> = ({
         if (invoiceUrl) {
             const link = document.createElement('a');
             link.href = invoiceUrl;
-            link.download = `DBI-Invoice-${invoiceNo}.pdf`;
+            link.download = `PincodePartner-Invoice-${invoiceNo}.pdf`;
             document.body.appendChild(link);
             link.click();
             document.body.removeChild(link);

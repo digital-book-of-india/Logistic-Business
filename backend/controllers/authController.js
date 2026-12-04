@@ -67,11 +67,11 @@ exports.registerUser = async (req, res, next) => {
 
         // Send Welcome Email
         try {
-            const welcomeMsg = `Welcome to the Digital Book of India! We're excited to have you on board. Explore verified businesses and grow your network with us.`;
+            const welcomeMsg = `Welcome to the Pincode Partner! We're excited to have you on board. Explore verified businesses and grow your network with us.`;
             await sendEmail({
                 email: user.email,
-                subject: 'Welcome to DBI Community!',
-                html: getUserNotificationTemplate(user.name, 'Welcome to DBI', welcomeMsg, '🎉', '#10b981')
+                subject: 'Welcome to Pincode Partner Community!',
+                html: getUserNotificationTemplate(user.name, 'Welcome to Pincode Partner', welcomeMsg, '🎉', '#10b981')
             });
         } catch (mailErr) {
             console.error('Welcome email failed:', mailErr);
@@ -86,7 +86,7 @@ exports.registerUser = async (req, res, next) => {
                 role: 'admin',
                 adminId: 'all',
                 title: '👤 New User Joined!',
-                message: `${user.name} just signed up on DBI Community.`,
+                message: `${user.name} just signed up on Pincode Partner Community.`,
                 type: 'User',
                 data: { userId: user._id.toString(), type: 'NEW_USER' }
             });
@@ -174,7 +174,7 @@ exports.loginUser = async (req, res, next) => {
                 
                 await sendEmail({
                     email: user.email,
-                    subject: 'New Login Detected - DBI',
+                    subject: 'New Login Detected - Pincode Partner',
                     html: getUserNotificationTemplate(user.name, 'New Login', loginMsg, '🔐', '#3b82f6', metadata, disclaimer)
                 });
             } catch (mailErr) {
@@ -347,7 +347,7 @@ exports.updateMe = async (req, res, next) => {
             const updateMsg = `Specifically, your profile details (Name/Phone) were updated successfully on ${new Date().toLocaleString()}.`;
             await sendEmail({
                 email: user.email,
-                subject: 'Profile Updated - DBI',
+                subject: 'Profile Updated - Pincode Partner',
                 html: getUserNotificationTemplate(user.name, 'Profile Updated', updateMsg, '📝', '#f59e0b')
             });
         } catch (mailErr) {
@@ -437,7 +437,7 @@ exports.sendUserOTP = async (req, res, next) => {
 
         await sendEmail({
             email,
-            subject: 'Your Verification Code - DBI Community',
+            subject: 'Your Verification Code - Pincode Partner Community',
             message: `Your verification code is: ${otp}`,
             html
         });
@@ -520,7 +520,7 @@ exports.generate2FA = async (req, res, next) => {
         if (!user) return res.status(404).json({ success: false, error: 'User not found' });
 
         const secret = speakeasy.generateSecret({
-            name: `Digital Book Of India (${user.email})`
+            name: `Pincode Partner (${user.email})`
         });
 
         const qrCodeUrl = await qrcode.toDataURL(secret.otpauth_url);
@@ -563,7 +563,7 @@ exports.verifyAndEnable2FA = async (req, res, next) => {
             const faMsg = `Two-Factor Authentication (2FA) has been successfully enabled for your account. Your account is now more secure.`;
             await sendEmail({
                 email: user.email,
-                subject: '2FA Enabled - DBI',
+                subject: '2FA Enabled - Pincode Partner',
                 html: getUserNotificationTemplate(user.name, '2FA Enabled', faMsg, '🛡️', '#10b981')
             });
         } catch (mailErr) {
@@ -610,7 +610,7 @@ exports.disable2FA = async (req, res, next) => {
             const faMsg = `Two-Factor Authentication (2FA) has been disabled for your account. We recommend keeping it enabled for better security.`;
             await sendEmail({
                 email: user.email,
-                subject: '2FA Disabled - DBI',
+                subject: '2FA Disabled - Pincode Partner',
                 html: getUserNotificationTemplate(user.name, '2FA Disabled', faMsg, '⚠️', '#ef4444')
             });
         } catch (mailErr) {
@@ -686,7 +686,7 @@ exports.verify2FALogin = async (req, res, next) => {
 
                 await sendEmail({
                     email: user.email,
-                    subject: 'Successful Login - DBI',
+                    subject: 'Successful Login - Pincode Partner',
                     html: getUserNotificationTemplate(user.name, 'Successful Login', loginMsg, '🔐', '#3b82f6', metadata, disclaimer)
                 });
             } catch (mailErr) {
@@ -768,10 +768,10 @@ exports.getMe = async (req, res, next) => {
     }
 };
 
-// @desc    Sync a Marketplace session into a local DBI user, so a user who
+// @desc    Sync a Marketplace session into a local Pincode Partner user, so a user who
 //          registered on the Marketplace can be recognised here too. Mirrors
 //          Marketplace's own POST /auth/session/sync (which does the same
-//          thing in reverse for a DBI token).
+//          thing in reverse for a Pincode Partner token).
 // @route   POST /api/auth/session/sync-marketplace
 // @access  Public (the bearer token itself carries the auth)
 exports.syncMarketplaceSession = async (req, res, next) => {
@@ -837,7 +837,7 @@ exports.updateUserStatus = async (req, res, next) => {
 
             await sendEmail({
                 email: user.email,
-                subject: `${title} - DBI`,
+                subject: `${title} - Pincode Partner`,
                 html: getUserNotificationTemplate(user.name, title, msg, icon, color)
             });
         } catch (mailErr) {
@@ -942,7 +942,7 @@ exports.forgotPassword = async (req, res, next) => {
 
             await sendEmail({
                 email,
-                subject: 'Password Reset OTP - DBI',
+                subject: 'Password Reset OTP - Pincode Partner',
                 html
             });
         } catch (mailErr) {
@@ -1008,7 +1008,7 @@ exports.resetPassword = async (req, res, next) => {
 
             await sendEmail({
                 email,
-                subject: 'Password Reset Successful - DBI',
+                subject: 'Password Reset Successful - Pincode Partner',
                 html
             });
         } catch (mailErr) {

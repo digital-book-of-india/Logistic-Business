@@ -5,7 +5,7 @@ import LeadershipProposal from "./LeadershipProposal";
 const details = {
     level: "Area" as const,
     title: "Community Area Head",
-    description: "Evolve from a member to a Market Architect. Build a powerful business lobby and dominate your local industry region with the DBI Guild.",
+    description: "Evolve from a member to a Market Architect. Build a powerful business lobby and dominate your local industry region with the Pincode Partner Guild.",
     visionPoints: [
         { title: "Primary Authority", desc: "Become the main point of authority for your specific category in your district.", icon: "Target" },
         { title: "Lead the Lobby", desc: "Ensure collective growth and standardize quality across your local industry.", icon: "Users" }
@@ -16,12 +16,12 @@ const details = {
     ],
     commercialBenefits: [
         { title: "Direct Factory Pricing", desc: "Negotiate with manufacturers for 'Power Buy' rates that beat the market.", icon: "Zap" },
-        { title: "Massive Marketing Reach", desc: "Amplify your lobby's visibility through combined DBI marketing efforts.", icon: "TrendingUp" },
+        { title: "Massive Marketing Reach", desc: "Amplify your lobby's visibility through combined Pincode Partner marketing efforts.", icon: "TrendingUp" },
         { title: "Operational Ease", desc: "Shared logistics and storage tools to make business cheaper and faster.", icon: "ShieldCheck" }
     ],
     roles: [
         { title: "Market Guardian", desc: "First line of defense against industry fraud.", icon: "ShieldCheck" },
-        { title: "Growth Mentor", desc: "Scale newer members using DBI digital tools.", icon: "TrendingUp" },
+        { title: "Growth Mentor", desc: "Scale newer members using Pincode Partner digital tools.", icon: "TrendingUp" },
         { title: "Lobby Rep", desc: "Represent interests in collective bargaining.", icon: "Users" }
     ],
     tableData: [

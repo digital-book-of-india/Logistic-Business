@@ -95,6 +95,35 @@ const nextConfig: NextConfig = {
     return [
       // /about is a normal Next.js page (app/about, with the site navbar and footer);
       // the old /about-us URL points to it.
+      // removed marketing and solution pages
+      { source: '/instant-customer-connection', destination: '/features', permanent: true },
+      { source: '/brand-protection-and-anti-fraud', destination: '/features', permanent: true },
+      { source: '/customer-trust-and-reputation', destination: '/features', permanent: true },
+      { source: '/franchise-and-multi-location-management', destination: '/features', permanent: true },
+      { source: '/local-visibility-solution', destination: '/features', permanent: true },
+      { source: '/bulk-listing-management', destination: '/features', permanent: true },
+      { source: '/ai-lead-scoring', destination: '/features', permanent: true },
+      { source: '/ai-lead-scoring-2', destination: '/features', permanent: true },
+      { source: '/category-takeovers', destination: '/features', permanent: true },
+      { source: '/review-booster', destination: '/features', permanent: true },
+      { source: '/featured-priority-placement', destination: '/features', permanent: true },
+      { source: '/real-time-sync-hub', destination: '/features', permanent: true },
+      { source: '/elite-visibility-tier', destination: '/features', permanent: true },
+      { source: '/professional-growth-suites', destination: '/features', permanent: true },
+      { source: '/badge-listings', destination: '/features', permanent: true },
+      { source: '/verified-listings-basic', destination: '/features', permanent: true },
+      { source: '/the-accuracy-shield', destination: '/features', permanent: true },
+      { source: '/background-check-verification', destination: '/features', permanent: true },
+      { source: '/voice-search-optimization', destination: '/features', permanent: true },
+      { source: '/sentiment-insights', destination: '/features', permanent: true },
+      { source: '/competitive-conquetting', destination: '/features', permanent: true },
+      { source: '/instant-booking-appointment-integration', destination: '/features', permanent: true },
+      { source: '/lead-capture-chatbots', destination: '/features', permanent: true },
+      { source: '/directory-api-access', destination: '/features', permanent: true },
+      { source: '/business-core-listings-dominos-pizza', destination: '/features', permanent: true },
+      { source: '/business-core-listings-haldirams', destination: '/features', permanent: true },
+      { source: '/business-core-listings-sagar-ratna', destination: '/features', permanent: true },
+      { source: '/details/:id', destination: '/features', permanent: true },
       {
         source: '/about-us',
         destination: '/about',
@@ -185,8 +214,8 @@ const nextConfig: NextConfig = {
       // ── Non-.php legacy / mistyped clean URLs that still 404 in GSC ──
       // (verified live: each of these currently returns a hard 404). Mapped to
       // the closest live page so link equity + crawl budget aren't wasted.
-      { source: '/blog', destination: '/news', permanent: true },
-      { source: '/blog/:path*', destination: '/news', permanent: true },
+      { source: '/blog', destination: '/', permanent: true },
+      { source: '/blog/:path*', destination: '/', permanent: true },
       { source: '/pricing', destination: '/mapping-plans', permanent: true },
       { source: '/plans', destination: '/mapping-plans', permanent: true },
       // The old plan pages (Mini, Pro, Growth) and Business Suites are hidden: only the plans on /mapping-plans are for sale.

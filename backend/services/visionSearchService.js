@@ -6,9 +6,9 @@ const { primaryClient, secondaryClient, MODEL } = require('../config/openai');
 // vision model is used. Set VISION_MODEL in .env; otherwise these Grok vision models are tried in order.
 const VISION_MODEL_CANDIDATES = [...new Set([process.env.VISION_MODEL, 'grok-4-1-fast-non-reasoning', 'grok-2-vision-1212'].filter(Boolean))];
 
-const VISION_SYSTEM_PROMPT = `You are the Digital Book of India (DBI) Visual AI Search Assistant.
+const VISION_SYSTEM_PROMPT = `You are the Pincode Partner (Pincode Partner) Visual AI Search Assistant.
 Analyze this photo taken by a user (it may be a product, storefront, brand, logo, barcode, package, bill, QR code, or service).
-Identify what the item, product, brand or business is and provide a clear search query to find it on Digital Book of India.
+Identify what the item, product, brand or business is and provide a clear search query to find it on Pincode Partner.
 Return ONLY valid JSON matching this exact structure without any markdown backticks:
 {
   "detectedItem": "Concise name of item/brand/store",

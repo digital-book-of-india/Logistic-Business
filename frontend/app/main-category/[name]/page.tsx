@@ -40,7 +40,7 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
 
     return {
         title: `${categoryName} Businesses`,
-        description: `Explore verified ${categoryName} businesses and subcategories on Digital Book of India — Bharat's premium digital directory.`,
+        description: `Explore verified ${categoryName} businesses and subcategories on Pincode Partner — Bharat's premium digital directory.`,
         alternates: { canonical: `${SITE_URL}/main-category/${encodeURIComponent(categoryName)}` },
     };
 }

@@ -1,4 +1,4 @@
-// Shared pieces of the "Ask DBI" assistant (moved out of the old floating SupportBot).
+// Shared pieces of the "Ask Pincode Partner" assistant (moved out of the old floating SupportBot).
 import { reverseGeocode as mapplsReverse } from "@/lib/mappls-client";
 
 export interface BotListing {
@@ -32,7 +32,6 @@ export interface ChatMessage {
   // optional button that opens the live map (current location / route to a place)
   mapLink?: { href: string; label: string };
   // buttons under the reply: product presentation (PDF) and the pricing enquiry form
-  actions?: AskAction[];
 }
 
 export const SUGGESTIONS = [
@@ -188,32 +187,3 @@ export const getBotBase = (): string => {
 
 // Base URL of the whole API ("/voice/stt", ...), same localhost handling as getBotBase().
 export const getApiBase = (): string => getBotBase().replace(/\/bot$/, "");
-
-// ---------- DBI CounterGuard / WatchGuard helpers ----------
-export type SecurityProduct = "counterguard" | "watchguard";
-export type AskAction =
-  | { kind: "pdf"; product: SecurityProduct }
-  | { kind: "enquiry"; product: SecurityProduct | "both" };
-
-export const PRODUCT_INFO: Record<SecurityProduct, { name: string; pdf: string }> = {
-  counterguard: { name: "DBI CounterGuard", pdf: "/docs/DBI-CounterGuard-Presentation.pdf" },
-  watchguard: { name: "DBI WatchGuard", pdf: "/docs/DBI-WatchGuard-Presentation.pdf" },
-};
-
-const COUNTER_GUARD = /counter\s*guard|galla\s*guard/i;
-const WATCH_GUARD = /watch\s*guard/i;
-
-// which of the two security products a piece of text is about
-export const detectProducts = (text: string): SecurityProduct[] => {
-  const out: SecurityProduct[] = [];
-  if (COUNTER_GUARD.test(text)) out.push("counterguard");
-  if (WATCH_GUARD.test(text)) out.push("watchguard");
-  return out;
-};
-
-// "price?", "kitna padega", "cost", "rate", "quote"... The bot never quotes a price for these products.
-export const PRICE_INTENT =
-  /\b(price|prices|pricing|cost|costs|kitna|kitne|kitni|rate|rates|charges?|fees?|quote|quotation|budget|rupees?|rs|expensive|mehnga|sasta|paisa|paise)\b|₹/i;
-
-export const PRICE_REPLY =
-  "Pricing is different for each product and for each shop, so our team shares it after a quick enquiry. Please fill the enquiry form and your question will reach the DBI team.";

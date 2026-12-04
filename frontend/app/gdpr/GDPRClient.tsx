@@ -31,14 +31,14 @@ export default function GDPRClient() {
 
                     <div className="prose prose-invert max-w-none space-y-8 text-muted-foreground leading-relaxed">
                         <section>
-                            <p>Digital Book of India is operated by DIGITAL BOOK OF INDIA PRIVATE LIMITED, an India-based company providing a digital business directory and related services primarily to users and businesses in India.</p>
-                            <p>At present, DBI does not target or provide registration services to users outside India.</p>
+                            <p>Pincode Partner is an India-based platform providing a digital business directory and related services primarily to users and businesses in India.</p>
+                            <p>At present, Pincode Partner does not target or provide registration services to users outside India.</p>
                             <p>However, if the General Data Protection Regulation (&quot;GDPR&quot;) or another applicable data-protection law applies to a particular individual or processing activity, we will handle personal information in accordance with the requirements applicable to that processing.</p>
                         </section>
 
                         <section id="section-1">
                             <h2 className="text-2xl font-bold text-foreground mb-4">1. What Information May Be Covered?</h2>
-                            <p>Depending on how you use DBI, this may include:</p>
+                            <p>Depending on how you use Pincode Partner, this may include:</p>
                             <ul className="list-disc pl-6 space-y-2 mt-2 mb-4">
                                 <li>name;</li>
                                 <li>email address;</li>
@@ -59,7 +59,7 @@ export default function GDPRClient() {
                             <p>Depending on the circumstances, information may be processed to:</p>
                             <ul className="list-disc pl-6 space-y-2 mt-2 mb-4">
                                 <li>create and manage accounts;</li>
-                                <li>provide DBI services;</li>
+                                <li>provide Pincode Partner services;</li>
                                 <li>create and manage business listings;</li>
                                 <li>verify business identity;</li>
                                 <li>process payments;</li>
@@ -92,20 +92,20 @@ export default function GDPRClient() {
                         <section id="section-4">
                             <h2 className="text-2xl font-bold text-foreground mb-4">4. How to Make a Request</h2>
                             <p>If you believe the GDPR applies to you and you wish to exercise a data-protection right, please contact us at:</p>
-                            <p><ObfuscatedEmail user="contact" domain="digitalbookofindia.com" className="text-primary underline" /></p>
+                            <p><ObfuscatedEmail user="contact" domain="pincodepartner.com" className="text-primary underline" /></p>
                             <p>Please include enough information for us to understand your request. We may ask for reasonable information to verify your identity.</p>
                         </section>
 
                         <section id="section-5">
                             <h2 className="text-2xl font-bold text-foreground mb-4">5. International Processing</h2>
-                            <p>DBI is based in India.</p>
+                            <p>Pincode Partner is based in India.</p>
                             <p>Where third-party service providers are involved in providing our services, information may be processed by those providers in accordance with their applicable terms and privacy practices.</p>
                             <p>Where applicable law requires additional safeguards for international data transfers, appropriate measures will be considered and implemented as required.</p>
                         </section>
 
                         <section id="section-6">
                             <h2 className="text-2xl font-bold text-foreground mb-4">6. No Unqualified &quot;GDPR Certification&quot;</h2>
-                            <p>This page is intended to explain DBI&apos;s approach to European data protection. It should not be understood as a representation that DBI has obtained any GDPR certification or that GDPR applies to every DBI user or every processing activity.</p>
+                            <p>This page is intended to explain Pincode Partner&apos;s approach to European data protection. It should not be understood as a representation that Pincode Partner has obtained any GDPR certification or that GDPR applies to every Pincode Partner user or every processing activity.</p>
                         </section>
 
                         <section id="section-7">

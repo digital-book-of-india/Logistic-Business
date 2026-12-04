@@ -3,9 +3,9 @@ import CreatorStudioClient from "./CreatorStudioClient";
 import { SITE_URL, productPageJsonLd } from "@/lib/schema";
 
 export const metadata: Metadata = {
-    title: "DBI Creator Studio: Coming soon",
+    title: "Pincode Partner Creator Studio: Coming soon",
     description:
-        "DBI Creator Studio is coming soon. If you are a creator and want to collaborate with us, you can connect with us on any of our channels.",
+        "Pincode Partner Creator Studio is coming soon. If you are a creator and want to collaborate with us, you can connect with us on any of our channels.",
     alternates: { canonical: `${SITE_URL}/creator-studio` },
 };
 

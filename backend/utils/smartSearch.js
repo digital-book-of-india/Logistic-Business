@@ -1,5 +1,5 @@
 /**
- * Smarter listing search (used by GET /api/business/search), in the same spirit as the DBI bot:
+ * Smarter listing search (used by GET /api/business/search), in the same spirit as the Pincode Partner bot:
  *  - ignores filler words in English and Hinglish ("mujhe hotel chahiye delhi me" -> hotel, delhi)
  *  - understands synonyms and Hindi/Hinglish words ("dawai" -> pharmacy/medical, "mandir" -> temple)
  *  - matches inside the business's keywords as well as name, category, sub-category and place

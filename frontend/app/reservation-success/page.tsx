@@ -5,7 +5,7 @@ import { SITE_URL } from "@/lib/schema";
 
 export const metadata: Metadata = {
     title: "Reservation Confirmed",
-    description: "Your reservation on Digital Book of India has been confirmed.",
+    description: "Your reservation on Pincode Partner has been confirmed.",
     alternates: { canonical: `${SITE_URL}/reservation-success` },
     robots: { index: false, follow: false },
 };

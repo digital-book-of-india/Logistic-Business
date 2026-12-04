@@ -1,11 +1,11 @@
-// Keeps the bot (and the paid AI behind it) on topic. A message that is not about DBI, businesses / listings, DBI products,
+// Keeps the bot (and the paid AI behind it) on topic. A message that is not about Pincode Partner, businesses / listings, Pincode Partner products,
 // plans or the website never reaches the AI: the bot politely says what it can help with instead (no AI cost).
 //
 // This is deliberately a keyword check, not another AI call:
-//   STRONG words: clearly about DBI -> always allowed.
+//   STRONG words: clearly about Pincode Partner -> always allowed.
 //   DENY words:   clearly something else (crypto, cricket, recipes, code ...) -> blocked, unless a STRONG word is also there.
-//   WEAK words:   could be about DBI (price, plan, hotel, search ...) -> allowed.
-// If a real DBI question is ever blocked by mistake, add its word to STRONG or WEAK (blocked messages are saved in the chat
+//   WEAK words:   could be about Pincode Partner (price, plan, hotel, search ...) -> allowed.
+// If a real Pincode Partner question is ever blocked by mistake, add its word to STRONG or WEAK (blocked messages are saved in the chat
 // log, so they can be reviewed).
 
 const { fixCommonTypos } = require("./textNormalize");
@@ -13,7 +13,7 @@ const { fixCommonTypos } = require("./textNormalize");
 const re = (words) => new RegExp("\\b(" + words.join("|") + ")", "i");
 
 const STRONG = re([
-    "dbi", "digital book", "digitalbook", "listing", "listed", "list my", "list your", "business", "dukan", "vyapar", "vyapari",
+    "dbi", "Pincode Partner", "digitalbook", "listing", "listed", "list my", "list your", "business", "dukan", "vyapar", "vyapari",
     "regist", "sign ?up", "kyc", "verif", "certificate", "visiting card", "digilocker", "razorpay", "invoice", "approv",
     "franchis", "partner", "staffypie", "staffy", "hrms", "payroll", "attendance", "counter ?guard", "watch ?guard", "cctv",
     "rakshak", "her ?care", "medi ?mate", "trip ?khata", "yaad ?dilao", "marketplace", "market place", "creator", "collab",
@@ -55,7 +55,7 @@ const wordCount = (s) => String(s || "").trim().split(" ").filter(Boolean).lengt
 // checks below, so conversation history can never by itself excuse an otherwise out-of-scope question.
 const CONTINUATION = /^(why|how|more|and|then|ok|okay|really|seriously|explain|go on|go ahead|kyun|kyu|aur|kaise|kitna|kitne|kitni|kab|kahan|konsa|kaunsa|price|and the price|iske baad|uske baad|phir)\??$/i;
 
-// true: the message may go on (bank / search / AI). false: it is outside DBI.
+// true: the message may go on (bank / search / AI). false: it is outside Pincode Partner.
 exports.isInScope = (message, history) => {
     const text = fixCommonTypos(String(message || ""));
     if (STRONG.test(text)) return true;

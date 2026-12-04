@@ -7,7 +7,7 @@ import type { MapplsPlace } from "@/lib/useMapplsSuggest";
 
 const fmtDistance = (m: number | null) => (m == null ? "" : m < 1000 ? `${Math.round(m)} m` : `${(m / 1000).toFixed(1)} km`);
 
-// "More places on Mappls": text-search results from Mappls' own place database, shown under the Digital Book of India
+// "More places on Mappls": text-search results from Mappls' own place database, shown under the Pincode Partner
 // listings so a place that isn't a registered business (a landmark, a shop, a hospital...) can still be found.
 export default function MapplsPlaces({
     query,
@@ -59,7 +59,7 @@ export default function MapplsPlaces({
                 {loading && <Loader2 size={16} className="animate-spin text-slate-400" />}
             </div>
             <p className="text-sm text-slate-500 mb-4">
-                Places matching &ldquo;{query.trim()}&rdquo; from the Mappls map database. These are not Digital Book of Logistics listings.
+                Places matching &ldquo;{query.trim()}&rdquo; from the Mappls map database. These are not Pincode Partner listings.
             </p>
             <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-3">
                 {places.map((p) => {

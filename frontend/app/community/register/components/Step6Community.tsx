@@ -119,7 +119,7 @@ const Step6Community: React.FC<Step6CommunityProps> = ({
               >
                 {language === "hi" ? (
                   <>
-                    मैं डिजिटल बुक ऑफ इंडिया के{" "}
+                    मैं पिनकोड पार्टनर के{" "}
                     <a
                       href="/terms"
                       target="_blank"
@@ -155,7 +155,7 @@ const Step6Community: React.FC<Step6CommunityProps> = ({
                     >
                       Privacy Policy
                     </a>{" "}
-                    of Digital Book Of India.
+                    of Pincode Partner.
                   </>
                 )}
               </Label>

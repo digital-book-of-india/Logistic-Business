@@ -5,7 +5,7 @@ import { SITE_URL } from "@/lib/schema";
 
 export const metadata: Metadata = {
     title: "Community Login",
-    description: "Log in to your Digital Book of India community account.",
+    description: "Log in to your Pincode Partner community account.",
     alternates: { canonical: `${SITE_URL}/community/login` },
     robots: { index: false, follow: false },
 };

@@ -10,8 +10,8 @@ export async function generateMetadata({ searchParams }: { searchParams: SearchP
 
     const title = query ? `Search results for "${query}"` : "Search Verified Businesses";
     const description = query
-        ? `Browse verified businesses matching "${query}" on Digital Book of India — Bharat's premium digital directory.`
-        : "Search thousands of verified local businesses across India by name, category, or location on Digital Book of India.";
+        ? `Browse verified businesses matching "${query}" on Pincode Partner — Bharat's premium digital directory.`
+        : "Search thousands of verified local businesses across India by name, category, or location on Pincode Partner.";
 
     return {
         title,

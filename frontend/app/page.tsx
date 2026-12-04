@@ -4,21 +4,21 @@ import Navbar from "@/components/Navbar";
 import HeroSection from "@/components/HeroSection";
 
 export const metadata: Metadata = {
-    title: "Digital Book of Logistics: Verified Logistics & Freight Network for India",
-    description: "Digital Book of Logistics connects shippers with verified transporters, FTL/PTL fleet operators, warehouses, and last-mile courier partners across India.",
-    alternates: { canonical: "https://digitalbookofindia.com" },
+    title: "Pincode Partner: Verified Logistics & Freight Network for India",
+    description: "Pincode Partner connects shippers with verified transporters, FTL/PTL fleet operators, warehouses, and last-mile courier partners across India.",
+    alternates: { canonical: "https://pincodepartner.com" },
     openGraph: {
-        title: "Digital Book of Logistics: Verified Logistics & Freight Network for India",
-        description: "Digital Book of Logistics connects shippers with verified transporters, FTL/PTL fleet operators, warehouses, and last-mile courier partners across India.",
-        url: "https://digitalbookofindia.com",
-        siteName: "Digital Book of Logistics",
+        title: "Pincode Partner: Verified Logistics & Freight Network for India",
+        description: "Pincode Partner connects shippers with verified transporters, FTL/PTL fleet operators, warehouses, and last-mile courier partners across India.",
+        url: "https://pincodepartner.com",
+        siteName: "Pincode Partner",
         images: [{ url: "/assets/og-image.jpg" }],
         type: "website",
     },
     twitter: {
         card: "summary_large_image",
-        title: "Digital Book of Logistics: Verified Logistics & Freight Network for India",
-        description: "Digital Book of Logistics connects shippers with verified transporters, FTL/PTL fleet operators, warehouses, and last-mile courier partners across India.",
+        title: "Pincode Partner: Verified Logistics & Freight Network for India",
+        description: "Pincode Partner connects shippers with verified transporters, FTL/PTL fleet operators, warehouses, and last-mile courier partners across India.",
         images: ["/assets/og-image.jpg"],
     }
 };
@@ -31,8 +31,6 @@ export const metadata: Metadata = {
 // markup itself.
 import BelowTheFold from "@/components/BelowTheFold";
 
-import { ParticleNetworkWrapper, EventsSection } from "@/components/ClientWrappers";
-import ClientOnlyRender from "@/components/ClientOnlyRender";
 
 export default function Home() {
     return (

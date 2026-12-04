@@ -22,11 +22,11 @@ const sendEmail = async (options) => {
 
     // IMPORTANT: Using the verified sender email confirmed from your Brevo Dashboard
     const senderEmail = process.env.SMTP_FROM_EMAIL || process.env.BREVO_SENDER_EMAIL || 'noreply@digitalbookofindia.com';
-    const fromName = process.env.SMTP_FROM_NAME || process.env.BREVO_SENDER_NAME || 'Digital Book of India';
+    const fromName = process.env.SMTP_FROM_NAME || process.env.BREVO_SENDER_NAME || 'Pincode Partner';
     const replyToEmail = process.env.SMTP_REPLY_TO_EMAIL || 'support@digitalbookofindia.com';
 
     // Build plain text version if not provided
-    const plainText = options.message || (options.html ? options.html.replace(/<[^>]*>/g, '') : 'Digital Book of India');
+    const plainText = options.message || (options.html ? options.html.replace(/<[^>]*>/g, '') : 'Pincode Partner');
 
     const mailOptions = {
         from: `"${fromName}" <${senderEmail}>`,
@@ -36,7 +36,7 @@ const sendEmail = async (options) => {
         text: plainText,
         html: options.html,
         headers: {
-            'X-Mailer': 'Digital Book of India',
+            'X-Mailer': 'Pincode Partner',
             'X-Priority': '3',
             'Importance': 'normal'
         }

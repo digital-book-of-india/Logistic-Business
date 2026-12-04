@@ -1,47 +1,27 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import ServiceDetailClient from "./ServiceDetailClient";
-import { DBI_SERVICES, getService } from "@/lib/servicesData";
-import { SITE_URL, productPageJsonLd } from "@/lib/schema";
-import { STANDALONE_SERVICE_SLUGS } from "@/lib/servicesData";
+import PlatformDetail from "@/components/PlatformDetail";
+import { SERVICES } from "@/lib/platform";
+import { SITE_URL } from "@/lib/schema";
 
 type Props = { params: Promise<{ slug: string }> };
 
+export const dynamicParams = false;
+
 export function generateStaticParams() {
-    return DBI_SERVICES.map((s) => ({ slug: s.slug }));
+    return SERVICES.map(({ slug }) => ({ slug }));
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
     const { slug } = await params;
-    const service = getService(slug);
-    if (!service) return {};
-    return {
-        title: `${service.name} | DBI Everyday Apps`,
-        description: `${service.name}: ${service.tagline}. ${service.description}`,
-        // These products have a full standalone page (/hercare etc.); this short page is a duplicate
-        // of the same topic, so it points its canonical there.
-        alternates: {
-            canonical: STANDALONE_SERVICE_SLUGS.includes(service.slug)
-                ? `${SITE_URL}/${service.slug}`
-                : `${SITE_URL}/services/${service.slug}`,
-        },
-    };
+    const item = SERVICES.find((x) => x.slug === slug);
+    if (!item) return {};
+    return { title: item.name, description: item.summary, alternates: { canonical: `${SITE_URL}/services/${slug}` } };
 }
 
-export default async function ServicePage({ params }: Props) {
+export default async function Page({ params }: Props) {
     const { slug } = await params;
-    const service = getService(slug);
-    if (!service) notFound();
-    const jsonLd = productPageJsonLd({
-        name: `${service.name} | DBI Everyday Apps`,
-        description: `${service.name}: ${service.tagline}. ${service.description}`,
-        path: `/services/${service.slug}`,
-        parent: { name: "Everyday Apps & Services", path: "/services" },
-    });
-    return (
-        <>
-            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-            <ServiceDetailClient slug={service.slug} />
-        </>
-    );
+    const item = SERVICES.find((x) => x.slug === slug);
+    if (!item) notFound();
+    return <PlatformDetail item={item} items={SERVICES} base="/services" eyebrow="Logistics service" cta={slug === "shipment-tracking" ? { href: "/#track", label: "Track a shipment" } : { href: "/search", label: "Find partners" }} />;
 }

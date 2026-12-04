@@ -68,11 +68,11 @@ const getPartnerWelcomeEmail = (name, partnerId, password, role = 'partner') => 
 <body style="margin:0;padding:0;background:#0f172a;font-family:sans-serif;color:#ffffff;">
   <div style="max-width:600px;margin:40px auto;background:#1e293b;border:1px solid #334155;border-radius:24px;overflow:hidden;color:#fff;padding:40px;box-shadow: 0 20px 40px rgba(0,0,0,0.5);">
     <div style="text-align:center;margin-bottom:30px;">
-        <h1 style="color:#3b82f6;margin:0;font-size:28px;">Welcome to DBI!</h1>
+        <h1 style="color:#3b82f6;margin:0;font-size:28px;">Welcome to Pincode Partner!</h1>
         <p style="color:#94a3b8;margin-top:5px;">${role === 'employee' ? 'Employee' : 'Partner'} Program Onboarding</p>
     </div>
     <p style="font-size:16px;line-height:1.6;color:rgba(255,255,255,0.8);">Hi <strong>${name}</strong>,</p>
-    <p style="font-size:16px;line-height:1.6;color:rgba(255,255,255,0.8);">Congratulations! You are now an official ${role === 'employee' ? 'employee' : 'partner'} of the Digital Book of India Community. Below are your secure login credentials:</p>
+    <p style="font-size:16px;line-height:1.6;color:rgba(255,255,255,0.8);">Congratulations! You are now an official ${role === 'employee' ? 'employee' : 'partner'} of the Pincode Partner Community. Below are your secure login credentials:</p>
     
     <div style="background:rgba(59,130,246,0.1);border-radius:16px;padding:25px;margin:25px 0;border:1px dashed rgba(59,130,246,0.3);">
         <p style="margin:0;font-size:14px;color:#94a3b8;">${role === 'employee' ? 'Employee' : 'Partner'} ID:</p>
@@ -108,7 +108,7 @@ const getPartnerResetEmail = (name, newPassword, role = 'partner') => `
         <a href="${process.env.PARTNER_PORTAL_URL}/login" style="background:#3b82f6;color:#ffffff !important;padding:18px 36px;border-radius:14px;text-decoration:none;font-weight:bold;font-size:14px;text-transform:uppercase;letter-spacing:1px;display:inline-block;box-shadow:0 10px 20px rgba(59, 130, 246, 0.3);">Login to ${role === 'employee' ? 'Employee' : 'Partner'} Portal</a>
     </div>
 
-    <p style="color:#94a3b8;font-size:12px;text-align:center;">If you did not request this change, please contact DBI security immediately.</p>
+    <p style="color:#94a3b8;font-size:12px;text-align:center;">If you did not request this change, please contact Pincode Partner security immediately.</p>
   </div>
 </body>
 </html>
@@ -221,7 +221,7 @@ exports.registerPartner = async (req, res, next) => {
         try {
             await sendEmail({
                 email,
-                subject: role === 'employee' ? 'Welcome to DBI Employee Portal' : 'Welcome to DBI Partner Program',
+                subject: role === 'employee' ? 'Welcome to Pincode Partner Employee Portal' : 'Welcome to Pincode Partner Partner Program',
                 html: getPartnerWelcomeEmail(name, partner.partnerId, rawPassword, role)
             });
         } catch (mErr) { console.error('Mail error:', mErr); }

@@ -1,13 +1,13 @@
-// DBI TripKhata: shared group-expense tracking and settlement (customer-facing facts only).
-// Source: product documentation. The product is always called "DBI TripKhata".
-const TRIPKHATA_KNOWLEDGE = `PRODUCT KNOWLEDGE — DBI TripKhata (a shared trip and group expense tracker; users may also say "TripKhata", "Trip Khata", "trip expense app", "expense splitter" or "kharcha divide"). The product name is ALWAYS "DBI TripKhata". Never use any other name for it. Answer from the USER's point of view. These facts are authoritative.
+// Pincode Partner TripKhata: shared group-expense tracking and settlement (customer-facing facts only).
+// Source: product documentation. The product is always called "Pincode Partner TripKhata".
+const TRIPKHATA_KNOWLEDGE = `PRODUCT KNOWLEDGE — Pincode Partner TripKhata (a shared trip and group expense tracker; users may also say "TripKhata", "Trip Khata", "trip expense app", "expense splitter" or "kharcha divide"). The product name is ALWAYS "Pincode Partner TripKhata". Never use any other name for it. Answer from the USER's point of view. These facts are authoritative.
 
 ALERTS (all active)
 - Live activity feed and notifications for new expenses, edits, members joining and settlement updates (paid, confirmed or disputed), sent to the members they affect.
 
 WHAT IT IS
 - A shared expense-tracking platform for groups who spend money together: friends on a trip, families on vacation, roommates, college outings, colleagues pooling money, couples sharing costs.
-- Everyone records what they paid in one shared, always up-to-date ledger. The moment an expense is added, DBI TripKhata works out who owes what to whom. No manual addition, no mental math.
+- Everyone records what they paid in one shared, always up-to-date ledger. The moment an expense is added, Pincode Partner TripKhata works out who owes what to whom. No manual addition, no mental math.
 - Principle: easy to invite friends, every expense visible, final balances calculated automatically.
 - IMPORTANT: it is a transparency and calculation tool, NOT a payment wallet. It tells the group who should pay whom and how much; the actual money moves outside the app by UPI, cash or bank transfer.
 
@@ -24,7 +24,7 @@ KEY FEATURES
 - Reports and shareable summaries: total spend, category breakdown, per-person summary, downloadable report, and a private time-limited link to share a clean settlement summary without exposing individual expense details.
 - Receipts stay private to the trip by default.
 - Privacy and access control: only members who have joined can see a trip's expenses, balances or member list. An invited person sees only the trip name and who invited them until they accept.
-- Pricing: follow the PRICING block (coming soon unless a price is listed). Never call it free. Payment is only in the DBI app (first month free, then the listed monthly price, auto-charged; only the first month is free, the app is not free overall); never say payment can be made on the website or in the chat.
+- Pricing: follow the PRICING block (coming soon unless a price is listed). Never call it free. Payment is only in the Pincode Partner app (first month free, then the listed monthly price, auto-charged; only the first month is free, the app is not free overall); never say payment can be made on the website or in the chat.
 
 BENEFITS
 - Saves time (no totalling receipts or spreadsheets), avoids awkward "who owes what" talks, splits fairly (equal, lopsided or exact), never loses track, settles with the minimum payments, keeps data private.
@@ -38,8 +38,8 @@ REAL-LIFE USES
 
 NOTES FOR ANSWERING
 - Never claim it moves or holds money, or pays anyone. Say settlements happen by UPI, cash or bank transfer outside the app.
-- For availability, download or launch questions, say the DBI team will share the details and point to contact@digitalbookofindia.com or digitalbookofindia.com. Do not invent dates, app-store links or limits.
+- For availability, download or launch questions, say the Pincode Partner team will share the details and point to contact@digitalbookofindia.com or pincodepartner.com. Do not invent dates, app-store links or limits.
 - Never mention admin tools, APIs, databases or the technology stack.
-- One-line answer: "DBI TripKhata is a shared ledger for group trips: everyone logs expenses, balances are calculated automatically, and it suggests the fewest payments to settle up."
+- One-line answer: "Pincode Partner TripKhata is a shared ledger for group trips: everyone logs expenses, balances are calculated automatically, and it suggests the fewest payments to settle up."
 `;
 module.exports = { TRIPKHATA_KNOWLEDGE };

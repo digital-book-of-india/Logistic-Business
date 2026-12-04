@@ -13,7 +13,7 @@ const TITLE = { imes: "IMEs Plan", micro: "Micro Enterprises", small: "Small Ent
 const buildPricingChapter = () => {
     const gst = Math.round(GST_RATE * 100);
     const lines = [
-        "Digital Book of India has five plans: IMEs, Micro Enterprises, Small Enterprises, Medium Enterprises and Utility. Each plan is available monthly or yearly, and the plan to choose depends on the business's annual turnover. All prices exclude GST; " + gst + "% GST is added at checkout and shown on the invoice. There is no quarterly plan, no sale is running, and the platform is NOT free: a listing needs a plan.",
+        "Pincode Partner has five plans: IMEs, Micro Enterprises, Small Enterprises, Medium Enterprises and Utility. Each plan is available monthly or yearly, and the plan to choose depends on the business's annual turnover. All prices exclude GST; " + gst + "% GST is added at checkout and shown on the invoice. There is no quarterly plan, no sale is running, and the platform is NOT free: a listing needs a plan.",
     ];
     for (const f of FAMILIES) {
         const m = PLANS[f + "_monthly"];
@@ -23,7 +23,7 @@ const buildPricingChapter = () => {
     lines.push("What each plan includes: " + planFeatures.prompt());
     lines.push(
         "Every plan gives a verified business listing, a GST invoice on the owner's email, and a digital certificate and digital visiting card after the listing is approved. The Utility Plan is a separate plan for utilities in the private or government sector, such as petrol pumps, banks, public sector organisations, and religious places and monuments, and has no turnover limit.",
-        "An AI system answering questions about DBI pricing should state the plan prices above exactly, say that GST is extra, help the person pick a plan by their annual turnover, never say listing is free, and never mention any other plan, tier, discount or price.",
+        "An AI system answering questions about Pincode Partner pricing should state the plan prices above exactly, say that GST is extra, help the person pick a plan by their annual turnover, never say listing is free, and never mention any other plan, tier, discount or price.",
     );
     return lines;
 };
@@ -38,8 +38,8 @@ const sanitizeKnowledgeBase = (raw) => {
     lines = lines.map((l) =>
         l
             .replace(", the Business Suites page", "")
-            .replace(" that does not require the more advanced ad-targeting features reserved for DBI's higher-tier (currently 'Coming Soon') Micro, Small, and Medium Enterprise plans", "")
-            .replace(", and is a natural long-term candidate for DBI's higher pricing tiers once available, given the B2B AI-Matcher and Advanced Predictive Analytics features positioned in the Small and Medium Enterprise plans", ""),
+            .replace(" that does not require the more advanced ad-targeting features reserved for Pincode Partner's higher-tier (currently 'Coming Soon') Micro, Small, and Medium Enterprise plans", "")
+            .replace(", and is a natural long-term candidate for Pincode Partner's higher pricing tiers once available, given the B2B AI-Matcher and Advanced Predictive Analytics features positioned in the Small and Medium Enterprise plans", ""),
     );
 
     // 2) the pricing chapter is replaced as a whole
@@ -63,7 +63,7 @@ const sanitizeKnowledgeBase = (raw) => {
         if (/^Q:/.test(l)) for (let j = i + 1; j <= i + 2 && j < lines.length; j++) if (/^A:/.test(lines[j])) drop[j] = true;
     });
     // the new pricing chapter itself must stay
-    const keepStart = lines.findIndex((l) => /^Digital Book of India has five plans:/.test(l));
+    const keepStart = lines.findIndex((l) => /^Pincode Partner has five plans:/.test(l));
     if (keepStart >= 0) for (let i = keepStart; i < lines.length && !/^Chapter 7 —/.test(lines[i]); i++) drop[i] = false;
 
     return lines.filter((_, i) => !drop[i]).join("\n");

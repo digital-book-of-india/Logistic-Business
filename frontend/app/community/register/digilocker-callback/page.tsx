@@ -5,7 +5,7 @@ import { SITE_URL } from "@/lib/schema";
 
 export const metadata: Metadata = {
     title: "DigiLocker Callback",
-    description: "Processing DigiLocker verification for Digital Book of India registration.",
+    description: "Processing DigiLocker verification for Pincode Partner registration.",
     alternates: { canonical: `${SITE_URL}/community/register/digilocker-callback` },
     robots: { index: false, follow: false },
 };

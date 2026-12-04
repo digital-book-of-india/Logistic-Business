@@ -7,7 +7,7 @@ import { Globe, Target, Users, Zap, TrendingUp, ShieldCheck, Star, Handshake } f
 export const metadata = {
     title: "Community Zone Head Program",
     description: "Manage a cluster of areas. Become a Zone Head to oversee regional growth and category standardization.",
-    alternates: { canonical: "https://digitalbookofindia.com/community-zone-head" },
+    alternates: { canonical: "https://pincodepartner.com/community-zone-head" },
 };
 
 const details = {
@@ -19,7 +19,7 @@ const details = {
         { title: "Standardized Hubs", desc: "Build a regional excellence hub for your category across the entire zone.", icon: "Target" }
     ],
     mentorshipPoints: [
-        { title: "Strategic Coaching", desc: "Guide Area Heads in scaling their local lobbies using DBI data tools.", icon: "Star" },
+        { title: "Strategic Coaching", desc: "Guide Area Heads in scaling their local lobbies using Pincode Partner data tools.", icon: "Star" },
         { title: "Cluster Synergy", desc: "Enable collaboration between distant districts for massive regional projects.", icon: "Handshake" }
     ],
     commercialBenefits: [

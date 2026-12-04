@@ -1,12 +1,12 @@
-// DBI YaadDilao: personal voice/text reminder app (customer-facing facts only).
-// Source: product documentation v1.0, November 2026. The product is always called "DBI YaadDilao".
-const YAADDILAO_KNOWLEDGE = `PRODUCT KNOWLEDGE — DBI YaadDilao (a personal reminder app; users may also say "YaadDilao", "Yaad Dilao", "reminder app", "voice reminder"). "YaadDilao" means "remind me" in Hindi. The product name is ALWAYS "DBI YaadDilao". Never use any other name for it. Answer from the USER's point of view. These facts are authoritative.
+// Pincode Partner YaadDilao: personal voice/text reminder app (customer-facing facts only).
+// Source: product documentation v1.0, November 2026. The product is always called "Pincode Partner YaadDilao".
+const YAADDILAO_KNOWLEDGE = `PRODUCT KNOWLEDGE — Pincode Partner YaadDilao (a personal reminder app; users may also say "YaadDilao", "Yaad Dilao", "reminder app", "voice reminder"). "YaadDilao" means "remind me" in Hindi. The product name is ALWAYS "Pincode Partner YaadDilao". Never use any other name for it. Answer from the USER's point of view. These facts are authoritative.
 
 ALERTS (all active)
 - In-app alerts, plus browser push notifications even when the app is closed (once notifications are on), with Done and Snooze buttons, multiple advance alerts per reminder, quiet hours and sound or vibration options. Delivery depends on the device's permissions and battery or Do-Not-Disturb settings.
 
 WHAT IT IS
-- A personal reminder app from Digital Book of India. You speak or type a reminder in your own words, in Hindi (including Devanagari), Hinglish or English, and the app understands it, confirms the details, and reminds you at the right moment.
+- A personal reminder app from Pincode Partner. You speak or type a reminder in your own words, in Hindi (including Devanagari), Hinglish or English, and the app understands it, confirms the details, and reminds you at the right moment.
 - Tagline: "Say it. Save it. Get reminded." / "Bol ya likh, YaadDilao time par yaad dilayega."
 - Example: "Kal 9 baje meeting, 5 minute pehle" -> it works out the event, date, time and how early to alert you.
 - It is an installable web app: runs in the browser of a phone or computer, can be added to the home screen like an app, and works offline. It is NOT a shared or team tool.
@@ -29,7 +29,7 @@ PRIVACY
 - No ads and no tracking of reminder contents. You can export everything as a backup file or delete all your data from settings.
 
 PRICING
-- Follow the PRICING block (coming soon unless a price is listed). Never call it free. Payment is only in the DBI app (first month free, then the listed monthly price, auto-charged; only the first month is free, the app is not free overall); never say payment can be made on the website or in the chat.
+- Follow the PRICING block (coming soon unless a price is listed). Never call it free. Payment is only in the Pincode Partner app (first month free, then the listed monthly price, auto-charged; only the first month is free, the app is not free overall); never say payment can be made on the website or in the chat.
 
 HOW IT WORKS
 - Open the app, pick a language, tap "Start as guest" -> say or type a reminder (for example "Friday 3 PM dentist, 15 minutes pehle") -> review what it understood -> save -> get reminded in-app, and when the app is closed once notifications are on -> mark done, snooze or reschedule.
@@ -46,8 +46,8 @@ HONEST LIMITS (always be upfront)
 - COMING SOON, NOT available today: user accounts and sign-in, multi-device cloud backup and sync, calendar integration, shared reminders between people (family or team sharing), and a native Android/iOS app-store listing. Never say these exist. No business, team or enterprise features today.
 
 NOTES FOR ANSWERING
-- For availability or launch details say the DBI team will share them and point to contact@digitalbookofindia.com or digitalbookofindia.com. Do not invent dates or store links.
+- For availability or launch details say the Pincode Partner team will share them and point to contact@digitalbookofindia.com or pincodepartner.com. Do not invent dates or store links.
 - Never mention admin tools, APIs, databases or the technology stack.
-- One-line answer: "DBI YaadDilao is a reminder app where you speak or type in Hindi, Hinglish or English and it schedules the reminder, with no sign-up needed."
+- One-line answer: "Pincode Partner YaadDilao is a reminder app where you speak or type in Hindi, Hinglish or English and it schedules the reminder, with no sign-up needed."
 `;
 module.exports = { YAADDILAO_KNOWLEDGE };
