@@ -21,19 +21,19 @@ import {
 
 const BOTTOM_HIGHLIGHTS = [
     {
-        title: "Verified\nBusinesses",
+        title: "FTL & PTL\nFreight",
         icon: MapPin
     },
     {
-        title: "Interactive\nBusiness Map",
+        title: "Express &\nLast-Mile",
         icon: Users
     },
     {
-        title: "Business\nEvents",
+        title: "Warehousing\n& Cold Chain",
         icon: Calendar
     },
     {
-        title: "Digital\nMarketplace",
+        title: "Packers &\nSpecial Cargo",
         icon: Star
     }
 ];
@@ -72,7 +72,7 @@ export default function BrowseByNeed() {
                             <div className="absolute inset-y-0 left-0 w-[138.9%]">
                                 <Image
                                     src="/assets/india-map-categories-v1.webp"
-                                    alt="Find Everything You Need — Digital Catalog Map"
+                                    alt="Every Freight Mode You Need — Logistics Catalog Map"
                                     fill
                                     className="object-contain drop-shadow-[0_24px_50px_rgba(30,58,138,0.22)]"
                                     sizes="(max-width: 1024px) 140vw, 1000px"
@@ -92,18 +92,18 @@ export default function BrowseByNeed() {
                         {/* Sub-Header Pill */}
                         <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/95 border border-slate-200/90 shadow-sm text-[10.5px] font-black uppercase tracking-widest text-slate-700 mb-4 sm:mb-5">
                             <span className="w-1.5 h-1.5 rounded-full bg-blue-600" />
-                            Digital Catalog
+                            Logistics Catalog
                         </div>
 
                         {/* Title with clear vertical gap */}
                         <h2 className="text-3xl sm:text-4xl lg:text-[44px] xl:text-[50px] font-black tracking-tight leading-[1.2] sm:leading-[1.18] text-[#0d1d3a] font-display flex flex-col gap-2 sm:gap-2.5">
-                            <span>Find Everything</span>
+                            <span>Every Freight Mode</span>
                             <span className="text-[#2563eb]">You Need</span>
                         </h2>
 
                         {/* Subtitle with spacious leading */}
                         <p className="mt-4 sm:mt-5 text-sm sm:text-base lg:text-[15px] font-medium text-slate-600 max-w-xl leading-[1.7] mx-auto lg:mx-0">
-                            Experience India&apos;s most comprehensive digital directory. From essential daily services to professional consultations, we&apos;ve mapped every sector to bring the best of Bharat to your fingertips.
+                            Experience India&apos;s comprehensive logistics catalog. From road, air, rail, and sea freight to 3PL warehousing, cold storage, and last-mile courier delivery — we&apos;ve mapped every capability.
                         </p>
 
                         {/* Explore All Categories Button */}
@@ -112,7 +112,7 @@ export default function BrowseByNeed() {
                                 href="/explore-categories"
                                 className="inline-flex items-center gap-2.5 px-8 py-3.5 rounded-full bg-[#1b3b7a] hover:bg-[#152e60] text-white text-xs sm:text-sm font-extrabold tracking-wide shadow-[0_8px_20px_rgba(27,59,122,0.28)] hover:shadow-[0_12px_24px_rgba(27,59,122,0.38)] hover:translate-x-1 active:scale-95 transition-all duration-300"
                             >
-                                <span>Explore All Categories</span>
+                                <span>Explore Logistics Categories</span>
                                 <ArrowRight className="w-4 h-4" />
                             </Link>
                         </div>

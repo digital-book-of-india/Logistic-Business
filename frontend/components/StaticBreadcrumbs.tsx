@@ -11,7 +11,7 @@ const PAGES: Record<string, string> = {
     "/business": "Find Businesses",
     "/contact": "Contact",
     "/support": "Support",
-    "/why-dbi": "Why DBI",
+    "/why-logistics": "Why Logistics",
     "/how-to-register": "How to Register",
     "/listing-benefits": "Listing Benefits",
     "/mapping-plans": "Plans",

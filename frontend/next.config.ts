@@ -101,6 +101,11 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
+        source: '/why-dbi',
+        destination: '/why-logistics',
+        permanent: true,
+      },
+      {
         source: '/index.php',
         destination: '/',
         permanent: true,

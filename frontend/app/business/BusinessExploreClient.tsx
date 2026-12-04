@@ -252,10 +252,10 @@ export default function BusinessExploreClient() {
 
                                     <motion.div whileHover={{ scale: 1.03, y: -1 }} whileTap={{ scale: 0.98 }} className="w-full sm:w-auto">
                                         <Link 
-                                            href="/why-dbi" 
+                                            href="/why-logistics" 
                                             className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-4 rounded-2xl bg-white hover:bg-slate-50 border border-slate-200 text-[#0b192c] font-display font-black text-xs uppercase tracking-wider shadow-[0_4px_16px_rgba(15,23,42,0.04)] hover:border-blue-300 hover:text-[#2563eb] transition-all"
                                         >
-                                            <span>Why Choose DBI?</span>
+                                            <span>Why Choose Logistics?</span>
                                         </Link>
                                     </motion.div>
                                 </div>

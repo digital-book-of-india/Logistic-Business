@@ -95,9 +95,9 @@ function FeatureCard3D({
 
 const FEATURE_CARDS = [
     {
-        title: "Events &\nNetworking",
+        title: "FTL & PTL\nFreight",
         graphic: EventsGraphic,
-        href: "/summit-2026",
+        href: "/search",
         color: "text-purple-600",
         iconBg: "bg-purple-50",
         hoverBorder: "hover:border-purple-400",
@@ -105,9 +105,9 @@ const FEATURE_CARDS = [
         glow: "bg-purple-400/35"
     },
     {
-        title: "Verified\nBusinesses",
+        title: "Verified\nCarriers",
         graphic: VerifiedGraphic,
-        href: "/listing-benefits",
+        href: "/why-logistics",
         color: "text-emerald-600",
         iconBg: "bg-emerald-50",
         hoverBorder: "hover:border-emerald-400",
@@ -115,7 +115,7 @@ const FEATURE_CARDS = [
         glow: "bg-emerald-400/35"
     },
     {
-        title: "AI-Powered\nSearch",
+        title: "Pincode &\nLane Search",
         graphic: AiSearchGraphic,
         href: "/search",
         color: "text-cyan-600",
@@ -125,7 +125,7 @@ const FEATURE_CARDS = [
         glow: "bg-cyan-400/35"
     },
     {
-        title: "DBI\nFranchise",
+        title: "Logistics\nFranchise",
         graphic: FranchiseGraphic,
         href: "https://franchise.digitalbookofindia.com",
         external: true,
@@ -136,9 +136,9 @@ const FEATURE_CARDS = [
         glow: "bg-orange-400/35"
     },
     {
-        title: "Voice\nSearch",
+        title: "Warehousing\n& 3PL",
         graphic: VoiceGraphic,
-        href: "/search",
+        href: "/explore-categories",
         color: "text-teal-600",
         iconBg: "bg-teal-50",
         hoverBorder: "hover:border-teal-400",
@@ -146,9 +146,9 @@ const FEATURE_CARDS = [
         glow: "bg-teal-400/35"
     },
     {
-        title: "Business\nCommunity",
+        title: "Partner\nNetwork",
         graphic: CommunityGraphic,
-        href: "/community",
+        href: "/register/logistics",
         color: "text-sky-600",
         iconBg: "bg-sky-50",
         hoverBorder: "hover:border-sky-400",
@@ -193,19 +193,19 @@ export default function PlatformIntro() {
                             </span>
                             
                             <span className="uppercase font-black tracking-widest text-[9.5px] sm:text-[10px] text-slate-700">
-                                Digital Book of India
+                                Digital Book of Logistics
                             </span>
                         </div>
 
                         {/* Title with Proper Gap */}
                         <h2 className="text-3xl sm:text-4xl lg:text-[42px] xl:text-[48px] font-black tracking-tight text-[#0d1d3a] font-display flex flex-col gap-0.5 sm:gap-1.5 leading-tight sm:leading-[1.15]">
                             <span>Building India&apos;s</span>
-                            <span className="text-[#2563eb]">Business OS</span>
+                            <span className="text-[#2563eb]">Logistics OS</span>
                         </h2>
 
                         {/* Subtitle */}
                         <p className="mt-2.5 sm:mt-3.5 text-xs sm:text-sm lg:text-[15px] font-medium text-slate-600 max-w-xl leading-relaxed mx-auto">
-                            Your verified business directory for a stronger, connected and growing India.
+                            Your verified logistics network for a faster, connected, and resilient Indian supply chain.
                         </p>
 
                         {/* 6 Feature Cards: 2 columns on mobile, 3 columns on larger screens */}
@@ -230,7 +230,7 @@ export default function PlatformIntro() {
                             <ArrowRight className="w-4 h-4" />
                         </Link>
                             <ul className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1.5 text-[11.5px] sm:text-xs font-bold text-slate-600">
-                                {["Verified listings", "Local discovery", "Pan-India network"].map((point) => (
+                                {["Verified carriers", "Pan-India lanes", "Direct quotes"].map((point) => (
                                     <li key={point} className="flex items-center gap-1.5">
                                         <ShieldCheck className="w-3.5 h-3.5 text-emerald-600" strokeWidth={2.5} />
                                         {point}
@@ -257,7 +257,7 @@ export default function PlatformIntro() {
                             <div className="relative w-full max-w-[340px] xs:max-w-[400px] sm:max-w-[560px] md:max-w-[660px] lg:max-w-none lg:w-[645px] xl:w-[720px] lg:shrink-0 h-[330px] xs:h-[360px] sm:h-[380px] lg:h-[430px] xl:h-[480px] flex items-center justify-center -translate-x-[33%] scale-[1.5] xs:scale-[1.5] sm:scale-100 sm:-translate-x-[24%] md:translate-x-0 mx-auto lg:mx-0 lg:-ml-[240px] xl:-ml-[210px]">
                                 <Image
                                     src="/assets/india-business-os-map1.webp"
-                                    alt="Digital Book of India 3D Business OS Map"
+                                    alt="Digital Book of Logistics 3D Network Map"
                                     fill
                                     className="object-contain object-center select-none pointer-events-none drop-shadow-[0_16px_36px_rgba(37,99,235,0.2)] scale-100 sm:scale-100 transition-transform"
                                     sizes="(max-width: 640px) 100vw, (max-width: 1024px) 65vw, 880px"

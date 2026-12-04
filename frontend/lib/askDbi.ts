@@ -36,10 +36,10 @@ export interface ChatMessage {
 }
 
 export const SUGGESTIONS = [
-  "Show me restaurants in Delhi",
-  "Hotels near Connaught Place",
-  "How do I register my business on DBI?",
-  "What are DBI's pricing plans?",
+  "Find FTL transporters in Delhi NCR",
+  "Cold storage warehouses near Mumbai",
+  "How do I register my logistics business?",
+  "What freight & courier modes are supported?",
 ];
 
 // Only matches an explicit ask for the user's own location — GPS is requested solely when this

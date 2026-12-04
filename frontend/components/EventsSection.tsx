@@ -10,10 +10,10 @@ import Image from "next/image";
 import React from "react";
 
 const EVENT_HIGHLIGHTS = [
-    { icon: Users, title: "Meet Investors", desc: "In person & online", color: "text-[#2563eb] bg-blue-50 border-blue-100" },
-    { icon: Rocket, title: "Discover Startups", desc: "Pitch · Collaborate", color: "text-[#9333ea] bg-purple-50 border-purple-100" },
-    { icon: Share2, title: "Build Connections", desc: "Network across India", color: "text-emerald-600 bg-emerald-50 border-emerald-100" },
-    { icon: TrendingUp, title: "Grow Your Business", desc: "Deals, leads & reach", color: "text-amber-600 bg-amber-50 border-amber-100" },
+    { icon: Users, title: "Meet Fleet Partners", desc: "Shippers & carriers", color: "text-[#2563eb] bg-blue-50 border-blue-100" },
+    { icon: Rocket, title: "Logistics Tech", desc: "Track · Automate", color: "text-[#9333ea] bg-purple-50 border-purple-100" },
+    { icon: Share2, title: "Expand Corridors", desc: "Network across India", color: "text-emerald-600 bg-emerald-50 border-emerald-100" },
+    { icon: TrendingUp, title: "Grow Freight Volume", desc: "Contracts & lanes", color: "text-amber-600 bg-amber-50 border-amber-100" },
 ];
 
 export default function EventsSection() {
@@ -67,18 +67,18 @@ export default function EventsSection() {
                         {/* Sub-Header Pill */}
                         <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/95 backdrop-blur-md border border-slate-200/90 shadow-[0_2px_8px_rgba(15,23,42,0.04)] text-[10.5px] font-black uppercase tracking-widest text-slate-700 mb-5 sm:mb-6">
                             <span className="w-2 h-2 rounded-full bg-blue-600 animate-pulse" />
-                            India&apos;s First Hybrid Investment Summit
+                            India&apos;s Hybrid Logistics &amp; Supply Chain Summit
                         </div>
 
                         {/* Title with Relaxed Line-Height */}
                         <h2 className="text-3xl sm:text-4xl lg:text-[46px] xl:text-[52px] font-black tracking-tight leading-[1.2] sm:leading-[1.18] text-[#0d1d3a] font-display flex flex-col gap-2 sm:gap-3">
                             <span>Upcoming</span>
-                            <span className="text-[#2563eb]">Hybrid Events</span>
+                            <span className="text-[#2563eb]">Logistics Events</span>
                         </h2>
 
                         {/* Subtitle */}
                         <p className="mt-5 sm:mt-6 text-sm sm:text-base lg:text-[15px] font-medium text-slate-600 max-w-md leading-[1.7]">
-                            Join India&apos;s premier hybrid investment summit — bringing together investors, businesses and innovators in person and online.
+                            Join India&apos;s hybrid supply chain summit — bringing together fleet owners, 3PL warehouses, shippers, and logistics innovators.
                         </p>
 
                         {/* View Events CTA Button */}
@@ -149,7 +149,7 @@ export default function EventsSection() {
                             <div className="relative w-full h-full">
                                 <Image
                                     src="/assets/upcoming-event-summit1.webp"
-                                    alt="Upcoming Hybrid Events Desk Showcase"
+                                    alt="Upcoming Logistics Events Showcase"
                                     fill
                                     className="object-contain md:object-cover rounded-3xl drop-shadow-[0_20px_45px_rgba(30,58,138,0.22)] pointer-events-none transition-transform duration-300"
                                     sizes="(max-width: 640px) 100vw, (max-width: 1024px) 60vw, 850px"
@@ -158,47 +158,6 @@ export default function EventsSection() {
                         </motion.div>
                     </div>
 
-                </div>
-
-                {/* Past Events */}
-                <div className="mt-10 sm:mt-14">
-                    <div className="mb-4 flex items-center gap-3">
-                        <h3 className="font-display text-3xl font-black leading-[1.2] tracking-tight text-[#0d1d3a] sm:text-4xl lg:text-[46px] xl:text-[52px]">
-                            Past <span className="text-[#2563eb]">Events</span>
-                        </h3>
-                        <span className="h-px flex-1 bg-slate-300/60" />
-                    </div>
-
-                    <div className="grid grid-cols-1 gap-4">
-                        <div className="group flex w-full overflow-hidden rounded-3xl border border-slate-200/90 bg-white/95 shadow-[0_6px_20px_rgba(15,23,42,0.06)] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_14px_30px_rgba(15,23,42,0.12)]">
-                            <div className="relative w-[38%] shrink-0 sm:w-[34%]">
-                                <Image
-                                    src="/diwali/gifts-hampers.webp"
-                                    alt="AI Driven Diwali Mela 2026"
-                                    fill
-                                    sizes="(max-width: 640px) 38vw, 300px"
-                                    className="object-cover transition-transform duration-500 group-hover:scale-105"
-                                />
-                            </div>
-                            <div className="flex min-w-0 flex-1 flex-col justify-center gap-2 p-4 sm:p-6">
-                                <div className="flex flex-wrap items-center gap-2">
-                                    <span className="rounded-full bg-slate-100 px-2.5 py-1 text-[10px] font-black uppercase tracking-widest text-slate-600">
-                                        Past Event
-                                    </span>
-                                    <span className="rounded-full bg-amber-50 px-2.5 py-1 text-[10px] font-black uppercase tracking-widest text-amber-700">
-                                        AI Driven
-                                    </span>
-                                </div>
-                                <h4 className="font-display text-xl font-black leading-[1.2] tracking-tight text-[#0d1d3a] sm:text-3xl">
-                                    AI Driven Diwali Mela 2026
-                                </h4>
-                                <p className="text-xs font-bold text-[#2563eb] sm:text-sm">1 &ndash; 10 Nov 2026 &middot; Har Diwali Gift, Ek Hi Jagah</p>
-                                <p className="text-xs font-medium leading-relaxed text-slate-600 sm:text-sm">
-                                    An AI driven festive marketplace that connected families, corporates and sellers across India.
-                                </p>
-                            </div>
-                        </div>
-                    </div>
                 </div>
             </div>
         </section>

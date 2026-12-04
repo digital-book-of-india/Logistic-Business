@@ -11,7 +11,6 @@ const logos = [
     "/assets/logo1.webp",
     "/assets/logo2.webp",
     "/assets/logo3.webp",
-    "/assets/dbi-logo-full.webp",
     "/assets/logo5.webp",
     "/assets/logo6.webp",
     "/assets/logo7.webp"
@@ -22,7 +21,6 @@ const LOGO_DIMENSIONS: Record<string, { width: number; height: number }> = {
     "/assets/logo1.webp": { width: 48, height: 48 },
     "/assets/logo2.webp": { width: 120, height: 48 },
     "/assets/logo3.webp": { width: 102, height: 48 },
-    "/assets/dbi-logo-full.webp": { width: 122, height: 48 },
     "/assets/logo5.webp": { width: 83, height: 48 },
     "/assets/logo6.webp": { width: 38, height: 48 },
     "/assets/logo7.webp": { width: 98, height: 48 },
@@ -51,7 +49,7 @@ export default function MissionDigitalBharat() {
                         </span>
                         
                         <h3 className="text-2xl sm:text-4xl lg:text-[40px] font-black tracking-tight text-[#0d1d3a] font-display mt-2.5 leading-tight">
-                            Mission Digital Bharat
+                            Mission Digital Logistics
                         </h3>
                     </motion.div>
                 </div>

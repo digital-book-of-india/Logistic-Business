@@ -4,21 +4,21 @@ import Navbar from "@/components/Navbar";
 import HeroSection from "@/components/HeroSection";
 
 export const metadata: Metadata = {
-    title: "Digital Book of India: Verified Business Directory for Bharat",
-    description: "Digital Book of India is Bharat's premium digital directory connecting local verified businesses with customers. Register your business to boost online visibility, connect with buyers, and grow today.",
+    title: "Digital Book of Logistics: Verified Logistics & Freight Network for India",
+    description: "Digital Book of Logistics connects shippers with verified transporters, FTL/PTL fleet operators, warehouses, and last-mile courier partners across India.",
     alternates: { canonical: "https://digitalbookofindia.com" },
     openGraph: {
-        title: "Digital Book of India: Verified Business Directory for Bharat",
-        description: "Digital Book of India is Bharat's premium digital directory connecting local verified businesses with customers. Register your business to boost online visibility, connect with buyers, and grow today.",
+        title: "Digital Book of Logistics: Verified Logistics & Freight Network for India",
+        description: "Digital Book of Logistics connects shippers with verified transporters, FTL/PTL fleet operators, warehouses, and last-mile courier partners across India.",
         url: "https://digitalbookofindia.com",
-        siteName: "Digital Book of India",
+        siteName: "Digital Book of Logistics",
         images: [{ url: "/assets/og-image.jpg" }],
         type: "website",
     },
     twitter: {
         card: "summary_large_image",
-        title: "Digital Book of India: Verified Business Directory for Bharat",
-        description: "Digital Book of India is Bharat's premium digital directory connecting local verified businesses with customers. Register your business to boost online visibility, connect with buyers, and grow today.",
+        title: "Digital Book of Logistics: Verified Logistics & Freight Network for India",
+        description: "Digital Book of Logistics connects shippers with verified transporters, FTL/PTL fleet operators, warehouses, and last-mile courier partners across India.",
         images: ["/assets/og-image.jpg"],
     }
 };

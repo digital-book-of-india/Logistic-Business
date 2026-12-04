@@ -10,29 +10,29 @@ import Link from "next/link";
 
 const MAP_FEATURES = [
     {
-        title: "Business Discovery",
-        desc: "Find verified businesses, shops, restaurants, hotels and local services on an interactive map.",
+        title: "Carrier & Hub Discovery",
+        desc: "Find verified transporters, FTL/PTL fleet operators, warehouses, and courier hubs on an interactive map.",
         icon: MapPin,
         iconColor: "text-[#2563eb]",
         iconBg: "bg-[#e8f1fc]"
     },
     {
-        title: "Smart Navigation",
-        desc: "Get accurate directions and seamless navigation to your selected destination.",
+        title: "Smart Corridor Routing",
+        desc: "Plan highway lanes and get accurate distance and route guidance between pickup and delivery hubs.",
         icon: Navigation,
         iconColor: "text-[#2563eb]",
         iconBg: "bg-[#e8f1fc]"
     },
     {
-        title: "Instant Business Connect",
-        desc: "Call, WhatsApp or view complete business profiles directly from the map.",
+        title: "Instant Carrier Connect",
+        desc: "Call, WhatsApp, or view fleet payload specs and rate cards directly from the map.",
         icon: PhoneCall,
         iconColor: "text-[#2563eb]",
         iconBg: "bg-[#e8f1fc]"
     },
     {
         title: "Live Route Updates",
-        desc: "Track your journey with real-time route progress, ETA and distance updates.",
+        desc: "Track corridor progress, distance estimates, and serviceability across Indian pincodes.",
         icon: Zap,
         iconColor: "text-[#2563eb]",
         iconBg: "bg-[#e8f1fc]"
@@ -65,7 +65,7 @@ export default function MapGuide() {
                         transition={{ duration: 0.5 }}
                         className="text-3xl sm:text-4xl lg:text-[48px] xl:text-[52px] font-black tracking-tight text-[#0d1d3a] font-display"
                     >
-                        Explore India&apos;s <span className="text-[#2563eb]">Business Map</span>
+                        Explore India&apos;s <span className="text-[#2563eb]">Logistics Map</span>
                     </motion.h2>
                     <motion.p
                         initial={{ opacity: 0 }}
@@ -74,7 +74,7 @@ export default function MapGuide() {
                         transition={{ duration: 0.5, delay: 0.1 }}
                         className="text-slate-600 text-xs sm:text-sm md:text-[15px] max-w-2xl mx-auto leading-relaxed font-medium"
                     >
-                        Discover businesses, explore nearby places, navigate seamlessly and connect with verified business locations across India through our intelligent business mapping experience.
+                        Discover verified transporters, explore nearby warehouses, plan freight corridors, and connect with logistics partners across India.
                     </motion.p>
                 </div>
 
@@ -95,7 +95,7 @@ export default function MapGuide() {
                         <div className="relative w-full max-w-[620px] aspect-[1516/1038] rounded-2xl sm:rounded-3xl overflow-hidden shadow-[0_20px_45px_-10px_rgba(30,58,138,0.2)] border border-slate-200/90 bg-white">
                             <Image
                                 src="/assets/map-guide-search.webp"
-                                alt="Explore India's Business Map Interactive Experience"
+                                alt="Explore India's Logistics Map Interactive Experience"
                                 fill
                                 priority
                                 sizes="(max-width: 640px) 100vw, (max-width: 1024px) 90vw, 620px"

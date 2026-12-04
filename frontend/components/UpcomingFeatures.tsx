@@ -91,9 +91,9 @@ function OrbitBadge3D({
 
 const LEFT_BADGES = [
     { 
-        id: "retail", 
-        title: "Retail &\nCommerce", 
-        icon: ShoppingBag, 
+        id: "ftl", 
+        title: "FTL & PTL\nFreight", 
+        icon: Truck, 
         color: "text-blue-600", 
         iconBg: "bg-blue-50",
         hoverBorder: "hover:border-blue-400",
@@ -102,8 +102,8 @@ const LEFT_BADGES = [
         glow: "bg-blue-400/35"
     },
     { 
-        id: "travel", 
-        title: "Travel &\nHospitality", 
+        id: "air-sea", 
+        title: "Air & Sea\nCargo", 
         icon: Plane, 
         color: "text-indigo-600", 
         iconBg: "bg-indigo-50",
@@ -113,9 +113,9 @@ const LEFT_BADGES = [
         glow: "bg-indigo-400/35"
     },
     { 
-        id: "education", 
-        title: "Education\n& EdTech", 
-        icon: GraduationCap, 
+        id: "warehousing", 
+        title: "3PL &\nWarehousing", 
+        icon: ShoppingBag, 
         color: "text-purple-600", 
         iconBg: "bg-purple-50",
         hoverBorder: "hover:border-purple-400",
@@ -128,7 +128,7 @@ const LEFT_BADGES = [
 const RIGHT_BADGES = [
     { 
         id: "logistics", 
-        title: "Logistics &\nSupply Chain", 
+        title: "Last-Mile\nDelivery", 
         icon: Truck, 
         color: "text-amber-600", 
         iconBg: "bg-amber-50",
@@ -139,7 +139,7 @@ const RIGHT_BADGES = [
     },
     { 
         id: "healthcare", 
-        title: "Healthcare\n& Pharma", 
+        title: "Cold Chain\n& Pharma", 
         icon: HeartPulse, 
         color: "text-rose-600", 
         iconBg: "bg-rose-50",
@@ -150,7 +150,7 @@ const RIGHT_BADGES = [
     },
     { 
         id: "agri", 
-        title: "Agriculture\n& Agritech", 
+        title: "Agri & Bulk\nCommodities", 
         icon: Sprout, 
         color: "text-emerald-600", 
         iconBg: "bg-emerald-50",
@@ -255,17 +255,17 @@ export default function UpcomingFeatures() {
 
                         {/* Title */}
                         <h2 className="text-3xl sm:text-4xl lg:text-[40px] xl:text-[46px] font-black tracking-tight leading-[1.15] text-[#0d1d3a] font-display xl:whitespace-nowrap">
-                            Upcoming <span className="text-[#2563eb]">Categories</span>
+                            Upcoming <span className="text-[#2563eb]">Logistics Tech</span>
                         </h2>
 
                         {/* Paragraph 1 */}
                         <p className="mt-5 text-sm sm:text-base lg:text-[15.5px] font-medium text-slate-600 max-w-xl leading-[1.7] mx-auto lg:mx-0">
-                            We&apos;re not just building a directory; we&apos;re building the future of digital commerce in Bharat. Our upcoming roadmap includes AI-driven business intelligence, automated logistics optimization, and seamless financial solutions designed to empower every local vendor.
+                            We&apos;re building the digital backbone for Indian freight and fulfilment. Our upcoming roadmap includes instant pincode serviceability checks, rate estimation, and automated E-POD workflows for fleet operators.
                         </p>
 
                         {/* Paragraph 2 */}
                         <p className="mt-4 text-xs sm:text-sm lg:text-[14px] font-normal text-slate-500 max-w-xl leading-[1.7] mx-auto lg:mx-0">
-                            Stay ahead of the curve with tools that predict market trends, manage your supply chain in real-time, and connect you with high-intent buyers in your immediate vicinity.
+                            Stay ahead with lane intelligence, real-time fleet visibility, and direct shipper-to-carrier matching across every industrial corridor.
                         </p>
 
                         {/* Action Buttons */}

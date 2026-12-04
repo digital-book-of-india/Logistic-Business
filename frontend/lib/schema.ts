@@ -90,14 +90,14 @@ export function openingHoursSpec(
 // (written by backend/seed/seed-test-content.js). That claim is only kept when the business is
 // really verified (`isVerified`); otherwise it is dropped from what visitors and crawlers see.
 const VERIFIED_SENTENCE =
-    /\s*The business is listed and verified on Digital Book of India, so its address, timings, contact details and customer reviews are all available in one place\.?/i;
+    /\s*The business is listed and verified on Digital Book of (?:India|Logistics), so its address, timings, contact details and customer reviews are all available in one place\.?/i;
 
 export function stripUnbackedVerified(text: string, isVerified?: boolean): string {
     return isVerified ? text : text.replace(VERIFIED_SENTENCE, "").trim();
 }
 
 export function dropUnbackedVerifiedPoints(points: string[], isVerified?: boolean): string[] {
-    return isVerified ? points : points.filter((p) => !/^verified listing on digital book of india/i.test(p.trim()));
+    return isVerified ? points : points.filter((p) => !/^verified listing on digital book of (?:india|logistics)/i.test(p.trim()));
 }
 
 // --- Business URL slugs -----------------------------------------------------------------

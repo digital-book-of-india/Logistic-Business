@@ -11,12 +11,12 @@ const STEPS = [
     { id: "1", title: "Identity", desc: "Add your business name, category and basic profile.", icon: Building2 },
     { id: "2", title: "Contact", desc: "Verify your phone and email, and add your business address.", icon: MapPin },
     { id: "3", title: "Plan & Payment", desc: "Choose a monthly or yearly plan that fits your business and pay securely.", icon: CreditCard },
-    { id: "4", title: "Operations", desc: "Set your working hours and service areas.", icon: Clock },
+    { id: "4", title: "Fleet & Lanes", desc: "Set your operating hours, corridors, and vehicle capacity.", icon: Clock },
     { id: "5", title: "Verification", desc: "Verify with Aadhaar (DigiLocker) and your GST details.", icon: ShieldCheck },
     { id: "6", title: "Documents", desc: "Upload PAN, MSME and other supporting documents.", icon: FileText },
     { id: "7", title: "Face ID", desc: "Complete the owner face check for added trust & security.", icon: User },
     { id: "8", title: "Gallery", desc: "Upload your cover photo, business photos and catalog.", icon: Camera },
-    { id: "9", title: "Community", desc: "Join the Digital Book of India community to grow your network & reach.", icon: Users },
+    { id: "9", title: "Network", desc: "Join the Digital Book of Logistics network to connect with shippers.", icon: Users },
 ];
 
 export default function HowToRegister() {
@@ -58,16 +58,16 @@ export default function HowToRegister() {
                         transition={{ duration: 0.5 }}
                     >
                         <span className="inline-block rounded-full px-4 py-1 text-[10px] font-black uppercase tracking-[0.2em] bg-white/95 border border-slate-200/90 shadow-sm text-slate-700">
-                            Business Onboarding
+                            Partner Onboarding
                         </span>
                         
                         <h2 className="text-3xl sm:text-5xl lg:text-[50px] font-black tracking-tight text-[#0d1d3a] font-display mt-3 leading-tight">
-                            Register Your Business in <br className="hidden sm:block" />
+                            Register Your Fleet in <br className="hidden sm:block" />
                             <span className="text-[#2563eb]">9 Simple Steps</span>
                         </h2>
                         
                         <p className="text-slate-600 mt-2.5 max-w-2xl mx-auto text-xs sm:text-sm md:text-base font-medium leading-relaxed">
-                            Getting your business online is simple. Follow our streamlined onboarding process to create your verified Digital Book of India business profile.
+                            Getting your logistics business online is simple. Follow our streamlined onboarding process to create your verified Digital Book of Logistics profile.
                         </p>
                     </motion.div>
                 </div>

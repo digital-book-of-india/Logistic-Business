@@ -6,7 +6,7 @@ import { useState, useEffect, useRef } from "react";
 import { Button } from "@/components/ui/button";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X, ChevronDown, ChevronRight, Rocket, Map, ShieldCheck, PieChart, Search, Building2, Store, Handshake, Briefcase, Globe, Zap, Target, Sparkles, Circle, User, Settings, LogOut, Heart } from "lucide-react";
-import Image from "next/image";
+import { BrandLogo } from "./BrandLogo";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useTheme } from "@/components/ThemeProvider";
@@ -15,11 +15,11 @@ import { getDecryptedItem, removeEncryptedItem } from "@/lib/storage";
 import { getPageDetailHref } from "@/lib/page-routes";
 
 const navItems = [
-    { name: "Why DBI", href: "/why-dbi" },
-    { name: "Join Community", href: "/join-community" },
-    { name: "Mapping Plans", href: "/mapping-plans" },
+    { name: "Why Logistics", href: "/why-logistics" },
+    { name: "Join Network", href: "/join-community" },
+    { name: "Freight Plans", href: "/mapping-plans" },
     // separate franchise site: this link redirects there
-    { name: "Franchise", href: "https://franchise.digitalbookofindia.com" },
+    { name: "Partner Franchise", href: "https://franchise.digitalbookofindia.com" },
 ];
 
 const FEATURE_ICONS = [Building2, Map, ShieldCheck, PieChart, Search, Globe, Zap, Target, Sparkles, Rocket];
@@ -362,24 +362,8 @@ export default function Navbar() {
                     
                     {/* Brand Logo - 100% Seamlessly Blended (No Grey Box) */}
                     <div className="flex items-center">
-                        <Link href="/" className="flex items-center gap-3 min-w-0 flex-shrink-0 hover:opacity-90 transition-opacity whitespace-nowrap">
-                            <div className="relative flex items-center gap-2.5">
-                                <Image
-                                    src="/assets/dbi-mark.png"
-                                    alt="Digital Book of India"
-                                    sizes="80px"
-                                    width={743}
-                                    height={499}
-                                    className="h-11 sm:h-12 w-auto shrink-0 object-contain"
-                                    priority
-                                />
-                                <div className="flex flex-col items-start text-left leading-none">
-                                    <span className="text-[15px] sm:text-[17px] font-extrabold text-[#0b1530] tracking-tight">DIGITAL BOOK</span>
-                                    <span className="text-[15px] sm:text-[17px] font-extrabold text-blue-600 tracking-tight mt-1">OF INDIA</span>
-                                    <span className="mt-1 block h-[2px] w-8 rounded-full bg-orange-500" />
-                                    <span className="mt-1 text-[8px] sm:text-[9px] font-bold tracking-[0.2em] text-slate-600 whitespace-nowrap">FIND <span className="text-orange-500 mx-0.5">•</span> CONNECT <span className="text-orange-500 mx-0.5">•</span> GROW</span>
-                                </div>
-                            </div>
+                        <Link href="/" className="flex items-center gap-3 min-w-0 flex-shrink-0 hover:opacity-90 transition-opacity whitespace-nowrap" aria-label="Digital Book of Logistics Home">
+                            <BrandLogo />
                         </Link>
                     </div>
 

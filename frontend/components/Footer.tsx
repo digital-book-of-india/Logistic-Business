@@ -10,13 +10,14 @@ import Link from "next/link";
 import { useRouter, usePathname } from "next/navigation";
 import { useAuth } from "@/hooks/useAuth";
 import { getPageDetailHref } from "@/lib/page-routes";
+import { BrandLogo } from "./BrandLogo";
 
 // Features and Solutions are not plain links: they open the same lists as the navbar menus (see FooterMenu below).
 const QUICK_LINKS = [
-    { name: "Register Your Business", href: "/community/register" },
-    { name: "Why DBI", href: "/why-dbi" },
-    { name: "Join Community", href: "/community" },
-    { name: "Mapping Plans", href: "/mapping-plans" },
+    { name: "Register Logistics Partner", href: "/register/logistics" },
+    { name: "Why Logistics", href: "/why-logistics" },
+    { name: "Join Network", href: "/community" },
+    { name: "Freight Plans", href: "/mapping-plans" },
 ];
 
 type MenuItem = { name: string; directPageId?: string; subs: { name: string; id: string }[] };
@@ -202,7 +203,7 @@ export default function Footer() {
                 if (data.message === "Already subscribed") {
                     toast.info("You are already subscribed to our updates!");
                 } else {
-                    toast.success("Subscribed successfully! Welcome to Digital Book of India.");
+                    toast.success("Subscribed successfully! Welcome to Digital Book of Logistics.");
                 }
                 setEmail("");
             } else {
@@ -236,10 +237,10 @@ export default function Footer() {
                                 Accepting New Listings
                             </span>
                             <h3 className="text-xl sm:text-2xl lg:text-[26px] font-black text-white tracking-tight leading-snug">
-                                Own a business? Get discovered on Digital Book of India.
+                                Run a fleet, warehouse, or courier? Get discovered on Digital Book of Logistics.
                             </h3>
                             <p className="mt-1.5 text-[13px] sm:text-sm text-blue-100 font-medium max-w-lg">
-                                List your business in minutes and reach customers searching for you right now.
+                                Register your logistics business in minutes and connect with shippers searching for verified carriers right now.
                             </p>
                         </div>
                         <Link
@@ -261,30 +262,14 @@ export default function Footer() {
                         
                         {/* Brand Logo */}
                         <div className="flex items-center mb-5 sm:mb-6">
-                            <Link href="/" className="flex items-center gap-3 min-w-0 flex-shrink-0 hover:opacity-90 transition-opacity whitespace-nowrap">
-                                <div className="relative flex items-center gap-2.5">
-                                    <Image
-                                        src="/assets/dbi-mark.png"
-                                        alt="Digital Book of India"
-                                        sizes="80px"
-                                        width={743}
-                                        height={499}
-                                        className="h-11 sm:h-12 w-auto shrink-0 object-contain"
-                                        priority
-                                    />
-                                    <div className="flex flex-col items-start text-left leading-none">
-                                        <span className="text-[15px] sm:text-[17px] font-extrabold text-[#0b1530] tracking-tight">DIGITAL BOOK</span>
-                                        <span className="text-[15px] sm:text-[17px] font-extrabold text-blue-600 tracking-tight mt-1">OF INDIA</span>
-                                        <span className="mt-1 block h-[2px] w-8 rounded-full bg-orange-500" />
-                                        <span className="mt-1 text-[8px] sm:text-[9px] font-bold tracking-[0.2em] text-slate-600 whitespace-nowrap">FIND <span className="text-orange-500 mx-0.5">•</span> CONNECT <span className="text-orange-500 mx-0.5">•</span> GROW</span>
-                                    </div>
-                                </div>
+                            <Link href="/" className="flex items-center gap-3 min-w-0 flex-shrink-0 hover:opacity-90 transition-opacity whitespace-nowrap" aria-label="Digital Book of Logistics Home">
+                                <BrandLogo />
                             </Link>
                         </div>
 
                         {/* Description with Generous Leading and Spacing */}
                         <p className="text-[13.5px] leading-[1.75] text-slate-600 max-w-sm mb-6 sm:mb-7 font-medium">
-                            India&apos;s leading digital directory for businesses, professionals and communities. Connect, grow and build your future with us.
+                            India&apos;s verified logistics network connecting shippers, fleet operators, warehouses, and courier partners across every corridor.
                         </p>
 
                         {/* Circular 3D Social Buttons */}
@@ -403,7 +388,7 @@ export default function Footer() {
                                 Download Our App
                             </h4>
                             <p className="text-[12px] text-slate-600 font-medium leading-[1.65] mb-4">
-                                The Digital Book of India app is now available on Android.
+                                The Digital Book of Logistics app is now available on Android.
                             </p>
 
                             <div className="flex flex-row lg:flex-col items-center lg:items-start justify-center md:justify-start gap-2.5 w-full">
@@ -411,7 +396,7 @@ export default function Footer() {
                                     href="https://play.google.com/store/apps/details?id=com.digitalbookofindia.marketplace&hl=en_IN"
                                     target="_blank"
                                     rel="noopener noreferrer"
-                                    aria-label="Get the Digital Book of India app on Google Play"
+                                    aria-label="Get the Digital Book of Logistics app on Google Play"
                                     className="transition-transform hover:-translate-y-0.5 active:scale-95"
                                 >
                                     <img
@@ -444,7 +429,7 @@ export default function Footer() {
                 {/* Bottom Bar: Copyright & Made in India */}
                 <div className="pt-8 sm:pt-10 border-t border-slate-200/90 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-600">
                     <p className="text-center sm:text-left font-medium">
-                        © 2026 <strong className="text-slate-900 font-bold">Digital Book of India</strong>. All rights reserved.
+                        © 2026 <strong className="text-slate-900 font-bold">Digital Book of Logistics</strong>. All rights reserved.
                     </p>
 
                     <div className="flex items-center gap-2.5 font-bold">

@@ -8,11 +8,11 @@ import { MapPin, Globe, Users, Flag, Heart, ChevronRight } from "lucide-react";
 import Link from "next/link";
 
 const communityLevels = [
-    { title: "Your Area", icon: MapPin, desc: "Lead your neighborhood", href: "/community-area-head" },
-    { title: "Your Zone", icon: Globe, desc: "Manage your local zone", href: "/community-zone-head" },
-    { title: "Your City", icon: Users, desc: "Influence your whole city", href: "/community-city-head" },
-    { title: "Your State", icon: Flag, desc: "Represent your state", href: "/community-state-head" },
-    { title: "Your India", icon: Heart, desc: "A national visionary", href: "/community-india-head" },
+    { title: "Your Hub", icon: MapPin, desc: "Lead your local dispatch hub", href: "/community-area-head" },
+    { title: "Your Zone", icon: Globe, desc: "Manage your freight zone", href: "/community-zone-head" },
+    { title: "Your City", icon: Users, desc: "Coordinate city-wide fleets", href: "/community-city-head" },
+    { title: "Your State", icon: Flag, desc: "Represent state corridors", href: "/community-state-head" },
+    { title: "Your India", icon: Heart, desc: "Pan-India logistics partner", href: "/community-india-head" },
 ];
 
 export default function CommunityLeader() {
@@ -51,15 +51,15 @@ export default function CommunityLeader() {
                 <div className="text-center mb-8 sm:mb-10 space-y-2">
                     <motion.div initial={{ opacity: 0, y: 15 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}>
                         <span className="inline-block rounded-full px-4 py-1 text-[10px] font-black uppercase tracking-[0.2em] bg-white/95 border border-slate-200/90 shadow-sm text-slate-700">
-                            Community Leader
+                            Network Leadership
                         </span>
                         
                         <h2 className="text-3xl sm:text-5xl lg:text-[50px] font-black tracking-tight text-[#0d1d3a] font-display mt-3 leading-tight">
-                            Become a Community <span className="text-[#2563eb]">Leader</span>
+                            Become a Logistics <span className="text-[#2563eb]">Hub Partner</span>
                         </h2>
                         
                         <p className="text-slate-600 mt-2 max-w-2xl mx-auto text-xs sm:text-sm md:text-base font-medium leading-relaxed">
-                            Join a growing network of local champions making a real difference in their communities.
+                            Join our growing network of regional logistics leaders coordinating fleets, hubs, and verified carriers across India.
                         </p>
                     </motion.div>
                 </div>

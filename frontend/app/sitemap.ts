@@ -42,7 +42,7 @@ const STATIC_ROUTES: { path: string; priority: number; changeFrequency: Metadata
     { path: "/support", priority: 0.5, changeFrequency: "monthly" },
     { path: "/terms", priority: 0.3, changeFrequency: "yearly" },
     { path: "/upcoming-board", priority: 0.5, changeFrequency: "weekly" },
-    { path: "/why-dbi", priority: 0.6, changeFrequency: "monthly" },
+    { path: "/why-logistics", priority: 0.6, changeFrequency: "monthly" },
 ];
 
 // priority / changeFrequency are ignored by Google, and a fake `lastModified` (build time)

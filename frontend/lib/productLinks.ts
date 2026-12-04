@@ -16,7 +16,7 @@ export const PRODUCT_LINKS: ProductLink[] = [
     { name: "TripKhata", href: "/tripkhata", re: /trip\s*khata/i },
     { name: "YaadDilao", href: "/yaaddilao", re: /yaad\s*dil(ao|ayo|a)/i },
     { name: "Staffypie HRMS", href: "https://staffypie.com", external: true, re: /staffy\s*pie|staffpie|\bhrms\b/i },
-    { name: "DBI Franchise", href: "https://franchise.digitalbookofindia.com", external: true, re: /franchise|francise/i },
+    { name: "Logistics Franchise", href: "https://franchise.digitalbookofindia.com", external: true, re: /franchise|francise/i },
     { name: "Creator Studio", href: "/creator-studio", re: /creator\s*studio/i },
     { name: "Everyday Apps", href: "/services", re: /everyday apps/i },
 ];

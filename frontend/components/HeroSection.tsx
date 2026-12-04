@@ -1,72 +1,55 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { preconnect } from "react-dom";
 import { motion, AnimatePresence } from "framer-motion";
 import {
     Search,
     Mic,
     SendHorizontal,
-    Store,
-    Layers,
-    ShieldCheck,
-    Cctv,
-    ShoppingCart,
+    Truck,
+    Warehouse,
+    Package,
     MapPin,
     Loader2,
     FileText,
     X,
     ArrowRight,
+    Navigation,
 } from "lucide-react";
 import { useRouter } from "next/navigation";
 import Link from "next/link";
-import Image from "next/image";
 import { useAskDbi } from "@/components/ask/useAskDbi";
 import AskListingCards from "@/components/ask/AskListingCards";
 import { EnquiryModal, type EnquiryProduct } from "@/components/ask/EnquiryForm";
 import { PRODUCT_INFO } from "@/lib/askDbi";
 import { CHIP_QUESTIONS } from "@/lib/chipQuestions";
 import { PRODUCT_LINKS, productsIn, type ProductLink } from "@/lib/productLinks";
+import {
+    AnimatedIndiaRouteMap,
+    LogisticsPhoneMock,
+    ShipmentTrackerDemo,
+} from "@/components/LogisticsHeroVisuals";
 
 const PLACEHOLDER =
-    "Ask anything... (e.g. What is DBI Counter Guard?, How do I apply for a franchise?)";
+    "Ask anything... (e.g. FTL truck Delhi to Mumbai, cold storage near Pune, how to register fleet?)";
 
-// No fixed search chips for now (the hotels / restaurants ones are removed); the chips below keep changing (picked from 100+ ready questions).
 const FIXED_CHIPS: { label: string; icon: React.ReactNode }[] = [];
 const START_CHIPS = [
-    "What is DBI Counter Guard?",
-    "What is DBI Watch Guard?",
-    "What is DBI Franchise and its plans?",
-    "What services does DBI provide?",
-    "How do I apply for a franchise?",
-    "Which languages does DBI support?",
+    "Find FTL & PTL transporters",
+    "Warehousing & 3PL near me",
+    "How to register as a logistics partner?",
+    "Compare courier & parcel services",
+    "Cold chain & pharma transport",
+    "Check pincode & route coverage",
 ];
 const CHIP_ROTATE_MS = 5000;
 const CHIP_ICONS = [
-    <ShieldCheck key="a" size={14} className="text-emerald-600" />,
-    <Cctv key="b" size={14} className="text-sky-600" />,
-    <Layers key="c" size={14} className="text-violet-600" />,
-    <Store key="d" size={14} className="text-rose-500" />,
-    <FileText key="e" size={14} className="text-amber-600" />,
-    <Search key="f" size={14} className="text-cyan-600" />,
-];
-
-const PLAY_STORE_URL = "https://play.google.com/store/apps/details?id=com.digitalbookofindia.marketplace&hl=en_IN";
-const MARKETPLACE_WEB_URL = "https://app.digitalbookofindia.com";
-
-type Tile = { label: string; sub?: string; img: string; ask?: string; href?: string; external?: boolean; modal?: "marketplace" };
-const TILES: Tile[] = [
-    { label: "Business", sub: "Listing", img: "/assets/tiles/store.webp", href: "/search" },
-    { label: "Services", sub: "Everyday Apps", img: "/assets/tiles/services.webp", href: "/services" },
-    { label: "DBI Counter", sub: "Guard", img: "/assets/tiles/counter.webp", href: "/counterguard" },
-    { label: "DBI Watch", sub: "Guard", img: "/assets/tiles/watch.webp", href: "/watchguard" },
-    // DBI Map stays on this site; the Marketplace opens a small "get the app" popup
-    { label: "DBI", sub: "Map", img: "/assets/tiles/map.webp", href: "/nearby-map" },
-    { label: "DBI", sub: "Marketplace", img: "/assets/tiles/market.webp", modal: "marketplace" },
-    // Staffypie HRMS lives on its own site: opens staffypie.com in a new tab
-    { label: "Staffypie", sub: "HRMS", img: "/assets/tiles/staffypie.webp", href: "https://staffypie.com", external: true },
-    // Coming-soon page with the creator collab banner
-    { label: "DBI Creator", sub: "Studio", img: "/assets/tiles/creator-studio-v11.webp", href: "/creator-studio" },
+    <Truck key="a" size={14} className="text-blue-600" />,
+    <Warehouse key="b" size={14} className="text-emerald-600" />,
+    <FileText key="c" size={14} className="text-violet-600" />,
+    <Package key="d" size={14} className="text-amber-600" />,
+    <Navigation key="e" size={14} className="text-cyan-600" />,
+    <Search key="f" size={14} className="text-rose-500" />,
 ];
 
 // A button that opens a product page (external ones in a new tab)
@@ -144,46 +127,9 @@ function BotText({ text }: { text: string }) {
     );
 }
 
-function Robot() {
-    // Same feel as the icon tiles: soft glow behind on hover, lifts up, and squeezes slightly when pressed.
-    return (
-        <span className="group relative block cursor-pointer transition-transform duration-300 hover:-translate-y-1.5 active:scale-95">
-            <span className="pointer-events-none absolute inset-6 -z-10 rounded-full bg-blue-400/35 opacity-0 blur-2xl transition-opacity duration-500 group-hover:opacity-100 group-active:opacity-100" />
-            <Image
-                src="/assets/hero-robot.webp"
-                alt="DBI assistant robot"
-                width={800}
-                height={800}
-                sizes="(max-width: 1280px) 190px, 230px"
-                className="h-auto w-full select-none drop-shadow-[0_18px_26px_rgba(37,99,235,0.22)] transition-transform duration-300 group-hover:scale-105"
-                priority
-            />
-        </span>
-    );
-}
-
-function PhoneMock() {
-    // Same feel as the icon tiles and the robot: glow behind on hover, lifts up, squeezes slightly when pressed.
-    return (
-        <span className="group relative block cursor-pointer transition-transform duration-300 hover:-translate-y-1.5 active:scale-95">
-            <span className="pointer-events-none absolute inset-8 -z-10 rounded-[3rem] bg-blue-400/35 opacity-0 blur-2xl transition-opacity duration-500 group-hover:opacity-100 group-active:opacity-100" />
-            <Image
-                src="/assets/hero-phone-v4.webp"
-                alt="DBI apps: DBI HerCare, DBI Rakshak, DBI MediMate, DBI TripKhata, DBI YaadDilao"
-                width={900}
-                height={1210}
-                sizes="(max-width: 1280px) 240px, 280px"
-                className="h-auto w-full select-none transition-transform duration-300 group-hover:scale-[1.03]"
-                priority
-            />
-        </span>
-    );
-}
-
 export default function HeroSection() {
     const router = useRouter();
     const [input, setInput] = useState("");
-    const [appOpen, setAppOpen] = useState(false);
     const [enquiry, setEnquiry] = useState<EnquiryProduct | null>(null);
     const endRef = useRef<HTMLDivElement>(null);
     const { messages, loading, listening, transcribing, send, toggleVoice, reset } = useAskDbi();
@@ -297,14 +243,6 @@ export default function HeroSection() {
         // eslint-disable-next-line react-hooks/exhaustive-deps
     }, []);
 
-    // Esc closes the marketplace popup
-    useEffect(() => {
-        if (!appOpen) return;
-        const onKey = (e: KeyboardEvent) => e.key === "Escape" && setAppOpen(false);
-        window.addEventListener("keydown", onKey);
-        return () => window.removeEventListener("keydown", onKey);
-    }, [appOpen]);
-
     // Warm up the destinations people jump to from the answers
     useEffect(() => {
         const warm = () => {
@@ -332,26 +270,26 @@ export default function HeroSection() {
 
             <div className="relative z-10 container mx-auto px-4 sm:px-6 lg:px-8 max-w-[1280px]">
                 <div className="relative">
-                    {/* Robot | content | phone: three columns on large screens so nothing overlaps the search box */}
-                    <div className="lg:grid lg:grid-cols-[190px_minmax(0,1fr)_230px] xl:grid-cols-[230px_minmax(0,1fr)_270px] lg:items-center lg:gap-4">
+                    {/* Animated India Route Map | content | Logistics Phone Mock */}
+                    <div className="lg:grid lg:grid-cols-[210px_minmax(0,1fr)_240px] xl:grid-cols-[235px_minmax(0,1fr)_260px] lg:items-center lg:gap-5">
                     <div className="hidden lg:block">
-                        <Robot />
+                        <AnimatedIndiaRouteMap />
                     </div>
 
                     <div className="mx-auto flex w-full max-w-3xl flex-col items-center text-center">
-                        {/* On phones and tablets the robot sits above the heading (large screens show it in the left column) */}
-                        <div className="mb-2 w-28 sm:w-36 lg:hidden">
-                            <Robot />
+                        {/* On phones and tablets show compact route map badge above heading */}
+                        <div className="mb-3 w-44 sm:w-52 lg:hidden">
+                            <AnimatedIndiaRouteMap />
                         </div>
                         <div className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-3.5 py-1.5 text-[10.5px] font-black uppercase tracking-[0.16em] text-[#1e3a8a] shadow-sm">
-                            <IndiaFlag /> INDIA&apos;S DIGITAL BUSINESS ECOSYSTEM
+                            <IndiaFlag /> INDIA&apos;S VERIFIED LOGISTICS NETWORK
                         </div>
 
-                        <h1 className="mt-4 text-4xl font-black leading-[1.08] tracking-tight text-[#0d1d3a] sm:text-5xl lg:text-[56px]">
-                            Ask <span className="bg-gradient-to-r from-[#1d4ed8] via-[#2563eb] to-[#7c3aed] bg-clip-text text-transparent">DBI anything</span> about businesses in India
+                        <h1 className="mt-4 text-4xl font-black leading-[1.08] tracking-tight text-[#0d1d3a] sm:text-5xl lg:text-[54px]">
+                            Ask <span className="bg-gradient-to-r from-[#1d4ed8] via-[#2563eb] to-[#0ea5e9] bg-clip-text text-transparent">Logistics anything</span> across India
                         </h1>
                         <p className="mt-3 max-w-xl text-xs font-medium leading-relaxed text-slate-600 sm:text-sm">
-                            DBI, our AI assistant, answers questions about every Digital Book of India product and helps you find businesses, services and solutions near you.
+                            Our AI logistics assistant connects you with verified transporters, FTL/PTL fleet operators, warehouses, and courier partners across every corridor in India.
                         </p>
 
                         {askForm("hero-search-input", "mt-6")}
@@ -389,72 +327,12 @@ export default function HeroSection() {
                     </div>
 
                     <div className="hidden lg:block">
-                        <PhoneMock />
+                        <LogisticsPhoneMock />
                     </div>
                     </div>
 
-                    {/* Category tiles */}
-                    <div className="mx-auto mt-8 flex max-w-7xl flex-wrap justify-center gap-x-4 gap-y-6 sm:gap-x-4 lg:flex-nowrap lg:gap-x-3">
-                        {TILES.map((t) => {
-                            const body = (
-                                <>
-                                    <span className="relative flex h-[100px] w-[100px] items-center justify-center transition-all duration-300 group-hover:-translate-y-1.5 group-active:scale-95 sm:h-[124px] sm:w-[124px] lg:h-auto lg:w-full lg:max-w-[124px] lg:aspect-square">
-                                        {/* soft glow behind the icon on hover (same feel as the Business OS cards) */}
-                                        <span className="pointer-events-none absolute inset-3 -z-10 rounded-full bg-blue-400/35 opacity-0 blur-xl transition-opacity duration-500 group-hover:opacity-100" />
-                                        <Image src={t.img} alt="" width={588} height={513} unoptimized className="h-full w-full object-contain brightness-[1.34] contrast-[0.78] saturate-[0.74] drop-shadow-[0_8px_14px_rgba(37,99,235,0.12)] transition-transform duration-300 group-hover:scale-105" />
-                                        {/* glass sheen that sweeps across the icon on hover */}
-                                        <span className="pointer-events-none absolute inset-0 overflow-hidden rounded-[26%]">
-                                            <span className="absolute inset-0 -translate-x-full bg-gradient-to-r from-transparent via-white/60 to-transparent transition-transform duration-1000 ease-in-out group-hover:translate-x-full" />
-                                        </span>
-                                    </span>
-                                    <span className="mt-2 text-[11px] font-extrabold leading-tight text-slate-800 group-hover:text-blue-700">
-                                        {t.label}
-                                        {t.sub && <span className="block font-semibold text-slate-500">{t.sub}</span>}
-                                    </span>
-                                </>
-                            );
-                            const key = t.label + t.sub;
-                            if (t.modal) {
-                                return (
-                                    <button
-                                        key={key}
-                                        type="button"
-                                        // open the connection to the marketplace early (DNS + TLS ~0.4s) so the
-                                        // "open on the web" link feels instant; hover/touch/focus fire before the click
-                                        onMouseEnter={() => preconnect(MARKETPLACE_WEB_URL)}
-                                        onTouchStart={() => preconnect(MARKETPLACE_WEB_URL)}
-                                        onFocus={() => preconnect(MARKETPLACE_WEB_URL)}
-                                        onClick={() => { preconnect(MARKETPLACE_WEB_URL); setAppOpen(true); }}
-                                        className="group flex w-[108px] flex-col items-center text-center sm:w-[136px] lg:w-[11.5%]"
-                                    >
-                                        {body}
-                                    </button>
-                                );
-                            }
-                            if (t.href && t.external) {
-                                return (
-                                    <a key={key} href={t.href} target="_blank" rel="noopener noreferrer" className="group flex w-[108px] flex-col items-center text-center sm:w-[136px] lg:w-[11.5%]">
-                                        {body}
-                                    </a>
-                                );
-                            }
-                            return t.href ? (
-                                <Link key={key} href={t.href} className="group flex w-[108px] flex-col items-center text-center sm:w-[136px] lg:w-[11.5%]">
-                                    {body}
-                                </Link>
-                            ) : (
-                                <button
-                                    key={key}
-                                    type="button"
-                                    onClick={() => t.ask && ask(t.ask)}
-                                    disabled={busy}
-                                    className="group flex w-[108px] flex-col items-center text-center sm:w-[136px] lg:w-[11.5%] disabled:opacity-60"
-                                >
-                                    {body}
-                                </button>
-                            );
-                        })}
-                    </div>
+                    {/* Shipment Tracking Demo (Animated Status Timeline) */}
+                    <ShipmentTrackerDemo />
 
                     {/* Register CTA */}
                     <div className="mt-7 flex justify-center">
@@ -473,78 +351,6 @@ export default function HeroSection() {
             </div>
             {enquiry &&<EnquiryModal product={enquiry} onClose={() => setEnquiry(null)} />}
 
-            {/* DBI Marketplace: get the app */}
-            <AnimatePresence>
-                {appOpen && (
-                    <motion.div
-                        key="marketplace-app"
-                        initial={{ opacity: 0 }}
-                        animate={{ opacity: 1 }}
-                        exit={{ opacity: 0 }}
-                        transition={{ duration: 0.15 }}
-                        className="fixed inset-0 z-[10001] flex items-center justify-center bg-slate-900/50 p-4 backdrop-blur-sm"
-                        onClick={() => setAppOpen(false)}
-                    >
-                        <motion.div
-                            initial={{ opacity: 0, y: 14, scale: 0.97 }}
-                            animate={{ opacity: 1, y: 0, scale: 1 }}
-                            exit={{ opacity: 0, y: 14, scale: 0.97 }}
-                            role="dialog"
-                            aria-modal="true"
-                            aria-label="Get the DBI Marketplace app"
-                            onClick={(e) => e.stopPropagation()}
-                            className="relative w-full max-w-sm rounded-3xl bg-white p-6 text-center shadow-[0_24px_60px_-16px_rgba(15,23,42,0.45)]"
-                        >
-                            <button
-                                type="button"
-                                onClick={() => setAppOpen(false)}
-                                aria-label="Close"
-                                className="absolute right-3 top-3 flex h-8 w-8 items-center justify-center rounded-full text-slate-500 hover:bg-slate-100"
-                            >
-                                <X size={16} />
-                            </button>
-                            <div className="mx-auto h-24 w-28">
-                                <Image src="/assets/tiles/market.webp" alt="" width={588} height={513} unoptimized className="h-full w-full object-contain mix-blend-multiply brightness-[1.34] contrast-[0.78] saturate-[0.74]" />
-                            </div>
-                            <h3 className="mt-2 text-xl font-black text-[#0d1d3a]">
-                                DBI <span className="text-[#2563eb]">Marketplace</span>
-                            </h3>
-                            <p className="mt-1 text-sm font-medium text-slate-600">Get the DBI Marketplace app.</p>
-
-                            <div className="mt-5 space-y-2.5">
-                                <a
-                                    href={PLAY_STORE_URL}
-                                    target="_blank"
-                                    rel="noopener noreferrer"
-                                    className="flex w-full items-center justify-center gap-2 rounded-2xl bg-[#0d1d3a] px-4 py-3 text-sm font-bold text-white shadow-md transition-all hover:bg-[#1b3b7a] active:scale-95"
-                                >
-                                    <svg viewBox="0 0 24 24" className="h-5 w-5" aria-hidden="true">
-                                        <path d="M3.6 2.4 13.4 12 3.6 21.6a1.6 1.6 0 0 1-.6-1.2V3.6c0-.5.2-.9.6-1.2Z" fill="#00d2ff" />
-                                        <path d="m16.7 8.7-3.3 3.3 3.3 3.3 3.8-2.2c.9-.5.9-1.7 0-2.2l-3.8-2.2Z" fill="#ffd400" />
-                                        <path d="M3.6 2.4c.4-.3.9-.3 1.4 0l11.7 6.3L13.4 12 3.6 2.4Z" fill="#00e676" />
-                                        <path d="M3.6 21.6 13.4 12l3.3 3.3L5 21.6c-.5.3-1 .3-1.4 0Z" fill="#ff3d57" />
-                                    </svg>
-                                    Get it on Google Play
-                                </a>
-                                <div className="flex w-full items-center justify-center gap-2 rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm font-bold text-slate-400">
-                                    iPhone
-                                    <span className="rounded-full bg-amber-100 px-2 py-0.5 text-[10px] font-black uppercase tracking-wider text-amber-700">Coming soon</span>
-                                </div>
-                            </div>
-
-                            <a
-                                href={MARKETPLACE_WEB_URL}
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className="mt-4 inline-flex items-center gap-1 text-xs font-bold text-[#2563eb] hover:underline"
-                            >
-                                Or open it on the web <ArrowRight size={13} />
-                            </a>
-                        </motion.div>
-                    </motion.div>
-                )}
-            </AnimatePresence>
-
             {/* Full-page chat: opens as soon as a question is asked */}
             <AnimatePresence>
                 {chatOpen && (
@@ -556,15 +362,17 @@ export default function HeroSection() {
                         transition={{ duration: 0.18 }}
                         role="dialog"
                         aria-modal="true"
-                        aria-label="Ask DBI"
+                        aria-label="Ask Logistics"
                         className="fixed inset-0 z-[10000] flex flex-col bg-gradient-to-b from-[#f3f7fb] via-[#f7fafd] to-white"
                     >
                         <div className="flex items-center justify-between border-b border-slate-200/80 bg-white/90 px-4 py-2.5 backdrop-blur sm:px-6">
                             <div className="flex items-center gap-3">
-                                <Image src="/assets/hero-robot.webp" alt="" width={40} height={40} className="h-10 w-10 object-contain" />
+                                <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-blue-600 text-white shadow-sm">
+                                    <Truck size={20} />
+                                </div>
                                 <div className="leading-tight">
                                     <p className="text-sm font-black text-[#0d1d3a]">
-                                        Ask <span className="text-[#2563eb]">DBI</span>
+                                        Ask <span className="text-[#2563eb]">Logistics</span>
                                     </p>
                                     <p className="flex items-center gap-1 text-[11px] font-medium text-slate-500">
                                         <span className="h-1.5 w-1.5 rounded-full bg-emerald-500" /> Online

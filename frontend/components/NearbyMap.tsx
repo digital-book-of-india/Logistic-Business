@@ -1303,7 +1303,7 @@ export default function NearbyMap({ onClose }: { onClose: () => void }) {
     const handleShare = async (biz: Business) => {
         const shareData = {
             title: biz.brandName || biz.businessName,
-            text: `Check out ${biz.brandName || biz.businessName} on DBI!`,
+            text: `Check out ${biz.brandName || biz.businessName} on Digital Book of Logistics!`,
             url: `${window.location.origin}/business/${biz._id}`,
         };
         try {
@@ -2268,7 +2268,7 @@ export default function NearbyMap({ onClose }: { onClose: () => void }) {
                                                         href="/community/register"
                                                         className="text-blue-600 hover:underline text-xs font-bold"
                                                     >
-                                                        Register your business on Digital Book of India →
+                                                        Register your business on Digital Book of Logistics →
                                                     </Link>
                                                 </div>
                                             )}
