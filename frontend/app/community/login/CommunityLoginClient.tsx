@@ -136,13 +136,13 @@ export default function CommunityLoginClient() {
                             <Building2 className="w-7 h-7 stroke-[2.2]" />
                         </div>
                         <div className="inline-block px-3 py-1 rounded-full bg-white border border-slate-200 text-[#1d4ed8] text-[11px] font-bold uppercase tracking-wider mb-2 shadow-xs">
-                            Pincode Partner Commercial Portal
+                            Pincode Partner Logistics Partner Portal
                         </div>
                         <h1 className="text-2xl sm:text-3xl font-black text-[#0d1d3a] tracking-tight font-display">
                             Business Login
                         </h1>
                         <p className="text-slate-500 text-xs sm:text-sm mt-1 font-medium">
-                            Manage your verified business listing and orders
+                            Manage your verified transporter, courier, or fleet operator profile and shipments
                         </p>
                     </motion.div>
 
@@ -275,9 +275,9 @@ export default function CommunityLoginClient() {
 
                         <div className="mt-6 pt-5 border-t border-slate-100 text-center">
                             <p className="text-slate-500 text-xs font-medium">
-                                Don&apos;t have a business listing?{" "}
-                                <Link 
-                                    href="/community/register" 
+                                Don&apos;t have a logistics partner profile?{" "}
+                                <Link
+                                    href="/community/register"
                                     className="text-[#1d4ed8] hover:text-[#2563eb] font-bold hover:underline ml-1"
                                 >
                                     Register Business <ChevronRight size={13} className="inline ml-0.5" />

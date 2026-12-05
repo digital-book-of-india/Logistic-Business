@@ -241,7 +241,7 @@ function LoginContent({ setIsCheckingAuthGlobal }: { setIsCheckingAuthGlobal: (v
                     {/* Official badge */}
                     <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-50/90 border border-blue-200/80 text-[#1d4ed8] text-xs font-bold w-fit shadow-xs">
                         <span className="w-2 h-2 rounded-full bg-[#1d4ed8] animate-pulse" />
-                        Bharat&apos;s Verified Digital Directory
+                        India&apos;s Verified Logistics Network
                     </div>
 
                     {/* Headline */}
@@ -251,7 +251,7 @@ function LoginContent({ setIsCheckingAuthGlobal }: { setIsCheckingAuthGlobal: (v
                             <span className="text-[#2563eb]">Grow Together</span>
                         </h2>
                         <p className="mt-3 text-sm text-slate-600 leading-relaxed font-medium">
-                            Pincode Partner is a unified digital ecosystem where verified businesses, customers, services and opportunities come together on one trusted platform.
+                            Pincode Partner is India&apos;s verified logistics network connecting shippers with transporters, fleet operators, warehouses and courier partners on one trusted platform.
                         </p>
                     </div>
 
@@ -262,8 +262,8 @@ function LoginContent({ setIsCheckingAuthGlobal }: { setIsCheckingAuthGlobal: (v
                                 <ShieldCheck size={20} className="stroke-[2.2]" />
                             </div>
                             <div>
-                                <h3 className="text-xs font-bold text-slate-800">100% Verified Directory</h3>
-                                <p className="text-[11.5px] text-slate-500 font-medium">Government ID &amp; GST checked authentic businesses</p>
+                                <h3 className="text-xs font-bold text-slate-800">100% Verified Logistics Partners</h3>
+                                <p className="text-[11.5px] text-slate-500 font-medium">Government ID &amp; GST checked authentic transporters &amp; fleet operators</p>
                             </div>
                         </div>
 
@@ -283,7 +283,7 @@ function LoginContent({ setIsCheckingAuthGlobal }: { setIsCheckingAuthGlobal: (v
                             </div>
                             <div>
                                 <h3 className="text-xs font-bold text-slate-800">Made for Bharat</h3>
-                                <p className="text-[11.5px] text-slate-500 font-medium">Empowering local merchants, services and consumers nationwide</p>
+                                <p className="text-[11.5px] text-slate-500 font-medium">Empowering transporters, fleet operators and shippers nationwide</p>
                             </div>
                         </div>
                     </div>
@@ -306,7 +306,7 @@ function LoginContent({ setIsCheckingAuthGlobal }: { setIsCheckingAuthGlobal: (v
                                 Welcome Back
                             </h1>
                             <p className="text-slate-500 text-xs sm:text-sm mt-1 font-medium">
-                                Sign in to manage your {loginType === "business" ? "business listing" : "personal account"}
+                                Sign in to manage your {loginType === "business" ? "logistics business listing" : "shipper account"}
                             </p>
                             {/* Sent here from a page that needs an account (e.g. "Request a quote") */}
                             {searchParams.get("redirect") && (

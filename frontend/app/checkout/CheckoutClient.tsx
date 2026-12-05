@@ -664,7 +664,7 @@ export default function CheckoutClient() {
                         </div>
                         <div>
                             <h1 className="text-2xl md:text-3xl font-display font-bold uppercase tracking-widest leading-none">Secure Checkout</h1>
-                            <p className="opacity-50 text-[10px] md:text-xs font-bold uppercase tracking-[0.2em] mt-1.5">Review your order & Pay</p>
+                            <p className="opacity-50 text-[10px] md:text-xs font-bold uppercase tracking-[0.2em] mt-1.5">Review your booking & pay</p>
                         </div>
                     </div>
                 </motion.div>

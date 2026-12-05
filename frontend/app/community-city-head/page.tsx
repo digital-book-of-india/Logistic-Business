@@ -6,14 +6,14 @@ import { Users, Target, Globe, Zap, TrendingUp, ShieldCheck, Star, Handshake } f
 
 export const metadata = {
     title: "Community City Head Program",
-    description: "Lead your entire city. Become a City Head to influence metropolitan-scale commercial policies and growth.",
+    description: "Lead your entire city. Become a City Head to onboard, verify, and govern transporters, courier partners, fleet operators, and warehouses across the metropolitan area.",
     alternates: { canonical: "https://pincodepartner.com/community-city-head" },
 };
 
 const details = {
     level: "City" as const,
     title: "Community City Head",
-    description: "The architect of metropolitan growth. City Heads govern the entire city's category landscape, representing thousands of businesses and multiple industrial zones.",
+    description: "The architect of metropolitan growth. City Heads govern the entire city's logistics landscape, representing thousands of transporters, courier partners, fleet operators, and warehouses across multiple industrial zones.",
     visionPoints: [
         { title: "Metropolitan Policy", desc: "Influence the commercial pulse of the city by setting high-level industry standards.", icon: "Users" },
         { title: "Industrial Lobbying", desc: "Represent the city's businesses in large-scale commercial negotiations.", icon: "Globe" }

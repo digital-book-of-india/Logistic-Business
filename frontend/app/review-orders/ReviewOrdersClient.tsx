@@ -399,7 +399,7 @@ export default function ReviewOrdersClient() {
                         <div>
                             <h1 className="text-2xl md:text-3xl font-display font-bold uppercase tracking-widest leading-none italic">CHECKOUT</h1>
                             <p className="opacity-50 text-[10px] md:text-xs font-black uppercase tracking-[0.2em] mt-1.5 flex items-center gap-2">
-                                <ShieldCheck size={12} className="text-emerald-500" /> Multi-Restaurant Session Secure
+                                <ShieldCheck size={12} className="text-emerald-500" /> Multi-Partner Session Secure
                             </p>
                         </div>
                     </div>
@@ -515,7 +515,7 @@ export default function ReviewOrdersClient() {
                         <div className="space-y-1">
                             <p className="text-[10px] font-black uppercase tracking-widest text-amber-500 italic">Order Preferences: {orderType} • {scheduledTime}</p>
                             <p className="text-[10px] font-medium opacity-50 leading-relaxed uppercase tracking-tight italic">
-                                Bundle ordering is final. Prices include all applicable taxes and flat restaurant charges.
+                                Bundle booking is final. Prices include all applicable taxes and flat partner charges.
                             </p>
                         </div>
                     </div>

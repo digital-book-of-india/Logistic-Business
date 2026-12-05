@@ -10,7 +10,7 @@ import { PLAN_FAMILIES } from "@/lib/plans";
 export const metadata: Metadata = {
     title: "Mapping Plans",
     description:
-        "Pincode Partner plans for IMEs, Micro Enterprises, Small Enterprises, Medium Enterprises and Utility businesses, monthly or yearly. Pick the plan that fits your annual turnover and get a verified listing.",
+        "Pincode Partner mapping plans for transporters, courier partners, fleet operators, warehouses and other logistics businesses — IMEs, Micro, Small, Medium and Utility tiers, monthly or yearly. Pick the plan that fits your annual turnover and get a verified listing.",
     alternates: { canonical: `${SITE_URL}/mapping-plans` },
 };
 

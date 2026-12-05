@@ -6,14 +6,14 @@ import { Globe, Target, Users, Zap, TrendingUp, ShieldCheck, Star, Handshake } f
 
 export const metadata = {
     title: "Community Zone Head Program",
-    description: "Manage a cluster of areas. Become a Zone Head to oversee regional growth and category standardization.",
+    description: "Manage a cluster of areas. Become a Zone Head to oversee regional onboarding and verification standards for transporters, courier partners, fleet operators, and warehouses.",
     alternates: { canonical: "https://pincodepartner.com/community-zone-head" },
 };
 
 const details = {
     level: "Zone" as const,
     title: "Community Zone Head",
-    description: "Orchestrate growth across multiple districts. As a Zone Head, you manage the regional cluster of Area Heads, ensuring seamless supply chains and standardized industry quality.",
+    description: "Orchestrate growth across multiple districts. As a Zone Head, you manage the regional cluster of Area Heads, ensuring seamless supply chains and standardized verification quality for transporters, courier partners, fleet operators, and warehouses.",
     visionPoints: [
         { title: "Regional Oversight", desc: "Coordinate between multiple Area Heads to ensure consistent quality and branding.", icon: "Globe" },
         { title: "Standardized Hubs", desc: "Build a regional excellence hub for your category across the entire zone.", icon: "Target" }

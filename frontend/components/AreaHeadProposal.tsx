@@ -5,10 +5,10 @@ import LeadershipProposal from "./LeadershipProposal";
 const details = {
     level: "Area" as const,
     title: "Community Area Head",
-    description: "Evolve from a member to a Market Architect. Build a powerful business lobby and dominate your local industry region with the Pincode Partner Guild.",
+    description: "Evolve from a member to a Market Architect. Lead the onboarding and verification of transporters, courier partners, fleet operators, and warehouses across your district with the Pincode Partner Guild.",
     visionPoints: [
-        { title: "Primary Authority", desc: "Become the main point of authority for your specific category in your district.", icon: "Target" },
-        { title: "Lead the Lobby", desc: "Ensure collective growth and standardize quality across your local industry.", icon: "Users" }
+        { title: "Primary Authority", desc: "Become the main point of authority for logistics and freight partners in your district.", icon: "Target" },
+        { title: "Lead the Lobby", desc: "Ensure collective growth and standardize verification quality across your local transporters and fleet operators.", icon: "Users" }
     ],
     mentorshipPoints: [
         { title: "Access to Veterans", desc: "Junior members get mentorship from higher qualified community leaders.", icon: "Star" },

@@ -60,7 +60,7 @@ export default function CommunityClient() {
                             className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-blue-50 border border-blue-200/80 text-[10.5px] font-black uppercase tracking-[0.22em] text-[#1d4ed8] mb-5 shadow-xs"
                         >
                             <Sparkles size={12} className="text-amber-500 fill-amber-500" />
-                            <span>INDIA&apos;S PREMIER BUSINESS NETWORK</span>
+                            <span>INDIA&apos;S VERIFIED LOGISTICS NETWORK</span>
                         </motion.div>
 
                         <motion.h1 
@@ -77,7 +77,7 @@ export default function CommunityClient() {
                             transition={{ delay: 0.1 }}
                             className="text-base sm:text-lg lg:text-[19px] text-slate-600 max-w-3xl mx-auto leading-[1.75] font-medium"
                         >
-                            A thriving ecosystem where trust meets opportunity. Connect, collaborate, and scale with millions of verified businesses across the nation.
+                            A thriving freight ecosystem where trust meets opportunity. Connect, collaborate, and scale alongside verified transporters, courier partners, fleet operators, and warehouses across the nation.
                         </motion.p>
                     </div>
 
@@ -101,7 +101,7 @@ export default function CommunityClient() {
                                     Trust &amp; Safety <span className="font-serif italic font-normal text-[#2563eb]">First</span>
                                 </h3>
                                 <p className="text-slate-600 text-sm sm:text-[15px] leading-[1.8] font-medium mb-8">
-                                    Every member of the Pincode Partner community is verified through a rigorous multi-step compliance check. We ensure that all business interactions are safe, reliable, and legally sound.
+                                    Every transporter, courier partner, fleet operator, and warehouse in the Pincode Partner community is verified through a rigorous multi-step compliance check led by our local Area and City Heads. We ensure that every freight interaction is safe, reliable, and legally sound.
                                 </p>
                             </div>
                             <Button variant="link" className="p-0 text-[#2563eb] font-black uppercase tracking-widest text-xs gap-2 group/btn hover:no-underline w-fit" asChild>
@@ -129,7 +129,7 @@ export default function CommunityClient() {
                                     Collaborative <span className="font-serif italic font-normal text-amber-600">Growth</span>
                                 </h3>
                                 <p className="text-slate-600 text-sm sm:text-[15px] leading-[1.8] font-medium mb-8">
-                                    Join localized merchant hubs, leverage collective bulk-buying agreements, and receive real-time fraud advisories. Pincode Partner helps local enterprises compete on a national stage.
+                                    Join regional logistics hubs, leverage collective freight-rate agreements, and receive real-time fraud advisories. Pincode Partner helps transporters and fleet operators compete on a national stage.
                                 </p>
                             </div>
                             <Button variant="link" className="p-0 text-amber-600 font-black uppercase tracking-widest text-xs gap-2 group/btn hover:no-underline w-fit" asChild>
@@ -157,7 +157,7 @@ export default function CommunityClient() {
                             <div className="lg:col-span-7 flex flex-col justify-center pr-0 lg:pr-4">
                                 <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-blue-50 border border-blue-200 text-[10.5px] font-black uppercase tracking-widest text-[#1d4ed8] mb-4 w-fit shadow-xs">
                                     <Building2 size={13} />
-                                    <span>BUSINESS EMPOWERMENT</span>
+                                    <span>LOGISTICS EMPOWERMENT</span>
                                 </div>
 
                                 <h2 className="text-3xl sm:text-4xl lg:text-[46px] font-display font-black tracking-tight text-[#0b192c] mb-4 leading-[1.15]">
@@ -165,7 +165,7 @@ export default function CommunityClient() {
                                 </h2>
 
                                 <p className="text-slate-600 text-sm sm:text-base leading-[1.8] mb-8 font-medium max-w-xl">
-                                    Become an integral part of India&apos;s largest verified merchant network. Establish verified trust, amplify client discovery, and open daily trade avenues.
+                                    Become an integral part of India&apos;s largest verified logistics network. Establish verified trust, amplify shipper discovery, and open daily freight lanes.
                                 </p>
 
                                 <div className="flex flex-wrap items-center gap-3.5 sm:gap-4">

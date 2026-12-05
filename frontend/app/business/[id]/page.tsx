@@ -92,7 +92,7 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
         return {
             title: "Business Listing",
             description:
-                "Verified business listing on Pincode Partner — Bharat's premium digital directory.",
+                "Verified logistics business listing on Pincode Partner — Bharat's premium logistics directory.",
             alternates: { canonical: url },
         };
     }
@@ -100,7 +100,7 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
     const name = business.brandName || business.businessName || "Business Listing";
     const rawDescription =
         (business.description && stripUnbackedVerified(business.description, business.isVerified)) ||
-        `${name} on Pincode Partner — business listing with contact details, location and services${business.city ? ` in ${business.city}` : ""}.`;
+        `${name} on Pincode Partner — logistics business listing with contact details, location and services${business.city ? ` in ${business.city}` : ""}.`;
     const description = rawDescription.length > 160 ? `${rawDescription.slice(0, 157)}...` : rawDescription;
     const image = resolveImageUrl(business);
     const url = `${SITE_URL}/business/${businessPathSegment(id, name)}`;

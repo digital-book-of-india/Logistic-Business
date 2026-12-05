@@ -5,7 +5,7 @@ import { SITE_URL, organizationRef, websiteRef } from "@/lib/schema";
 export const metadata: Metadata = {
     title: "Contact Us",
     description:
-        "Get in touch with Pincode Partner. Reach our team for support, business inquiries, or feedback about our verified business directory.",
+        "Get in touch with Pincode Partner. Reach our team for support, partnership inquiries, or feedback about our verified logistics and freight network.",
     alternates: { canonical: `${SITE_URL}/contact` },
 };
 

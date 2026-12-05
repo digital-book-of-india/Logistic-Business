@@ -5,7 +5,7 @@ import AreaHeadProposal from "@/components/AreaHeadProposal";
 
 export const metadata = {
     title: "Community Area Head Program",
-    description: "Join the Pincode Partner Leadership Layer. Become an Area Head for your specific category and region, building a powerful business lobby.",
+    description: "Join the Pincode Partner Leadership Layer. Become an Area Head for your district, onboarding and verifying transporters, courier partners, fleet operators, and warehouses in your region.",
     alternates: { canonical: "https://pincodepartner.com/community-area-head" },
 };
 

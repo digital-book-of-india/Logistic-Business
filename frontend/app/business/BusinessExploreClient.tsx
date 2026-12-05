@@ -73,7 +73,7 @@ function PerspectiveCard({ children, className = "", glowClass = "bg-blue-100/50
 const features = [
     {
         title: "Digital Business Identity",
-        desc: "Create a professional digital presence for your business. Share your location, contact details, and services with thousands of verified local customers.",
+        desc: "Create a professional digital presence for your logistics business. Share your lanes, fleet, contact details, and services with thousands of verified shippers.",
         icon: Building2,
         iconColor: "text-blue-600 bg-blue-50 border-blue-200/80 group-hover:bg-[#2563eb] group-hover:text-white",
         hoverBorder: "hover:border-blue-400",
@@ -83,7 +83,7 @@ const features = [
     },
     {
         title: "Swadeshi Trust Badge",
-        desc: "Get verified by Pincode Partner. A verified badge builds immediate trust and credibility with customers looking for authentic local services.",
+        desc: "Get verified by Pincode Partner. A verified badge builds immediate trust and credibility with shippers looking for authentic, reliable logistics partners.",
         icon: ShieldCheck,
         iconColor: "text-emerald-600 bg-emerald-50 border-emerald-200/80 group-hover:bg-emerald-600 group-hover:text-white",
         hoverBorder: "hover:border-emerald-400",
@@ -93,7 +93,7 @@ const features = [
     },
     {
         title: "Interactive Map Visibility",
-        desc: "Appear on our high-speed interactive map. Allow customers to discover your physical location and navigate directly to your storefront.",
+        desc: "Appear on our high-speed interactive map. Allow shippers to discover your depot, warehouse, or hub location and navigate directly to it.",
         icon: MapPin,
         iconColor: "text-rose-600 bg-rose-50 border-rose-200/80 group-hover:bg-rose-600 group-hover:text-white",
         hoverBorder: "hover:border-rose-400",
@@ -103,7 +103,7 @@ const features = [
     },
     {
         title: "Direct Customer Inquiries",
-        desc: "Receive calls and messages directly from potential leads. Connect with customers at the exact moment they are looking for your services.",
+        desc: "Receive calls and messages directly from potential leads. Connect with shippers at the exact moment they are looking for a transporter or courier partner.",
         icon: MessageSquare,
         iconColor: "text-purple-600 bg-purple-50 border-purple-200/80 group-hover:bg-purple-600 group-hover:text-white",
         hoverBorder: "hover:border-purple-400",
@@ -113,7 +113,7 @@ const features = [
     },
     {
         title: "Category Optimization",
-        desc: "List your business in specialized categories (Food, Services, Retail, etc.) to ensure you appear in relevant local searches.",
+        desc: "List your business in specialized logistics categories (Freight, Courier, Warehousing, Fleet Rental, etc.) to ensure you appear in relevant searches.",
         icon: Search,
         iconColor: "text-amber-600 bg-amber-50 border-amber-200/80 group-hover:bg-amber-600 group-hover:text-white",
         hoverBorder: "hover:border-amber-400",
@@ -123,7 +123,7 @@ const features = [
     },
     {
         title: "Business Insights",
-        desc: "Understand your growth. Track how many people are viewing your profile and interacting with your business listings in real-time.",
+        desc: "Understand your growth. Track how many shippers are viewing your profile and interacting with your logistics listings in real-time.",
         icon: BarChart3,
         iconColor: "text-cyan-600 bg-cyan-50 border-cyan-200/80 group-hover:bg-cyan-600 group-hover:text-white",
         hoverBorder: "hover:border-cyan-400",
@@ -215,7 +215,7 @@ export default function BusinessExploreClient() {
                             >
                                 <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-blue-50 border border-blue-200/80 text-[10.5px] font-black uppercase tracking-[0.22em] text-[#1d4ed8] shadow-xs">
                                     <Sparkles size={12} className="text-amber-500 fill-amber-500" />
-                                    <span>FOR AUTHENTIC INDIAN ENTERPRISES</span>
+                                    <span>FOR AUTHENTIC INDIAN LOGISTICS BUSINESSES</span>
                                 </span>
                             </motion.div>
                             <div className="h-px flex-1 bg-gradient-to-l from-transparent via-blue-300 to-blue-500" />
@@ -236,7 +236,7 @@ export default function BusinessExploreClient() {
                                 </h1>
 
                                 <p className="text-sm sm:text-base lg:text-[17.5px] text-slate-600 max-w-2xl mx-auto lg:mx-0 leading-[1.8] font-medium">
-                                    Pincode Partner is on a mission to organize local commerce across Bharat. Build a certified digital identity, showcase verified credentials, and reach high-intent customers in your region.
+                                    Pincode Partner is on a mission to organize India&apos;s logistics and freight network. Build a certified digital identity, showcase verified credentials, and reach high-intent shippers along your lanes.
                                 </p>
 
                                 <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
@@ -297,7 +297,7 @@ export default function BusinessExploreClient() {
                                         </h3>
 
                                         <p className="text-xs sm:text-sm text-slate-600 font-medium leading-relaxed">
-                                            Every business on Pincode Partner undergoes strict physical and digital audits. We build a bulletproof trust ecosystem for vendors, enterprise buyers, and retail consumers.
+                                            Every business on Pincode Partner undergoes strict physical and digital audits. We build a bulletproof trust ecosystem for transporters, fleet operators, warehouses, and the shippers who rely on them.
                                         </p>
 
                                         {/* Floating Trust Badge with Depth */}
@@ -344,16 +344,16 @@ export default function BusinessExploreClient() {
                             transition={{ delay: 0.1 }}
                             className="text-2xl sm:text-4xl font-display font-black text-[#0b192c] tracking-tight"
                         >
-                            Empowering Bharat&apos;s Local Vendors
+                            Empowering Bharat&apos;s Logistics Partners
                         </motion.h2>
-                        <motion.p 
+                        <motion.p
                             initial={{ opacity: 0, y: 12 }}
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
                             transition={{ delay: 0.2 }}
                             className="text-sm sm:text-base text-slate-600 font-medium leading-relaxed max-w-3xl mx-auto"
                         >
-                            Our goal is to bring the authentic Swadeshi spirit into the digital age. By listing on Pincode Partner, you aren&apos;t just registering a web link—you become a recognized pillar in India&apos;s trusted commerce network.
+                            Our goal is to bring the authentic Swadeshi spirit into the digital age. By listing on Pincode Partner, you aren&apos;t just registering a web link—you become a recognized pillar in India&apos;s trusted logistics network.
                         </motion.p>
                     </div>
                 </section>
@@ -376,7 +376,7 @@ export default function BusinessExploreClient() {
                             transition={{ delay: 0.1 }}
                             className="text-sm sm:text-base text-slate-600 font-medium leading-relaxed"
                         >
-                            A purpose-built suite of discovery and verification tools designed to bring local footfall and verified online enquiries directly to you.
+                            A purpose-built suite of discovery and verification tools designed to bring verified shipper enquiries and booking leads directly to you.
                         </motion.p>
                     </div>
 
@@ -435,8 +435,8 @@ export default function BusinessExploreClient() {
                                         <div className="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse" />
                                         <span className="text-[10px] font-black uppercase tracking-widest text-emerald-300">Live Analytics Suite</span>
                                     </div>
-                                    <h4 className="text-xl sm:text-2xl font-display font-black text-white mb-1">Vendor Command Center</h4>
-                                    <p className="text-white/70 text-xs sm:text-sm font-medium">Manage catalog, track lead calls, and update operation hours with ease.</p>
+                                    <h4 className="text-xl sm:text-2xl font-display font-black text-white mb-1">Partner Command Center</h4>
+                                    <p className="text-white/70 text-xs sm:text-sm font-medium">Manage your fleet and services, track lead calls, and update operation hours with ease.</p>
                                 </div>
                             </motion.div>
                         </div>
@@ -452,7 +452,7 @@ export default function BusinessExploreClient() {
                                 <span className="text-[#2563eb] font-serif italic normal-case font-bold">Digitally Reimagined</span>
                             </h2>
                             <p className="text-sm sm:text-base text-slate-600 font-medium leading-relaxed">
-                                We furnish every onboarded merchant with an executive portal. Maintain real-time inventory updates, capture high-conversion inquiries, and protect your digital reputation with verified customer feedback.
+                                We furnish every onboarded logistics partner with an executive portal. Maintain real-time fleet and lane updates, capture high-conversion shipper inquiries, and protect your digital reputation with verified feedback.
                             </p>
 
                             {/* 4 Interactive 3D Status Badges */}
@@ -492,7 +492,7 @@ export default function BusinessExploreClient() {
                                 Your Path to <span className="text-[#2563eb] font-serif italic normal-case font-bold">Verification</span>
                             </h2>
                             <p className="text-sm sm:text-base text-slate-600 font-medium leading-relaxed">
-                                A simple 3-step structured process to establish your authorized presence on Pincode Partner.
+                                A simple 3-step structured process to establish your authorized presence as a logistics partner on Pincode Partner.
                             </p>
                         </div>
 
@@ -541,7 +541,7 @@ export default function BusinessExploreClient() {
                                 <span className="text-[#2563eb] font-serif italic normal-case font-bold">Verified Network</span>
                             </h2>
                             <p className="text-sm sm:text-base text-slate-600 font-medium leading-relaxed">
-                                At Pincode Partner, we prioritize authenticity over inflated volume. Every listing is audited for genuine physical existence, providing Indian citizens with dependable local trade access.
+                                At Pincode Partner, we prioritize authenticity over inflated volume. Every listing is audited for genuine physical existence, giving shippers dependable access to verified transporters and fleet operators.
                             </p>
 
                             <div className="space-y-3.5 pt-2">
@@ -549,7 +549,7 @@ export default function BusinessExploreClient() {
                                     "Zero fake automated bot accounts",
                                     "Physical & digital verification of documentation",
                                     "Strict coordinate-based map pinning for accurate transit",
-                                    "Unmediated direct contact lines with business owners"
+                                    "Unmediated direct contact lines with logistics partners"
                                 ].map((item, i) => (
                                     <motion.div 
                                         key={i} 
@@ -593,7 +593,7 @@ export default function BusinessExploreClient() {
                                     </h3>
 
                                     <p className="text-xs sm:text-sm text-slate-600 font-medium leading-relaxed">
-                                        We maintain rigorous benchmarks across our merchant directory. Every authorized listing guarantees authentic presence, eliminating fraud and honoring India&apos;s trade legacy.
+                                        We maintain rigorous benchmarks across our logistics directory. Every authorized listing guarantees authentic presence, eliminating fraud and honoring India&apos;s trade legacy.
                                     </p>
 
                                     {/* Verified Seal Ribbon Widget */}

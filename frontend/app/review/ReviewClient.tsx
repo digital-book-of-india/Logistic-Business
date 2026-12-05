@@ -199,7 +199,7 @@ export default function ReviewClient() {
                                         Thank You for Sharing!
                                     </h2>
                                     <p className="text-xs sm:text-sm text-slate-600 max-w-md mx-auto leading-relaxed mb-8 font-medium">
-                                        Your feedback has been successfully submitted and will be reviewed shortly. Your input empowers India&apos;s growing business community!
+                                        Your feedback has been successfully submitted and will be reviewed shortly. Your input empowers India&apos;s growing logistics network!
                                     </p>
 
                                     <Link href="/">
@@ -225,7 +225,7 @@ export default function ReviewClient() {
                                             Share Your <span className="text-[#2563eb]">Experience</span>
                                         </h1>
                                         <p className="mt-2.5 text-xs sm:text-sm text-slate-600 max-w-md mx-auto leading-relaxed font-medium">
-                                            How has Pincode Partner helped you connect and grow? Let others learn from your verified journey.
+                                            How has Pincode Partner helped you connect with transporters, courier partners, and logistics businesses? Let others learn from your verified journey.
                                         </p>
                                     </div>
 
@@ -344,7 +344,7 @@ export default function ReviewClient() {
                                                     type="text"
                                                     value={formData.role}
                                                     onChange={(e) => setFormData({ ...formData, role: e.target.value })}
-                                                    placeholder="e.g. Retail Store Owner, Founder"
+                                                    placeholder="e.g. Fleet Owner, Warehouse Manager"
                                                     className="w-full bg-white border border-slate-200/90 rounded-xl px-4 py-3 text-xs sm:text-sm font-medium text-slate-800 placeholder:text-slate-400 outline-none focus:border-blue-500 focus:ring-3 focus:ring-blue-100 shadow-2xs transition-all"
                                                 />
                                             </div>

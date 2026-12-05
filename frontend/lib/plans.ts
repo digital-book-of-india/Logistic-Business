@@ -58,7 +58,7 @@ export const PLAN_FAMILIES: PlanFamilyInfo[] = [
         advanced: [
             "Monthly listing report (views, calls, directions)",
             "Customer enquiry inbox with WhatsApp or email alerts",
-            "Digital catalog or menu",
+            "Digital catalog of services",
             "Publish offers and deals",
             "Certificate renewal reminder",
         ],

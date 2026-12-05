@@ -6,14 +6,14 @@ import { Heart, Target, Users, Zap, TrendingUp, ShieldCheck, Star, Handshake, Gl
 
 export const metadata = {
     title: "Community India Head Program",
-    description: "The ultimate leadership tier. Become a National Visionary to define the future of India's digital commerce.",
+    description: "The ultimate leadership tier. Become a National Visionary to define the future of India's verified logistics and freight network.",
     alternates: { canonical: "https://pincodepartner.com/community-india-head" },
 };
 
 const details = {
     level: "India" as const,
     title: "National Visionary Head",
-    description: "The architect of India's digital future. National Visionaries define the country's category landscape, orchestrating inter-state commercial harmony and defining the global hallmark of Indian craftsmanship.",
+    description: "The architect of India's digital logistics future. National Visionaries define the country's freight network landscape, orchestrating inter-state harmony among transporters, courier partners, fleet operators, and warehouses nationwide.",
     visionPoints: [
         { title: "National Digital Strategy", desc: "Formulate the nationwide roadmap for your category's digital dominance.", icon: "Star" },
         { title: "Global Export Lobby", desc: "Represent Indian businesses in international trade and global commercial arenas.", icon: "Globe" }

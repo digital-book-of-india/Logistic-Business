@@ -87,8 +87,8 @@ function PerspectiveTiltCard({
 
 const PILLARS = [
     {
-        title: "Verified Sellers",
-        desc: "Every business listed undergoes rigorous verification ensuring GST-authenticated authenticity and consumer trust.",
+        title: "Verified Partners",
+        desc: "Every logistics partner listed undergoes rigorous verification ensuring GST-authenticated authenticity and shipper trust.",
         icon: ShieldCheck,
         badge: "100% AUTHENTIC",
         accent: "text-blue-600",
@@ -98,7 +98,7 @@ const PILLARS = [
     },
     {
         title: "Local Expertise",
-        desc: "Discover services right in your pin code, backing your regional economy and neighborhood artisans directly.",
+        desc: "Discover transporters and warehousing partners right in your pin code, backing your regional logistics economy directly.",
         icon: MapPin,
         badge: "HYPERLOCAL",
         accent: "text-emerald-600",
@@ -108,7 +108,7 @@ const PILLARS = [
     },
     {
         title: "Direct Contact",
-        desc: "Connect directly with founders and shop owners with zero intermediary commission or hidden platform cuts.",
+        desc: "Connect directly with fleet operators and courier partners with zero intermediary commission or hidden platform cuts.",
         icon: Zap,
         badge: "0% COMMISSION",
         accent: "text-purple-600",
@@ -200,7 +200,7 @@ export default function ExploreCategoriesClient({ initialCategories = [] }: { in
                             className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-blue-50 border border-blue-200/80 text-[10.5px] font-black uppercase tracking-[0.22em] text-[#1d4ed8] shadow-xs mb-5"
                         >
                             <LayoutGrid size={13} className="text-[#2563eb]" />
-                            <span>DIGITAL DIRECTORY OF BHARAT</span>
+                            <span>LOGISTICS DIRECTORY OF BHARAT</span>
                         </motion.div>
                         
                         <motion.h1 
@@ -218,7 +218,7 @@ export default function ExploreCategoriesClient({ initialCategories = [] }: { in
                             transition={{ duration: 0.5, delay: 0.1 }}
                             className="text-sm sm:text-base lg:text-lg text-slate-600 max-w-2xl mx-auto leading-relaxed font-medium mb-8"
                         >
-                            Browse through our comprehensive directory of verified business sectors, micro-enterprises, and professional services across India.
+                            Browse through our comprehensive directory of verified logistics sectors — transporters, courier partners, fleet operators and warehouses — across India.
                         </motion.p>
 
                         {/* Interactive Category Search Bar */}
@@ -234,7 +234,7 @@ export default function ExploreCategoriesClient({ initialCategories = [] }: { in
                                     type="text"
                                     value={searchQuery}
                                     onChange={(e) => setSearchQuery(e.target.value)}
-                                    placeholder="Search 4000+ categories (e.g. Restaurants, Hospitals, Plumbers)..."
+                                    placeholder="Search 4000+ categories (e.g. Transporters, Courier Partners, Warehouses)..."
                                     className="w-full pl-11 pr-10 py-3.5 rounded-2xl bg-white border border-slate-200/90 text-xs sm:text-sm text-[#0b192c] placeholder:text-slate-400 shadow-[0_4px_16px_rgba(15,23,42,0.04)] focus:outline-none focus:border-[#2563eb] focus:ring-4 focus:ring-blue-100 transition-all font-medium"
                                 />
                                 {searchQuery && (
@@ -399,14 +399,14 @@ export default function ExploreCategoriesClient({ initialCategories = [] }: { in
                                 <span>VERIFIED ECOSYSTEM</span>
                             </div>
                             <p className="text-xs sm:text-[13px] text-slate-600 leading-relaxed font-medium">
-                                Each category above routes directly to GST-verified business profiles. Looking for specific establishments? Use{" "}
+                                Each category above routes directly to GST-verified logistics partner profiles. Looking for a specific transporter, courier or warehouse? Use{" "}
                                 <Link href="/search" className="text-[#2563eb] font-bold underline hover:text-blue-700">
                                     Search
                                 </Link>{" "}
                                 or explore our live{" "}
                                 <Link href="/nearby-map" className="text-[#2563eb] font-bold underline hover:text-blue-700">
                                     Nearby Map
-                                </Link>. Are you a founder?{" "}
+                                </Link>. Run a logistics business?{" "}
                                 <Link href="/how-to-register" className="text-[#2563eb] font-bold underline hover:text-blue-700">
                                     List your business
                                 </Link>{" "}

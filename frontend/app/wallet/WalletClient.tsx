@@ -430,7 +430,7 @@ export default function WalletClient() {
                     <div className="space-y-2 text-center sm:text-left">
                         <h4 className="text-[10px] font-black uppercase tracking-[0.3em] text-indigo-400">Security Commitment</h4>
                         <p className="text-[10px] font-medium leading-relaxed uppercase tracking-tight opacity-50 max-w-2xl italic">
-                            Your Pincode Partner Digital Wallet is protected by military-grade encryption. Every transaction is monitored for security. Once a PIN is set, it cannot be recovered without identity verification. Use your wallet for swift, secure multi-restaurant ordering.
+                            Your Pincode Partner Digital Wallet is protected by military-grade encryption. Every transaction is monitored for security. Once a PIN is set, it cannot be recovered without identity verification. Use your wallet for swift, secure payments to transporters and courier partners.
                         </p>
                     </div>
                 </motion.div>

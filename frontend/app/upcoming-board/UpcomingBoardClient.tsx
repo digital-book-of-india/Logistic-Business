@@ -202,7 +202,7 @@ export default function UpcomingBoardClient() {
                             transition={{ delay: 0.1 }}
                             className="text-sm sm:text-base lg:text-[17px] text-slate-600 max-w-2xl mx-auto leading-[1.8] font-medium"
                         >
-                            Explore cutting-edge tools, intelligent trade automation, and commerce solutions arriving soon to Pincode Partner.
+                            Explore cutting-edge tools, intelligent freight automation, and logistics solutions arriving soon to Pincode Partner.
                         </motion.p>
                     </div>
 
@@ -271,7 +271,7 @@ export default function UpcomingBoardClient() {
                             <div className="text-center sm:text-left">
                                 <p className="font-display font-black text-lg text-[#0b192c] mb-0.5">Stay Early &amp; Stay Notified</p>
                                 <p className="text-xs sm:text-sm text-slate-600 font-medium leading-relaxed">
-                                    Join our verified merchant network to receive early rollouts and beta invites for these features.
+                                    Join our verified logistics partner network to receive early rollouts and beta invites for these features.
                                 </p>
                             </div>
 

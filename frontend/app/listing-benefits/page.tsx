@@ -3,8 +3,8 @@ import Footer from "@/components/Footer";
 import BusinessListingSection from "@/components/BusinessListingSection";
 
 export const metadata = {
-    title: "Easy Business Listing",
-    description: "Effortlessly list your business on India's #1 digital directory and boost your online visibility.",
+    title: "Easy Logistics Business Listing",
+    description: "Effortlessly list your transporter, courier, warehouse or fleet business on Pincode Partner, India's verified logistics network, and boost your visibility to shippers.",
     alternates: { canonical: "https://pincodepartner.com/listing-benefits" },
 };
 

@@ -79,7 +79,7 @@ function CategorySubcategories({ initialSubcategories }: { initialSubcategories?
                             </h1>
                             <div className="h-1 w-24 bg-primary mx-auto rounded-full mb-6 shadow-[0_0_15px_rgba(0,157,255,0.5)]" />
                             <p className="text-muted-foreground text-sm md:text-lg max-w-2xl mx-auto font-medium">
-                                Select a specialty under <span className="text-primary font-bold">{categoryName}</span> to find verified businesses near you. Every specialty below narrows your search to a specific type of {categoryName.toLowerCase()} business, each with GST-verified listing details and, where completed, Pincode Partner&apos;s identity verification.
+                                Select a specialty under <span className="text-primary font-bold">{categoryName}</span> to find verified logistics partners near you. Every specialty below narrows your search to a specific type of {categoryName.toLowerCase()} partner, each with GST-verified listing details and, where completed, Pincode Partner&apos;s identity verification.
                             </p>
                         </motion.div>
                     </div>
@@ -135,7 +135,7 @@ function CategorySubcategories({ initialSubcategories }: { initialSubcategories?
                     {!loading && !error && (
                         <div className="max-w-2xl mx-auto text-center mt-16 pt-10 border-t border-border">
                             <p className="text-sm text-muted-foreground leading-relaxed">
-                                Don&apos;t see the exact specialty you&apos;re looking for? Try a direct <Link href={`/search?mainCategory=${encodeURIComponent(categoryName)}`} className="text-primary underline">search within {categoryName}</Link>, browse the full <Link href="/explore-categories" className="text-primary underline">category directory</Link>, or use the <Link href="/nearby-map" className="text-primary underline">nearby map</Link> to find {categoryName.toLowerCase()} businesses closest to your location.
+                                Don&apos;t see the exact specialty you&apos;re looking for? Try a direct <Link href={`/search?mainCategory=${encodeURIComponent(categoryName)}`} className="text-primary underline">search within {categoryName}</Link>, browse the full <Link href="/explore-categories" className="text-primary underline">category directory</Link>, or use the <Link href="/nearby-map" className="text-primary underline">nearby map</Link> to find {categoryName.toLowerCase()} logistics partners closest to your location.
                             </p>
                         </div>
                     )}

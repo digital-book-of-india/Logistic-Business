@@ -233,7 +233,7 @@ function RegisterContent() {
                     {/* Badge */}
                     <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-50/90 border border-blue-200/80 text-[#1d4ed8] text-xs font-bold w-fit shadow-xs">
                         <span className="w-2 h-2 rounded-full bg-[#1d4ed8] animate-pulse" />
-                        Join India&apos;s Verified Network
+                        Join India&apos;s Verified Logistics Network
                     </div>
 
                     {/* Headline */}
@@ -243,7 +243,7 @@ function RegisterContent() {
                             <span className="text-[#2563eb]">Experience Bharat</span>
                         </h2>
                         <p className="mt-3 text-sm text-slate-600 leading-relaxed font-medium">
-                            Create your personal account to discover verified local businesses, access authentic contact details, save favorite listings, and write verified reviews.
+                            Create your personal account to discover verified transporters, courier partners and fleet operators, access authentic contact details, save favorite logistics partners, and write verified reviews.
                         </p>
                     </div>
 
@@ -275,7 +275,7 @@ function RegisterContent() {
                             </div>
                             <div>
                                 <h3 className="text-xs font-bold text-slate-800">100% Free for Citizens</h3>
-                                <p className="text-[11.5px] text-slate-500 font-medium">Unlimited directory access and reviews nationwide</p>
+                                <p className="text-[11.5px] text-slate-500 font-medium">Unlimited access to verified logistics partners and reviews nationwide</p>
                             </div>
                         </div>
                     </div>
@@ -284,7 +284,7 @@ function RegisterContent() {
                     <div className="p-4 rounded-2xl bg-blue-50/60 border border-blue-200/70 text-xs text-slate-700">
                         <p className="font-bold text-[#1d4ed8] mb-1">Are you a Business Owner?</p>
                         <p className="text-[11.5px] text-slate-600 mb-2.5">
-                            Register your commercial enterprise to get verified, receive customer calls, and boost local discovery.
+                            Register your logistics business — fleet, warehouse or courier service — to get verified, receive customer calls, and boost local discovery.
                         </p>
                         <Link 
                             href="/community/register" 

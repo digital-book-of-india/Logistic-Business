@@ -126,7 +126,7 @@ export default function ContactClient() {
                             We&apos;re Here to <span className="font-serif italic font-normal text-[#2563eb]">Help You</span>
                         </h1>
                         <p className="mt-5 text-base sm:text-lg font-medium text-slate-600 leading-relaxed">
-                            Feel free to reach out to us with any inquiries or concerns. We&apos;re dedicated to helping you find the best local businesses and services in India.
+                            Feel free to reach out to us with any inquiries or concerns. We&apos;re dedicated to connecting shippers with trusted transporters, fleet operators, warehouses and courier partners across India.
                         </p>
                     </motion.header>
 

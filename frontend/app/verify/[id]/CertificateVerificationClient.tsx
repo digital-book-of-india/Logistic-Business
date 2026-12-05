@@ -207,7 +207,7 @@ export default function CertificateVerificationClient() {
                             <div className="max-w-md">
                                 <h3 className="text-2xl font-black text-[#0d1d3a] mb-2">Pincode Partner Trust Seal</h3>
                                 <p className="text-slate-600 text-sm leading-relaxed font-medium">
-                                    This business has been reviewed and approved. It is a recognized member of the Pincode Partner community.
+                                    This business has been reviewed and approved. It is a recognized member of Pincode Partner&apos;s verified logistics network.
                                 </p>
                             </div>
                         </div>

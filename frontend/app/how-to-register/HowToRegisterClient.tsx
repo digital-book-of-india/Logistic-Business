@@ -108,7 +108,7 @@ const STEPS = [
     {
         num: "03",
         title: "Location Coordinates",
-        desc: "Pin your storefront on the interactive map. We verify your pin code and GPS coordinates so nearby buyers can navigate directly.",
+        desc: "Pin your yard, warehouse, or office on the interactive map. We verify your pin code and GPS coordinates so shippers can locate you directly.",
         icon: MapPin,
         accent: "text-emerald-600",
         numColor: "text-slate-400 group-hover:text-emerald-600 group-hover:drop-shadow-[0_4px_12px_rgba(16,185,129,0.25)]",
@@ -121,7 +121,7 @@ const STEPS = [
     {
         num: "04",
         title: "Catalog & Gallery",
-        desc: "Upload high-resolution storefront photos, product catalogs, pricing, and operating hours to attract high-intent local footfall.",
+        desc: "Upload high-resolution photos of your fleet, warehouse, or office along with service pricing and operating hours to attract high-intent shippers.",
         icon: Upload,
         accent: "text-amber-600",
         numColor: "text-slate-400 group-hover:text-amber-600 group-hover:drop-shadow-[0_4px_12px_rgba(217,119,6,0.25)]",
@@ -186,16 +186,16 @@ export default function HowToRegisterClient() {
                             className="text-3xl sm:text-5xl lg:text-6xl font-display font-black text-[#0b192c] uppercase tracking-tight leading-[1.1] mb-5"
                         >
                             How to List Your <br className="hidden sm:inline" />
-                            <span className="text-[#2563eb] font-serif italic normal-case font-bold tracking-normal">Business Establishment</span>
+                            <span className="text-[#2563eb] font-serif italic normal-case font-bold tracking-normal">Logistics Business</span>
                         </motion.h1>
-                        
-                        <motion.p 
+
+                        <motion.p
                             initial={{ opacity: 0, y: 16 }}
                             animate={{ opacity: 1, y: 0 }}
                             transition={{ duration: 0.5, delay: 0.1 }}
                             className="text-sm sm:text-base lg:text-lg text-slate-600 max-w-2xl mx-auto leading-relaxed font-medium"
                         >
-                            Join India&apos;s most trusted digital directory in 4 simple steps. Empower your local establishment with verified Swadeshi digital authenticity.
+                            Join India&apos;s most trusted logistics network in 4 simple steps. Empower your transport, courier, fleet, or warehousing business with verified Swadeshi digital authenticity.
                         </motion.p>
                     </div>
 
@@ -271,7 +271,7 @@ export default function HowToRegisterClient() {
                                     {[
                                         { title: "Verification-Linked Phone", desc: "For instant founder e-KYC verification and dynamic authentication via OTP." },
                                         { title: "Legal Business Name & GSTIN/MSME", desc: "Matching exactly with your official trade documentation and bank records." },
-                                        { title: "High-Res Storefront Photos", desc: "Clear, authentic photographs of your entrance board and active premises." },
+                                        { title: "High-Res Business Photos", desc: "Clear, authentic photographs of your signage and active premises — yard, warehouse, or office." },
                                         { title: "Accurate GPS Coordinates", desc: "Your exact pin location to enable seamless nearby customer discovery." }
                                     ].map((item, i) => (
                                         <div key={i} className="flex items-start gap-4 p-3.5 rounded-2xl bg-white border border-slate-200/80 shadow-xs">
@@ -309,7 +309,7 @@ export default function HowToRegisterClient() {
 
                                 <div className="space-y-4 pt-2">
                                     {[
-                                        { title: "Incorrect Pin Location", desc: "Do not pin residential coordinates if your store is commercial. GPS radius is strictly validated." },
+                                        { title: "Incorrect Pin Location", desc: "Do not pin residential coordinates if your yard, warehouse, or office is commercial. GPS radius is strictly validated." },
                                         { title: "Blurry or Dark Photography", desc: "Unreadable signboards or stock internet images will lead to immediate rejection." },
                                         { title: "Mismatched Trade Entity Name", desc: "Ensure your Pincode Partner profile title aligns character-by-character with government records." },
                                         { title: "Irrelevant Category Selection", desc: "Listing in unrelated industry categories harms SEO and risks account suspension." }
@@ -340,16 +340,16 @@ export default function HowToRegisterClient() {
                         <div className="max-w-2xl mx-auto space-y-5 relative z-10">
                             <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white border border-blue-200 text-[10px] font-black uppercase tracking-widest text-[#2563eb] shadow-xs">
                                 <Sparkles size={11} className="text-amber-500 fill-amber-500" />
-                                <span>JOIN THOUSANDS OF MERCHANTS</span>
+                                <span>JOIN THOUSANDS OF LOGISTICS PARTNERS</span>
                             </span>
-                            
+
                             <h2 className="text-3xl sm:text-5xl font-display font-black text-[#0b192c] uppercase tracking-tight leading-tight">
                                 Ready to Build Your <br />
                                 <span className="text-[#2563eb] font-serif italic normal-case font-bold tracking-normal">Digital Identity?</span>
                             </h2>
-                            
+
                             <p className="text-xs sm:text-sm text-slate-600 font-medium max-w-xl mx-auto leading-relaxed">
-                                Join verified business owners across Bharat. Pincode Partner is more than a directory; it&apos;s your growth partner in the local discovery ecosystem.
+                                Join verified transporters, courier partners, fleet operators, and warehouses across Bharat. Pincode Partner is more than a directory; it&apos;s your growth partner in the logistics discovery ecosystem.
                             </p>
                             
                             <div className="pt-3">

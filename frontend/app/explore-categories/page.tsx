@@ -30,14 +30,14 @@ export async function generateMetadata(): Promise<Metadata> {
     const label = count >= 1000 ? `${Math.floor(count / 1000)},000+` : count > 0 ? `${count}` : "4,000+";
     const sample = names.slice(0, 12).join(", ");
     return {
-        title: `Explore ${label} Business Categories in India`,
+        title: `Explore ${label} Logistics Categories in India`,
         description:
             // Not a raw A-Z list of category names: that read as auto-generated in search snippets.
-            `Browse ${label} business categories on Pincode Partner: hotels, restaurants, hospitals, shops, services and more. ` +
-            `Find local businesses across Bharat by category, city or pin code.`,
+            `Browse ${label} logistics categories on Pincode Partner: transporters, courier partners, fleet operators, warehouses, 3PL and more. ` +
+            `Find verified logistics partners across India by category, city or pin code.`,
         keywords: [
-            "business categories India",
-            "local business directory categories",
+            "logistics categories India",
+            "logistics business directory categories",
             "Pincode Partner categories",
             ...names.slice(0, 60),
         ],

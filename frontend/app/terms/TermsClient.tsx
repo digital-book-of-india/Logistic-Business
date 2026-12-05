@@ -28,8 +28,8 @@ export default function TermsClient() {
 
             <section id="section-1">
                 <h2>1. About Pincode Partner</h2>
-                <p>Pincode Partner is a digital platform designed to help users discover businesses and help businesses create and manage their presence online.</p>
-                <p>Businesses may provide information such as their business name, category, address, contact details, timings, photographs, location and verification information for creating and managing their listings.</p>
+                <p>Pincode Partner is India&apos;s verified logistics and freight network, connecting shippers with transporters, FTL/PTL fleet operators, warehouses and courier partners, and helping those logistics businesses create and manage their presence online.</p>
+                <p>Transporters, fleet operators, warehouses and courier partners may provide information such as their business name, category, address, contact details, timings, photographs, location and verification information for creating and managing their listings.</p>
             </section>
 
             <section id="section-2">

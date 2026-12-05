@@ -120,7 +120,7 @@ const PILLARS = [
     {
         num: "03",
         title: "Physical Integrity",
-        desc: "GPS geofencing and geospatial mapping verify exact shop coordinates. Relocations automatically pause verified badges until re-inspection.",
+        desc: "GPS geofencing and geospatial mapping verify exact warehouse, hub and depot coordinates. Relocations automatically pause verified badges until re-inspection.",
         icon: MapPin,
         accent: "text-emerald-600",
         numColor: "text-slate-400 group-hover:text-emerald-600 group-hover:drop-shadow-[0_4px_14px_rgba(16,185,129,0.28)]",
@@ -206,7 +206,7 @@ export default function AccuracyShieldClient() {
                             transition={{ duration: 0.5, delay: 0.1 }}
                             className="text-sm sm:text-base lg:text-lg text-slate-600 max-w-2xl mx-auto leading-relaxed font-medium"
                         >
-                            Trust is not an afterthought; it is our foundation. The Pincode Partner Accuracy Shield is a multi-layered verification architecture ensuring pure data integrity across Indian commerce.
+                            Trust is not an afterthought; it is our foundation. The Pincode Partner Accuracy Shield is a multi-layered verification architecture ensuring pure data integrity across India's logistics network.
                         </motion.p>
                     </div>
 
@@ -230,7 +230,7 @@ export default function AccuracyShieldClient() {
                                     Proximity Meets Authenticity Without Middlemen Distortions
                                 </h2>
                                 <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-medium">
-                                    Every citizen deserves to locate local establishments without dead-end phone lines, phantom addresses, or paywalled manipulation. We cross-verify commercial registration against ground reality every single day.
+                                    Every shipper deserves to locate verified transporters, courier partners and warehouses without dead-end phone lines, phantom addresses, or paywalled manipulation. We cross-verify commercial registration against ground reality every single day.
                                 </p>
                             </div>
                         </PerspectiveTiltCard>
@@ -293,7 +293,7 @@ export default function AccuracyShieldClient() {
                                         Fraud <span className="text-purple-600 font-serif italic normal-case font-bold tracking-normal">Prevention</span>
                                     </h2>
                                     <p className="text-xs sm:text-sm text-slate-600 font-medium mt-1 leading-relaxed">
-                                        Automated barriers protecting Indian merchants and customers from bad actors:
+                                        Automated barriers protecting India's logistics partners and shippers from bad actors:
                                     </p>
                                 </div>
 
@@ -395,7 +395,7 @@ export default function AccuracyShieldClient() {
                             </h2>
                             
                             <p className="text-xs sm:text-sm text-slate-600 font-medium max-w-xl mx-auto leading-relaxed">
-                                Spotted an outdated address, incorrect phone number, or duplicate storefront? Submit a quick community report to protect fellow buyers.
+                                Spotted an outdated address, incorrect phone number, or duplicate listing? Submit a quick community report to protect fellow shippers.
                             </p>
                             
                             <div className="pt-3">

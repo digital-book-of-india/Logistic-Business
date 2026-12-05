@@ -6,14 +6,14 @@ import { Flag, Target, Users, Zap, TrendingUp, ShieldCheck, Star, Handshake, Glo
 
 export const metadata = {
     title: "Community State Head Program",
-    description: "Represent your entire state. Become a State Head to lead statewide industrial policy and digital expansion.",
+    description: "Represent your entire state. Become a State Head to lead statewide verification standards for transporters, courier partners, fleet operators, and warehouses.",
     alternates: { canonical: "https://pincodepartner.com/community-state-head" },
 };
 
 const details = {
     level: "State" as const,
     title: "Community State Head",
-    description: "Command the statewide industrial landscape. State Heads are the ultimate jurisdictional authorities, governing the harmony between cities and orchestrating state-level digital dominance.",
+    description: "Command the statewide logistics landscape. State Heads are the ultimate jurisdictional authorities, governing the harmony between cities and orchestrating the verification of transporters, courier partners, fleet operators, and warehouses statewide.",
     visionPoints: [
         { title: "Statewide Harmony", desc: "Ensure balanced commercial growth across all major cities and rural zones.", icon: "Flag" },
         { title: "Industrial Standard", desc: "Define the state's hallmark of quality for your specific business category.", icon: "Star" }

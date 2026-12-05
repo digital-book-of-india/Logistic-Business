@@ -8,10 +8,10 @@ export async function generateMetadata({ searchParams }: { searchParams: SearchP
     const params = await searchParams;
     const query = params.q || params.mainCategory || params.category;
 
-    const title = query ? `Search results for "${query}"` : "Search Verified Businesses";
+    const title = query ? `Search results for "${query}"` : "Search Verified Logistics Businesses";
     const description = query
-        ? `Browse verified businesses matching "${query}" on Pincode Partner — Bharat's premium digital directory.`
-        : "Search thousands of verified local businesses across India by name, category, or location on Pincode Partner.";
+        ? `Browse verified transporters, courier partners, and logistics businesses matching "${query}" on Pincode Partner — Bharat's premium logistics directory.`
+        : "Search thousands of verified transporters, courier partners, fleet operators, and warehouses across India by name, category, or location on Pincode Partner.";
 
     return {
         title,
@@ -26,7 +26,7 @@ export async function generateMetadata({ searchParams }: { searchParams: SearchP
 const collectionPageJsonLd = {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
-    name: "Search Verified Businesses",
+    name: "Search Verified Logistics Businesses",
     url: `${SITE_URL}/search`,
     isPartOf: { "@id": WEBSITE_ID },
 };

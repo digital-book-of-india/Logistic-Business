@@ -53,7 +53,7 @@ export default function SafetyClient() {
                             },
                             {
                                 title: "Fraud Alert System",
-                                desc: "Real-time alerts to the community about suspicious activities or reported entities to maintain a clean marketplace.",
+                                desc: "Real-time alerts to the community about suspicious activities or reported entities to maintain a trustworthy logistics network.",
                                 icon: ShieldAlert,
                                 color: "text-rose-500"
                             },

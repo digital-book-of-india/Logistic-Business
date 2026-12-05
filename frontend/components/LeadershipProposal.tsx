@@ -337,8 +337,8 @@ export default function LeadershipProposal({
                             Evolving the <span className="font-serif italic font-normal text-[#93c5fd]">National Ecosystem</span>
                         </h3>
                         <p className="text-sm sm:text-base text-slate-300 font-medium mb-8 max-w-2xl mx-auto leading-relaxed">
-                            {level} Leadership is a strategic appointment for high-qualified industry veterans.
-                            You represent the top 1% of the Pincode Partner Guild, driving regional growth and industrial standards.
+                            {level} Leadership is a strategic appointment for high-qualified logistics veterans.
+                            You represent the top 1% of the Pincode Partner Guild, driving the onboarding and verification of transporters, courier partners, fleet operators, and warehouses in your region.
                         </p>
                         <Link
                             href="/contact"

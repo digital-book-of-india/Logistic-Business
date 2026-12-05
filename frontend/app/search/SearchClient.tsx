@@ -3263,11 +3263,11 @@ function SearchResults() {
                       className="text-[30px] sm:text-5xl lg:text-[46px] xl:text-[52px] font-black tracking-tight leading-[1.08] text-[#0d1d3a]"
                     >
                       Find the{" "}
-                      <span className="text-[#2563eb]">Right Business</span>{" "}
+                      <span className="text-[#2563eb]">Right Logistics Partner</span>{" "}
                       Near You
                     </motion.h1>
                     <p className="mt-3 text-base sm:text-lg text-slate-600 font-medium">
-                      Search thousands of verified businesses across India
+                      Search thousands of verified transporters, courier partners, and logistics businesses across India
                     </p>
 
                     <HeroSearchForm

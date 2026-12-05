@@ -132,7 +132,7 @@ const Step5Gallery: React.FC<Step5GalleryProps> = ({
                   {t("uploadPhoto")}
                 </span>
                 <span className="text-xs text-slate-500 font-semibold mt-1">
-                  Store front / Primary business photo
+                  Fleet, warehouse, or primary business photo
                 </span>
                 <input
                   type="file"
@@ -162,7 +162,7 @@ const Step5Gallery: React.FC<Step5GalleryProps> = ({
           {!coverImage && (
             <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-10 bg-white/95 backdrop-blur-md px-5 py-2.5 rounded-full border-2 border-slate-300 shadow-xl whitespace-nowrap">
               <p className="text-xs font-black text-blue-700 uppercase tracking-wider flex items-center gap-2">
-                Upload Store Front Photo First
+                Upload Primary Business Photo First
               </p>
             </div>
           )}

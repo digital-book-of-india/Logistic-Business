@@ -139,7 +139,7 @@ export default function MappingPlans() {
                         AI-Powered <span className="font-serif italic normal-case font-extrabold tracking-normal text-[#1d4ed8]">Mapping Plans</span>
                     </h1>
                     <p className="mx-auto max-w-2xl text-base font-medium text-slate-600 sm:text-lg">
-                        Choose monthly or yearly, then pick the plan that fits your business&apos;s annual turnover.
+                        Choose monthly or yearly, then pick the plan that fits your logistics business&apos;s annual turnover.
                     </p>
 
                     <div className="mx-auto mt-8 inline-flex items-center gap-1 rounded-full border border-slate-200 bg-slate-50 p-1.5 shadow-sm" role="group" aria-label="Billing period">

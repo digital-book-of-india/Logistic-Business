@@ -229,7 +229,7 @@ export default function UpcomingDetailClient({ initialDetail }: { initialDetail?
 
                                 <h5 className="text-[#0b192c] font-display font-black text-xl mb-2 tracking-tight">Secure Your Position</h5>
                                 <p className="text-slate-600 text-xs sm:text-sm leading-relaxed mb-6 font-medium">
-                                    Join the verified trade network and secure early launch access in <strong className="text-[#0b192c]">{detail.title}</strong>.
+                                    Join the verified logistics network and secure early launch access in <strong className="text-[#0b192c]">{detail.title}</strong>.
                                 </p>
 
                                 {/* Upgraded 3D Hero Register Interest Button */}

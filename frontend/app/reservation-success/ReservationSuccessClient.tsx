@@ -42,7 +42,7 @@ function ReservationSuccessContent() {
                         Booking<br/>
                         <span className="text-emerald-500">Confirmed!</span>
                     </h1>
-                    <p className="text-white/60 font-medium text-lg italic">Get ready for an exceptional dining experience.</p>
+                    <p className="text-white/60 font-medium text-lg italic">Your logistics partner has been notified and will be in touch shortly.</p>
                 </div>
 
                 {/* Booking ID Banner */}

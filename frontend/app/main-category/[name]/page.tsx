@@ -39,8 +39,8 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
     if (await isMissingCategory(categoryName)) notFound();
 
     return {
-        title: `${categoryName} Businesses`,
-        description: `Explore verified ${categoryName} businesses and subcategories on Pincode Partner — Bharat's premium digital directory.`,
+        title: `${categoryName} Logistics Partners`,
+        description: `Explore verified ${categoryName} logistics partners and subcategories on Pincode Partner — India's verified logistics network.`,
         alternates: { canonical: `${SITE_URL}/main-category/${encodeURIComponent(categoryName)}` },
     };
 }
@@ -66,7 +66,7 @@ export default async function CategoryPage({ params }: { params: Params }) {
     const collectionPageJsonLd = {
         "@context": "https://schema.org",
         "@type": "CollectionPage",
-        name: `${categoryName} Businesses`,
+        name: `${categoryName} Logistics Partners`,
         url,
         isPartOf: { "@id": WEBSITE_ID },
         about: categoryName,

@@ -27,8 +27,8 @@ const COMMUNITY_FEATURES = [
         glow: "bg-sky-100/50",
         badgeBg: "bg-sky-50/80 text-sky-700 border-sky-100",
         title: "Inter-Member Flash Sales",
-        desc: "Got excess stock? Use the Community Broadcast Tool to offer a special \"Member-Only\" price to other businesses. Wholesalers clear inventory in seconds.",
-        label: "Internal Trade Tools"
+        desc: "Got spare truck or warehouse capacity? Use the Community Broadcast Tool to offer a special \"Partner-Only\" rate to other members. Fleet operators fill empty capacity in seconds.",
+        label: "Internal Freight Tools"
     },
     {
         icon: Share2,
@@ -38,8 +38,8 @@ const COMMUNITY_FEATURES = [
         glow: "bg-fuchsia-100/50",
         badgeBg: "bg-fuchsia-50/80 text-fuchsia-700 border-fuchsia-100",
         title: "The \"Cross-Sell\" Engine",
-        desc: "Our AI tools identify complementary businesses. A customer at a Bridal shop gets a suggestion for your Jewelry shop. We redirect high-intent traffic.",
-        label: "AI Traffic Redirection"
+        desc: "Our AI tools identify complementary logistics partners. A shipper booking an FTL truck gets a suggestion for your warehousing or last-mile courier service. We redirect high-intent shipper traffic.",
+        label: "AI Shipper Routing"
     },
     {
         icon: TrendingUp,
@@ -49,7 +49,7 @@ const COMMUNITY_FEATURES = [
         glow: "bg-emerald-100/50",
         badgeBg: "bg-emerald-50/80 text-emerald-700 border-emerald-100",
         title: "Unified Lead Sharing",
-        desc: "Received a lead for something you don't carry? Use the Lead Transfer Tool to pass it to a fellow member. Today you give, tomorrow you receive.",
+        desc: "Received a shipment request outside your route or fleet type? Use the Lead Transfer Tool to pass it to a fellow partner. Today you give, tomorrow you receive.",
         label: "Lead Sharing System"
     },
     {
@@ -60,7 +60,7 @@ const COMMUNITY_FEATURES = [
         glow: "bg-amber-100/50",
         badgeBg: "bg-amber-50/80 text-amber-700 border-amber-100",
         title: "Bulk Purchase Power",
-        desc: "Collective Negotiation Tool. We group 100 members' requirements to get factory-direct prices. Buying cheaper means selling more competitively.",
+        desc: "Collective Negotiation Tool. We group 100 partners' fuel, tyre, and maintenance requirements to get factory-direct rates. Lower costs mean more competitive freight pricing.",
         label: "Bottom-Line Boost"
     },
     {
@@ -71,7 +71,7 @@ const COMMUNITY_FEATURES = [
         glow: "bg-indigo-100/50",
         badgeBg: "bg-indigo-50/80 text-indigo-700 border-indigo-100",
         title: "Fraud-Free Trading Zone",
-        desc: "Every member is pre-vetted by our Accuracy Shield. Trade with confidence, knowing payments are secure and goods are genuine. No trust gaps.",
+        desc: "Every transporter, courier partner, and fleet operator is pre-vetted by our Accuracy Shield. Book with confidence, knowing payments are secure and shipments are genuine. No trust gaps.",
         label: "Security Alliance"
     },
     {
@@ -82,7 +82,7 @@ const COMMUNITY_FEATURES = [
         glow: "bg-rose-100/50",
         badgeBg: "bg-rose-50/80 text-rose-700 border-rose-100",
         title: "Collective Strategy",
-        desc: "We provide dedicated guidance on how to bundle your services with other members and use Anti-Fraud Alerts to keep your capital safe.",
+        desc: "We provide dedicated guidance on how to bundle your freight services with other partners and use Anti-Fraud Alerts to keep your capital safe.",
         label: "Growth Playbook"
     }
 ];
@@ -135,15 +135,15 @@ export default function JoinCommunityClient() {
                             animate={{ opacity: 1, y: 0 }}
                             className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-blue-50 border border-blue-200/80 text-[#1d4ed8] font-black text-[10.5px] uppercase tracking-[0.2em] shadow-xs"
                         >
-                            <FastForward size={14} className="text-[#2563eb]" /> High-Speed Sales Engine
+                            <FastForward size={14} className="text-[#2563eb]" /> High-Speed Freight Engine
                         </motion.div>
-                        
+
                         <h2 className="text-3xl sm:text-5xl lg:text-[52px] font-display font-black text-[#0b192c] leading-[1.15] tracking-tight">
-                            The Ultimate <span className="text-[#2563eb] font-serif italic font-normal">Sales & Security</span> Alliance
+                            The Ultimate <span className="text-[#2563eb] font-serif italic font-normal">Freight & Security</span> Alliance
                         </h2>
-                        
+
                         <p className="text-sm sm:text-base lg:text-[16.5px] text-slate-600 max-w-3xl mx-auto leading-[1.8] font-medium">
-                            We are inviting all our directory partners to move beyond competition and enter a state of <strong className="text-[#2563eb] font-black">Collective Growth</strong>. Plug into a network where every verified member helps each other sell in record time.
+                            We are inviting all our logistics partners — transporters, courier partners, fleet operators, and warehouses — to move beyond competition and enter a state of <strong className="text-[#2563eb] font-black">Collective Growth</strong>. Plug into a network where every verified partner helps each other move freight faster.
                         </p>
                     </div>
 
@@ -151,7 +151,7 @@ export default function JoinCommunityClient() {
                     <div className="space-y-10 mb-8">
                         <div className="text-center">
                             <h3 className="text-2xl sm:text-3xl lg:text-[34px] font-display font-black text-[#0b192c] flex items-center justify-center gap-3 uppercase tracking-tight">
-                                <Zap className="text-[#2563eb]" size={28} /> The &ldquo;Sell-Faster&rdquo; Ecosystem
+                                <Zap className="text-[#2563eb]" size={28} /> The &ldquo;Move-Faster&rdquo; Ecosystem
                             </h3>
                             <div className="h-1 w-20 bg-[#2563eb] mx-auto mt-3.5 rounded-full" />
                         </div>

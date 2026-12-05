@@ -5,7 +5,7 @@ import { SITE_URL } from "@/lib/schema";
 
 export const metadata: Metadata = {
     title: "Checkout",
-    description: "Complete your checkout on Pincode Partner.",
+    description: "Complete your booking with a transporter or courier partner on Pincode Partner.",
     alternates: { canonical: `${SITE_URL}/checkout` },
     robots: { index: false, follow: false },
 };

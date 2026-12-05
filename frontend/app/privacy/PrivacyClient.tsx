@@ -26,7 +26,7 @@ export default function PrivacyClient() {
 
             <section id="section-1">
                 <h2>1. Who We Are</h2>
-                <p>The Pincode Partner platform enables users to discover businesses and enables businesses to create and manage their digital listings.</p>
+                <p>Pincode Partner is India&apos;s verified logistics network, enabling shippers to discover and connect with transporters, FTL/PTL fleet operators, warehouses and courier partners, and enabling those logistics businesses to create and manage their digital listings.</p>
                 <p>Our registered office is:</p>
                 <p>Floor No. 7, Site-IV, Behind Venice Mall, Surajpur, Greater Noida, Gautam Buddha Nagar, Uttar Pradesh – 203130, India.</p>
                 <p>For privacy-related questions or requests, please contact us at <ObfuscatedEmail user="contact" domain="pincodepartner.com" />.</p>

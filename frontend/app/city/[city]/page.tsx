@@ -22,9 +22,9 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
     if (!group) notFound();
     const place = group.state ? `${group.name}, ${group.state}` : group.name;
     const url = `${SITE_URL}/city/${group.slug}`;
-    const description = `${group.items.length} business listings in ${place} on Pincode Partner: browse by category and open each listing for address, contact details and location.`;
+    const description = `${group.items.length} transporter, courier and warehousing listings in ${place} on Pincode Partner: browse by category and open each listing for address, contact details and location.`;
     return {
-        title: `Businesses in ${group.name}`,
+        title: `Logistics Partners in ${group.name}`,
         description,
         alternates: { canonical: url },
         // Thin city pages stay out of the index until they have enough real listings.
@@ -32,7 +32,7 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
             group.items.length >= MIN_CITY_LISTINGS
                 ? { index: true, follow: true }
                 : { index: false, follow: true },
-        openGraph: { title: `Businesses in ${group.name}`, description, url, siteName: "Pincode Partner", type: "website" },
+        openGraph: { title: `Logistics Partners in ${group.name}`, description, url, siteName: "Pincode Partner", type: "website" },
     };
 }
 
@@ -85,7 +85,7 @@ export default async function CityPage({ params }: { params: Params }) {
             "@type": "CollectionPage",
             "@id": `${url}#webpage`,
             url,
-            name: `Businesses in ${group.name}`,
+            name: `Logistics Partners in ${group.name}`,
             isPartOf: { "@id": WEBSITE_ID },
             inLanguage: "en-IN",
             mainEntity: {
@@ -101,7 +101,7 @@ export default async function CityPage({ params }: { params: Params }) {
         },
         breadcrumbJsonLd([
             { name: "Home", url: SITE_URL },
-            { name: "Find Businesses", url: `${SITE_URL}/business` },
+            { name: "Find Logistics Partners", url: `${SITE_URL}/business` },
             { name: group.name, url },
         ]),
     ];
@@ -115,11 +115,11 @@ export default async function CityPage({ params }: { params: Params }) {
                     <MapPin size={14} /> {place}
                 </div>
                 <h1 className="mt-2 text-2xl font-black tracking-tight text-[#0d1d3a] sm:text-3xl">
-                    Businesses in <span className="text-[#2563eb]">{group.name}</span>
+                    Logistics Partners in <span className="text-[#2563eb]">{group.name}</span>
                 </h1>
                 <p className="mt-1 max-w-3xl text-sm text-slate-500">
-                    {items.length} business {items.length === 1 ? "listing" : "listings"} in {place} on Pincode Partner of
-                    India. Open a listing to see its address, contact details and location on the map.
+                    {items.length} verified transporter, courier and warehousing {items.length === 1 ? "listing" : "listings"} in {place} on Pincode Partner,
+                    India's logistics network. Open a listing to see its address, contact details and location on the map.
                 </p>
 
                 {categories.length > 0 && (
@@ -135,7 +135,7 @@ export default async function CityPage({ params }: { params: Params }) {
                     </>
                 )}
 
-                <h2 className="mt-8 text-lg font-black text-[#0d1d3a] sm:text-xl">All listings in {group.name}</h2>
+                <h2 className="mt-8 text-lg font-black text-[#0d1d3a] sm:text-xl">All logistics partners in {group.name}</h2>
                 <CityListings items={cards} />
             </main>
             <Footer />

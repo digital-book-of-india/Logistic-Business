@@ -31,7 +31,7 @@ export default function GDPRClient() {
 
                     <div className="prose prose-invert max-w-none space-y-8 text-muted-foreground leading-relaxed">
                         <section>
-                            <p>Pincode Partner is an India-based platform providing a digital business directory and related services primarily to users and businesses in India.</p>
+                            <p>Pincode Partner is an India-based verified logistics and freight network connecting shippers with transporters, FTL/PTL fleet operators, warehouses and courier partners, providing related services primarily to users and businesses in India.</p>
                             <p>At present, Pincode Partner does not target or provide registration services to users outside India.</p>
                             <p>However, if the General Data Protection Regulation (&quot;GDPR&quot;) or another applicable data-protection law applies to a particular individual or processing activity, we will handle personal information in accordance with the requirements applicable to that processing.</p>
                         </section>

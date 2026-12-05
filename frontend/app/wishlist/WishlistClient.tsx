@@ -65,19 +65,19 @@ export default function WishlistClient() {
                 ) : items && items.length === 0 ? (
                     <div className="mt-8 rounded-2xl border border-dashed border-slate-200 bg-white px-5 py-14 text-center">
                         <Heart size={32} className="mx-auto text-slate-300" />
-                        <p className="mt-3 text-sm font-bold text-[#0d1d3a]">No saved businesses yet</p>
-                        <p className="mt-1 text-sm text-slate-500">Tap the heart on a business to save it here.</p>
+                        <p className="mt-3 text-sm font-bold text-[#0d1d3a]">No saved logistics partners yet</p>
+                        <p className="mt-1 text-sm text-slate-500">Tap the heart on a transporter, courier partner, or warehouse to save it here.</p>
                         <Link
                             href="/business"
                             className="mt-5 inline-flex rounded-xl bg-[#2563eb] px-5 py-2.5 text-sm font-bold text-white hover:bg-[#1d4ed8]"
                         >
-                            Find businesses
+                            Find logistics partners
                         </Link>
                     </div>
                 ) : (
                     <>
                         <p className="mt-1 text-sm text-slate-500">
-                            {items?.length} saved {items?.length === 1 ? "business" : "businesses"}
+                            {items?.length} saved {items?.length === 1 ? "logistics partner" : "logistics partners"}
                         </p>
                         <CityListings
                             items={items || []}

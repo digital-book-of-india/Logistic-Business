@@ -43,7 +43,7 @@ export default function SupportClient() {
     const faqs = [
         {
             q: "What is Pincode Partner (Pincode Partner)?",
-            a: "Pincode Partner is a comprehensive digital directory and mapping platform designed to empower local Indian businesses by providing them with a verified online identity and global visibility."
+            a: "Pincode Partner is India's verified logistics and freight network, connecting shippers with transporters, FTL/PTL fleet operators, warehouses and courier partners through a verified online identity and nationwide visibility."
         },
         {
             q: "How can I register my business on Pincode Partner?",
@@ -187,7 +187,7 @@ export default function SupportClient() {
                             transition={{ delay: 0.1 }}
                             className="text-sm sm:text-base lg:text-[17px] text-slate-600 max-w-2xl mx-auto leading-[1.8] font-medium"
                         >
-                            Have queries regarding business listing, verification, or community benefits? Find instant answers or submit a ticket.
+                            Have queries about registering as a transporter, courier partner or warehouse, verification, or community benefits? Find instant answers or submit a ticket.
                         </motion.p>
                     </div>
 
