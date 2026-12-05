@@ -8,6 +8,7 @@ import { MapPin, Star, Store, Phone, Loader2, Sparkles } from "lucide-react";
 import { useBusinessRatings } from "@/lib/useBusinessRatings";
 import LogisticsExtras, { isLogisticsCategory } from "@/components/logistics/LogisticsExtras";
 
+
 interface BusinessItem {
   _id: string;
   brandName?: string;
