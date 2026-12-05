@@ -18,7 +18,7 @@ const FAQSection = dynamic(() => import("@/components/FAQSection"), { ssr: false
 const Footer = dynamic(() => import("@/components/Footer"), { ssr: false });
 const RegistrationGuideWidget = dynamic(() => import("@/components/RegistrationGuideWidget"), { ssr: false });
 
-export default function BelowTheFold() {
+export default function BelowTheFold({ featuredBusinesses }: { featuredBusinesses?: any[] }) {
     // Everything below the hero is mounted only when it is needed: the visitor scrolls / touches / presses a key,
     // or the placeholder scrolls into view (crawlers render a tall viewport, so they reach it at once).
     // Mounting all 12 sections right after hydration put ~700 KiB of JS and long tasks into the first load.
@@ -42,7 +42,7 @@ export default function BelowTheFold() {
 
     return (
         <Suspense fallback={<SectionSkeleton />}>
-            <FeaturedListingsSection />
+            <FeaturedListingsSection initialBusinesses={featuredBusinesses} />
             <MapGuide />
             <LogisticsPartnerSection />
             <PlatformIntro />

@@ -63,9 +63,11 @@ function todayInfo(item: BusinessItem): { open: boolean | null; label: string } 
 // Home page teaser: real logistics listings from the DB (this platform only ever lists
 // "Logistics & Transportation" businesses, so /business/search needs no category filter).
 // Shows the first 8 cards in a single row that auto-scrolls continuously (pauses on hover).
-export default function FeaturedListingsSection() {
-  const [businesses, setBusinesses] = useState<BusinessItem[]>([]);
-  const [loading, setLoading] = useState(true);
+export default function FeaturedListingsSection({ initialBusinesses }: { initialBusinesses?: BusinessItem[] }) {
+  const hasInitial = Array.isArray(initialBusinesses) && initialBusinesses.length > 0;
+  const [businesses, setBusinesses] = useState<BusinessItem[]>(hasInitial ? initialBusinesses! : []);
+  // Data already came from the server (page.tsx), so there is nothing to wait for on mount.
+  const [loading, setLoading] = useState(!hasInitial);
   const router = useRouter();
 
   const API_BASE = (
@@ -74,6 +76,7 @@ export default function FeaturedListingsSection() {
   const IMAGE_BASE = API_BASE.replace("/api", "");
 
   useEffect(() => {
+    if (hasInitial) return; // only fetch client-side as a fallback when no server data was passed
     let cancelled = false;
     fetch(`${API_BASE}/business/search`)
       .then((r) => r.json())
@@ -91,7 +94,7 @@ export default function FeaturedListingsSection() {
     return () => {
       cancelled = true;
     };
-  }, [API_BASE]);
+  }, [API_BASE, hasInitial]);
 
   const ratings = useBusinessRatings(businesses.map((b) => b._id).filter(Boolean));
 

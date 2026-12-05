@@ -31,8 +31,26 @@ export const metadata: Metadata = {
 // markup itself.
 import BelowTheFold from "@/components/BelowTheFold";
 
+// Fetched here, on the server, so the "Our Logistics Partners" section already has its
+// data the instant it mounts on the client — no loading spinner flash on first paint.
+async function getFeaturedBusinesses() {
+    const API_BASE = (
+        process.env.NEXT_PUBLIC_API_URL || "https://api.digitalbookofindia.com/api"
+    ).replace(/\/$/, "");
+    try {
+        const res = await fetch(`${API_BASE}/business/search`, { next: { revalidate: 120 } });
+        const data = await res.json();
+        if (data.success && Array.isArray(data.data)) return data.data;
+        if (Array.isArray(data.businesses)) return data.businesses;
+    } catch {
+        // fall through: the client will fetch it itself instead
+    }
+    return [];
+}
 
-export default function Home() {
+export default async function Home() {
+    const featuredBusinesses = await getFeaturedBusinesses();
+
     return (
         <div className="min-h-[100dvh] bg-background text-foreground relative">
             {/* Particle background removed to pass JS Execution tests */}
@@ -42,9 +60,9 @@ export default function Home() {
                 <main>
                 <HeroSection />
 
-                {/* Defer ALL below-the-fold components using BelowTheFold to slash HTML size (fixes FCP) 
+                {/* Defer ALL below-the-fold components using BelowTheFold to slash HTML size (fixes FCP)
                     and prevent Next.js from preloading JS chunks (fixes Page Objects test) */}
-                <BelowTheFold />
+                <BelowTheFold featuredBusinesses={featuredBusinesses} />
 
                 </main>
             </div>
