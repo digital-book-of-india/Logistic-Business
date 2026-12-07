@@ -55,8 +55,10 @@ if (process.env.NODE_ENV === 'development') {
 const defaultOrigins = [
   'https://pincodepartner.com',
   'https://www.pincodepartner.com',
+  'https://api.pincodepartner.com',
   'https://digitalbookofindia.com',
   'https://www.digitalbookofindia.com',
+  'https://api.digitalbookofindia.com',
   'https://form.digitalbookofindia.com',
   'https://www.form.digitalbookofindia.com',
   'https://partner.digitalbookofindia.com',
@@ -280,15 +282,5 @@ app.listen(PORT, () => {
       { timezone: 'UTC' }
     );
     console.log(`[HEALTH MONITOR] Scheduled for ${label}`);
-  });
-
-  // 5-Minute Uptime Monitor
-  const { monitorUptime } = require('./utils/uptimeMonitor');
-  cron.schedule('*/5 * * * *', async () => {
-    try {
-      await monitorUptime();
-    } catch (e) {
-      console.error('[UPTIME] Uncaught error:', e.message);
-    }
   });
 });
