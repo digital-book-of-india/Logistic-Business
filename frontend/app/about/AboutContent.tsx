@@ -37,7 +37,7 @@ export default function AboutContent() {
         <main className="bg-[#f3f7fb] pt-24">
             <section className={`${wrap} grid items-center gap-8 py-8 lg:grid-cols-2`}>
                 <div className="text-center lg:text-left">
-                    <p className="text-[11px] font-black uppercase tracking-[0.2em] text-[#2563eb]">About Pincode Partner Logistics</p>
+                    <p className="text-[11px] font-black uppercase tracking-[0.2em] text-[#2563eb]">About Pincode Partner</p>
                     <h1 className="mt-3 text-3xl font-black leading-tight tracking-tight text-[#0d1d3a] sm:text-5xl">
                         Building India&apos;s <span className="text-[#2563eb]">Logistics Network</span>
                     </h1>
@@ -128,7 +128,7 @@ export default function AboutContent() {
             <Section>
                 <SectionTitle eyebrow="Questions" title="Frequently" accent="Asked" />
                 <Faqs faqs={[
-                    { q: "What is Pincode Partner Logistics?", a: "A logistics-only directory that brings shippers, transporters, warehouses, movers, forwarders and couriers together, with a logistics ERP for running operations." },
+                    { q: "What is Pincode Partner?", a: "A logistics-only directory that brings shippers, transporters, warehouses, movers, forwarders and couriers together, with a logistics ERP for running operations." },
                     { q: "Is it only for large companies?", a: "No. A single-truck owner or a local movers team can list as well as a national carrier." },
                     { q: "What does the ERP cover?", a: "Booking, fleet and trips, hubs and delivery, tracking, proof of delivery, billing, COD, e-way bill records, warehouse, tariffs, clients and reports." },
                     { q: "How do I register my business?", a: "Use the Register Business button and follow the steps. The How to Register page explains each one." },
@@ -137,7 +137,7 @@ export default function AboutContent() {
 
 
             <section className={`${wrap} py-12 text-center`}>
-                <h2 className={heading}>Why Pincode Partner Logistics</h2>
+                <h2 className={heading}>Why Pincode Partner</h2>
                 <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
                     {WHY.map((w) => (
                         <div key={w.title} className="rounded-2xl border border-slate-200 bg-white p-6">

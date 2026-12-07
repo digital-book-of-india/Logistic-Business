@@ -117,7 +117,7 @@ export default function FAQSection() {
                         {/* View All FAQs Button[cite: 9, 10] */}
                         <div className="mt-5 sm:mt-7">
                             <Link
-                                href="/faq"
+                                href="/support"
                                 className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-white hover:bg-slate-50 text-slate-700 border border-slate-200/90 text-xs sm:text-sm font-bold shadow-sm hover:shadow-md hover:border-blue-400 active:scale-95 transition-all duration-300"
                             >
                                 <span>View All FAQs</span>

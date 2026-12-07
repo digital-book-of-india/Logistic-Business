@@ -17,7 +17,6 @@ export default function PlatformDetail({
     eyebrow: string;
     cta: { href: string; label: string };
 }) {
-    const Icon = item.icon;
     return (
         <>
             <Navbar />
@@ -173,28 +172,6 @@ export default function PlatformDetail({
                     </div>
                 </section>
 
-                {/* Bottom CTA banner */}
-                <section className="px-4 pb-16 sm:px-6">
-                    <div className="mx-auto flex max-w-6xl flex-col items-center gap-6 rounded-3xl bg-gradient-to-r from-[#2563eb] to-[#1d4ed8] p-7 text-center shadow-[0_20px_45px_-18px_rgba(37,99,235,0.5)] sm:flex-row sm:p-10 sm:text-left">
-                        <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-white/15 text-white">
-                            <Icon size={26} />
-                        </span>
-                        <div className="flex-1">
-                            <h3 className="text-lg font-black text-white sm:text-xl">
-                                Run a fleet, warehouse, or courier? Get discovered on Pincode Partner.
-                            </h3>
-                            <p className="mt-1 text-sm font-medium text-blue-100">
-                                Register your logistics business in minutes and connect with shippers searching for verified carriers right now.
-                            </p>
-                        </div>
-                        <Link
-                            href="/community/register"
-                            className="inline-flex shrink-0 items-center gap-2 rounded-full bg-white px-7 py-3 text-sm font-black text-[#1d4ed8] shadow-md transition hover:bg-blue-50 active:scale-95"
-                        >
-                            Register Your Business <ArrowRight size={16} />
-                        </Link>
-                    </div>
-                </section>
             </main>
             <Footer />
         </>

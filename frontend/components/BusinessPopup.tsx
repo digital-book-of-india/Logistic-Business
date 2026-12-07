@@ -109,7 +109,7 @@ export default function BusinessPopup() {
               >
                 Get Your Verified Business Ready for{" "}
                 <span className="font-serif italic font-normal text-[#2563eb]">
-                  Digital India
+                  Pincode Partner
                 </span>
               </h3>
 

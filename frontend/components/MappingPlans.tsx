@@ -113,7 +113,6 @@ export default function MappingPlans() {
     // The choice at the top decides which plans are shown below: monthly shows every monthly plan, yearly every yearly plan.
     const [cycle, setCycle] = useState<PlanCycle>("monthly");
     const byTurnover = PLAN_FAMILIES.filter((p) => p.family !== "utility");
-    const utility = PLAN_FAMILIES.find((p) => p.family === "utility")!;
 
     const toggle = (value: PlanCycle, label: string) => {
         const active = cycle === value;
@@ -153,10 +152,6 @@ export default function MappingPlans() {
                     {byTurnover.map((plan) => (
                         <PlanCard key={plan.family} plan={plan} cycle={cycle} />
                     ))}
-                </div>
-
-                <div className="mt-8">
-                    <PlanCard plan={utility} cycle={cycle} wide />
                 </div>
             </div>
         </section>
