@@ -279,7 +279,7 @@ export default function HeroSection() {
                         </div>
 
                         <h1 className="mt-4 text-4xl font-black leading-[1.08] tracking-tight text-[#0d1d3a] sm:text-5xl lg:text-[54px]">
-                            Ask <span className="bg-gradient-to-r from-[#1d4ed8] via-[#2563eb] to-[#0ea5e9] bg-clip-text text-transparent">Logistics anything</span> across India
+                            Ask <span className="bg-gradient-to-r from-[#1d4ed8] via-[#2563eb] to-[#0ea5e9] bg-clip-text text-transparent">about Logistics anything</span> across India
                         </h1>
                         <p className="mt-3 max-w-xl text-xs font-medium leading-relaxed text-slate-600 sm:text-sm">
                             Our AI logistics assistant connects you with verified transporters, FTL/PTL fleet operators, warehouses, and courier partners across every corridor in India.
