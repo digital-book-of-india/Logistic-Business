@@ -4,6 +4,7 @@ import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Loader2, Crown } from "lucide-react";
 import { useToast } from "@/components/ui/use-toast";
+import { PlanKey, isPlanKey, familyOf, cycleOf, familyInfo, priceOf, withGst, rupees } from "@/lib/plans";
 
 const loadRazorpayScript = () => {
     return new Promise((resolve) => {
@@ -17,9 +18,18 @@ const loadRazorpayScript = () => {
     });
 };
 
-export default function SubscriptionButton({ businessId, onSuccess }: { businessId?: string, onSuccess?: () => void }) {
+export default function SubscriptionButton({ businessId, planType, onSuccess }: { businessId?: string, planType?: string | null, onSuccess?: () => void }) {
     const [loading, setLoading] = useState(false);
     const { toast } = useToast();
+
+    const plan = isPlanKey(planType) ? (planType as PlanKey) : null;
+    const family = plan ? familyOf(plan) : null;
+    const cycle = plan ? cycleOf(plan) : null;
+    const info = family ? familyInfo(family) : null;
+    const priceLabel = info && cycle ? `${rupees(withGst(priceOf(family!, cycle)).total)}` : null;
+    const buttonLabel = info && cycle
+        ? `Buy ${info.title} (${cycle === "yearly" ? "Yearly" : "Monthly"}) — ${priceLabel}`
+        : "Activate Subscription";
 
     const handleSubscribe = async () => {
         setLoading(true);
@@ -51,7 +61,8 @@ export default function SubscriptionButton({ businessId, onSuccess }: { business
                 headers: {
                     "Content-Type": "application/json",
                     "Authorization": `Bearer ${token}`
-                }
+                },
+                body: JSON.stringify({ planType })
             });
             
             const createData = await createRes.json();
@@ -70,7 +81,7 @@ export default function SubscriptionButton({ businessId, onSuccess }: { business
                 key: createData.keyId,
                 subscription_id: createData.subscriptionId,
                 name: "Pincode Partner",
-                description: "Yearly Premium Subscription",
+                description: createData.planLabel || (info ? `${info.title} (${cycle})` : "Subscription"),
                 image: "/assets/icon-square-512.png",
                 handler: async function (response: any) {
                     try {
@@ -83,16 +94,17 @@ export default function SubscriptionButton({ businessId, onSuccess }: { business
                             body: JSON.stringify({
                                 razorpay_payment_id: response.razorpay_payment_id,
                                 razorpay_subscription_id: response.razorpay_subscription_id,
-                                razorpay_signature: response.razorpay_signature
+                                razorpay_signature: response.razorpay_signature,
+                                planType: createData.planType || planType
                             })
                         });
-                        
+
                         const verifyData = await verifyRes.json();
-                        
+
                         if (verifyData.success) {
                             toast({
                                 title: "Success!",
-                                description: "Your yearly subscription is now active.",
+                                description: `Your ${info ? info.title.toLowerCase() : ""} subscription is now active.`,
                             });
                             if (onSuccess) onSuccess();
                         } else {
@@ -143,7 +155,7 @@ export default function SubscriptionButton({ businessId, onSuccess }: { business
             className="w-full sm:w-auto bg-amber-500 hover:bg-amber-600 text-white font-semibold flex items-center gap-2"
         >
             {loading ? <Loader2 className="h-4 w-4 animate-spin" /> : <Crown className="h-4 w-4" />}
-            Buy Yearly Plan (₹3,540)
+            {buttonLabel}
         </Button>
     );
 }

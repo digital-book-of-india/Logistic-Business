@@ -1107,6 +1107,7 @@ export default function ProfileClient() {
                                                 {business?.subscriptionStatus !== 'active' && (
                                                     <SubscriptionButton
                                                         businessId={business?._id}
+                                                        planType={business?.planType}
                                                         onSuccess={() => window.location.reload()}
                                                     />
                                                 )}
