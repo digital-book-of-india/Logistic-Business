@@ -11,7 +11,6 @@ const { connectRedis } = require('./config/redis');
 const rateLimiter = require('./middleware/rateLimiter.middleware');
 const errorHandler = require('./middleware/error');
 const cookieParser = require('cookie-parser');
-const { runHealthCheck } = require('./utils/healthMonitor');
 const { initShiftScheduler } = require('./utils/shiftScheduler');
 
 dotenv.config();
@@ -260,27 +259,5 @@ app.listen(PORT, () => {
   startLiveListingWorker();
   initShiftScheduler();
 
-  // Automated Health Monitor (IST = UTC+5:30)
-  const healthSchedules = [
-    { label: '9:00 AM IST', cron: '30 3 * * *' },
-    { label: '2:00 PM IST', cron: '30 8 * * *' },
-    { label: '7:00 PM IST', cron: '30 13 * * *' },
-    { label: '12:00 AM IST', cron: '30 18 * * *' },
-  ];
-
-  healthSchedules.forEach(({ label, cron: cronExpr }) => {
-    cron.schedule(
-      cronExpr,
-      async () => {
-        console.log(`[HEALTH MONITOR] Triggered at ${label}`);
-        try {
-          await runHealthCheck();
-        } catch (e) {
-          console.error('[HEALTH MONITOR] Uncaught error:', e.message);
-        }
-      },
-      { timezone: 'UTC' }
-    );
-    console.log(`[HEALTH MONITOR] Scheduled for ${label}`);
-  });
+  // Automated Health Monitor — disabled for now (healthMonitor.js kept for later re-enable)
 });
