@@ -256,7 +256,8 @@ const PORT = process.env.PORT || 5001;
 
 app.listen(PORT, () => {
   console.log(`Server running on port ${PORT}`);
-  startLiveListingWorker();
+  // Live Listing Worker — disabled per request (no longer called in backend)
+  // startLiveListingWorker();
   initShiftScheduler();
 
   // Automated Health Monitor — disabled for now (healthMonitor.js kept for later re-enable)
