@@ -232,15 +232,7 @@ export default function PrivacyClient() {
             </section>
 
             <section id="section-16">
-                <h2>16. Franchise Enquiries and Partners</h2>
-                <p>If you submit a franchise enquiry, application or questionnaire on our franchise website, we collect the details you provide: your name, phone number, email address, city, state, the pincode you want as your territory, pincodes where you already have presence, your vision and your answers to the questions asked.</p>
-                <p>We use this information to review your enquiry, contact you, decide and allocate territory, send you a confirmation email, and manage the franchise relationship if you become a partner.</p>
-                <p>This information is stored in Pincode Partner&apos;s systems and is accessible only to authorised Pincode Partner team members and service providers who help us operate these services. We do not sell it.</p>
-                <p>You can ask us to correct or delete your franchise enquiry details by contacting us at the address below.</p>
-            </section>
-
-            <section id="section-17">
-                <h2>17. Contact Us</h2>
+                <h2>16. Contact Us</h2>
                 <p>For privacy-related questions, requests or complaints:</p>
                 <p>Pincode Partner<br />Floor No. 7, Site-IV, Behind Venice Mall, Surajpur, Greater Noida, Gautam Buddha Nagar, Uttar Pradesh – 203130, India.</p>
                 <p>Privacy Contact: <ObfuscatedEmail user="contact" domain="pincodepartner.com" /></p>

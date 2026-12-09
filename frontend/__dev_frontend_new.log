@@ -55,3 +55,19 @@
  GET /mapping-plans 200 in 467ms
  ✓ Compiled /manifest.webmanifest in 421ms (1184 modules)
  GET /manifest.webmanifest 200 in 683ms
+ ✓ Compiled in 10.4s (2097 modules)
+ GET / 200 in 4666ms
+ GET / 200 in 174ms
+ GET / 200 in 158ms
+ ○ Compiling /manifest.webmanifest ...
+ ✓ Compiled /manifest.webmanifest in 1952ms (1184 modules)
+ GET /manifest.webmanifest 200 in 2956ms
+ ✓ Compiled in 13.4s (2118 modules)
+ GET / 200 in 681ms
+ GET /manifest.webmanifest 200 in 182ms
+ ✓ Compiled in 6.7s (2118 modules)
+ GET / 200 in 315ms
+ GET /manifest.webmanifest 200 in 71ms
+ ✓ Compiled in 10.9s (2097 modules)
+ GET / 200 in 3665ms
+ GET / 200 in 4243ms

@@ -149,17 +149,7 @@ export default function TermsClient() {
             </section>
 
             <section id="section-17">
-                <h2>17. Franchise Program</h2>
-                <p>Pincode Partner offers franchise opportunities to partners who want to represent Pincode Partner in their area, including the Business Onboarding franchise, the Security Franchise and customised franchise deals.</p>
-                <p>Submitting a franchise enquiry or application form is only an expression of interest. It does not create a franchise, partnership or any other agreement with Pincode Partner.</p>
-                <p>A franchise is granted only after our team has contacted you, Pincode Partner has confirmed your application, the applicable fees have been paid and the terms have been agreed with you in writing.</p>
-                <p>Territories are allocated pincode-wise, subject to Pincode Partner&apos;s confirmation and availability. Pincode Partner may decline an application or a requested pincode.</p>
-                <p>Pincode Partner does not guarantee any income, profit or business result to franchise partners. Partners must represent Pincode Partner accurately and must not make false or misleading claims about Pincode Partner, its products or earnings.</p>
-                <p>Pincode Partner may suspend or terminate a franchise partner who violates these Terms or the franchise agreement. The specific fees, products and terms of each franchise are set out in the written franchise agreement, which prevails over this summary.</p>
-            </section>
-
-            <section id="section-18">
-                <h2>18. Contact Us</h2>
+                <h2>17. Contact Us</h2>
                 <p>Pincode Partner</p>
                 <p>Registered Office: Floor No. 7, Site-IV, Behind Venice Mall, Surajpur, Greater Noida, Gautam Buddha Nagar, Uttar Pradesh – 203130, India.</p>
                 <p>Email: <ObfuscatedEmail user="Contact" domain="pincodepartner.com" /></p>

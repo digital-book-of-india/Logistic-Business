@@ -26,7 +26,7 @@ const invalidate = () => {
 
 const normalize = (q) => String(q || "").trim().toLowerCase().replace(/\s+/g, " ").slice(0, 500);
 
-// Called when the model flagged that DBI-related data was missing for a question
+// Called when the model flagged that Pincode Partner-related data was missing for a question
 const logUnanswered = async (question) => {
     const q = normalize(question);
     if (!q || q.length < 4) return;

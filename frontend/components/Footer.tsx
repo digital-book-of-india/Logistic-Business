@@ -44,7 +44,7 @@ const SOCIAL_LINKS = [
 
 // Pages that already show their own "Register your business" banner right above the footer:
 // the footer one is hidden there so two register banners never sit back to back.
-const PAGES_WITH_OWN_REGISTER_CTA = ["/listing-benefits", "/community", "/how-to-register", "/creator-studio", "/mapping-plans"];
+const PAGES_WITH_OWN_REGISTER_CTA = ["/listing-benefits", "/community", "/how-to-register", "/mapping-plans"];
 
 export default function Footer() {
     const { isLoggedIn, user, type } = useAuth();

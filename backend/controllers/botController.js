@@ -8,46 +8,12 @@ const Business = require("../models/Business");
 const LogisticsProfile = require("../models/LogisticsProfile");
 const { PLANS, GST_RATE, getPlan } = require("../config/plans");
 const planFeatures = require("../utils/planFeatures");
-const { COUNTERGUARD_KNOWLEDGE, WATCHGUARD_KNOWLEDGE, SECURITY_PRODUCTS_RULES } = require("../utils/productKnowledge");
-const { RAKSHAK_KNOWLEDGE } = require("../utils/rakshakKnowledge");
-const { TRIPKHATA_KNOWLEDGE } = require("../utils/tripKhataKnowledge");
-const { YAADDILAO_KNOWLEDGE } = require("../utils/yaadDilaoKnowledge");
-const { HERCARE_KNOWLEDGE } = require("../utils/herCareKnowledge");
-const { pricingPrompt, loadPrices } = require("./productPricingController");
-const { franchisePrompt, FRANCHISE_GATE } = require("../utils/franchiseKnowledge");
 const { getLearned, saveLearned } = require("../utils/learnedAnswers");
-const { STAFFYPIE_GATE, staffypieKnowledge } = require("../utils/staffypieKnowledge");
-const { matchCanned, productsNeeded, PRODUCT_INDEX, searchReply, outOfScopeReply } = require("../utils/cannedAnswers");
+const { matchCanned, searchReply, outOfScopeReply } = require("../utils/cannedAnswers");
 const { isInScope } = require("../utils/scopeGuard");
 const { takeAiBudget } = require("../utils/aiBudget");
 const { fixCommonTypos } = require("../utils/textNormalize");
-
-// Only the product knowledge the question needs goes to the AI (the rest is a one-line index). Saves a lot of tokens.
-const PRODUCT_BLOCKS = {
-  counterguard: () => COUNTERGUARD_KNOWLEDGE,
-  watchguard: () => WATCHGUARD_KNOWLEDGE,
-  rakshak: () => RAKSHAK_KNOWLEDGE,
-  hercare: () => HERCARE_KNOWLEDGE,
-  medimate: () => MEDIMATE_KNOWLEDGE,
-  tripkhata: () => TRIPKHATA_KNOWLEDGE,
-  yaaddilao: () => YAADDILAO_KNOWLEDGE,
-};
-const buildProductBlocks = (message, history) => {
-  const need = productsNeeded(message, history);
-  const parts = [];
-  if (need.has("counterguard") || need.has("watchguard")) parts.push(SECURITY_PRODUCTS_RULES);
-  for (const k of need) parts.push(PRODUCT_BLOCKS[k]());
-  return parts.join("\n\n");
-};
-// Franchise page content is added only when the conversation is about franchise / multi-location.
-const franchiseBlock = async (message, history) => {
-  const recent = [message, ...(Array.isArray(history) ? history.slice(-4).map((m) => (m && m.content) || "") : [])].join(" ");
-  return (
-    (FRANCHISE_GATE.test(recent) ? "\n" + (await franchisePrompt()) + "\n" : "") +
-    (STAFFYPIE_GATE.test(recent) ? "\n" + staffypieKnowledge() + "\n" : "")
-  );
-};
-const { MEDIMATE_KNOWLEDGE } = require("../utils/mediMateKnowledge");
+const { isOpenNow } = require("../utils/listingRank");
 
 const TITLE_MAX_LEN = 60;
 const titleFromMessage = (message) =>
@@ -56,7 +22,7 @@ const titleFromMessage = (message) =>
     : message.trim();
 
 const MAX_HISTORY = 6; // earlier messages are rarely needed and every one is paid for on each AI request
-// The model appends this when a DBI-specific question is not covered by the data it was given,
+// The model appends this when a Pincode Partner-specific question is not covered by the data it was given,
 // so the question lands in the team's "unanswered" list. It is stripped before the user sees it.
 const NO_DATA_MARKER = "[[NO_DATA]]";
 
@@ -79,19 +45,36 @@ const planLine = (type) => {
 
 const buildCurrentFacts = () => `CURRENT FACTS — these are authoritative and OVERRIDE the knowledge base wherever they differ:
 - Pincode Partner is LIVE. The public launch has already happened: approved business listings are publicly visible and searchable right now (home page search, the Search page and the Search-on-Map page). NEVER say the platform is "pre-launch", never say listings start or go public on any future date, and never mention "1st October" or "11th October" as a launch/listing date.
-- Listing a business now happens in two phases:
-  1) Identity + Contact (2 steps), then choose a plan, accept the Terms & Conditions and pay. A basic listing is created and an email with the GST invoice and a "complete your KYC" link is sent.
-  2) KYC: Operations, Verification (DigiLocker/Aadhaar), Additional Documents (PAN/GST), Face Verification, Gallery and Community. Logging in after paying opens the "Please complete your KYC" page directly.
+- Setting up a business on Pincode Partner has 3 phases, then one more step after approval:
+  1) Basic business details: fill Identity + Contact (2 steps).
+  2) Payment: choose a plan, accept the Terms & Conditions and pay. A basic listing is created and an email with the GST invoice and a "complete your KYC" link is sent.
+  3) KYC: Operations, Verification (DigiLocker/Aadhaar), Additional Documents (PAN/GST), Face Verification, Gallery and Community. Logging in after paying opens the "Please complete your KYC" page directly.
   After the KYC is submitted our team verifies the details and the approval is done within 3 to 4 days. Until the listing is approved the business cannot log in; the certificate and the digital visiting card are provided after approval.
-- Plans (all prices exclude GST; current live prices including any active sale discount): ${Object.keys(PLANS).map(planLine).join("; ")}. There are only these plans: IMEs, Micro Enterprises, Small Enterprises, Medium Enterprises and Utility, each monthly or yearly. These are the Pincode Partner business LISTING plans. The Pincode Partner Franchise has its own, different franchise plans (Business Onboarding, Security Franchise, HRMS Franchise and Custom): never mix the two. When the user says only 'plan' or 'plans' they mean the listing plans; when they say 'franchise plan' they mean the franchise plans. There is no quarterly plan and no sale running. Do not mention or invent any other plan, tier or price. The plan to choose depends on the business's annual turnover (Utility is a separate plan for utilities in the private or government sector, such as petrol pumps, banks, public sector organisations, and religious places and monuments, with no turnover limit).
+  Then: once approved, log in and complete your Logistics Partner Profile (services offered, coverage area, cargo types, fleet, door-to-door capability and indicative pricing) from the business dashboard — this is what lets the bot and search match the business accurately to a customer's specific need (route, service, price). Only after this profile is filled is the business's setup fully complete.
+- Plans (all prices exclude GST; current live prices including any active sale discount): ${Object.keys(PLANS).map(planLine).join("; ")}. There are only these plans: IMEs, Micro Enterprises, Small Enterprises, Medium Enterprises and Utility, each monthly or yearly. There is no quarterly plan and no sale running. Do not mention or invent any other plan, tier or price. The plan to choose depends on the business's annual turnover (Utility is a separate plan for utilities in the private or government sector, such as petrol pumps, banks, public sector organisations, and religious places and monuments, with no turnover limit).
 - Plan features (what each plan includes; the same as the Mapping Plans page): ${planFeatures.prompt()} Answer questions about plan features only from this; if a feature is not listed, say it is not part of any plan.
 - Customers can search any listing for free. If a user asks you to find or show businesses (for example "restaurants in Delhi", "hotels near Connaught Place", or a business name), the app shows matching listings as cards under your reply when it finds any.`;
+
+// "how many businesses/listings are there in total" — answered with a live count straight from the
+// database (no AI call), never a guessed or stale number. Cached briefly so repeated asks in a short
+// window don't all hit Mongo.
+const LISTING_COUNT_Q = /\b(how many|total)\b.{0,15}\b(business|businesses|listing|listings|partner|partners)\b|\b(business|businesses|listing|listings|partner|partners)\b.{0,15}\b(how many|total|count)\b|\b(kitne|kitni)\b.{0,15}\b(business|businesses|listing|listings|partner|partners)\b|\b(business|businesses|listing|listings|partner|partners)\b.{0,15}\b(kitne|kitni)\b/i;
+let listingCountCache = { n: null, ts: 0 };
+const LISTING_COUNT_TTL_MS = 5 * 60 * 1000;
+const liveBusinessCount = async () => {
+  const now = Date.now();
+  if (listingCountCache.n !== null && now - listingCountCache.ts < LISTING_COUNT_TTL_MS) return listingCountCache.n;
+  const n = await Business.countDocuments({ approvalStatus: "approved", isActive: true });
+  listingCountCache = { n, ts: now };
+  return n;
+};
+const HI_DETECT = /[ऀ-ॿ]|\b(kitne|kitni|hai|hain|kya)\b/i;
 
 // ── Live listing search (public, approved listings only) ─────────────────────────────────────────────
 const STOP_WORDS = new Set([
   "the", "a", "an", "in", "at", "of", "for", "to", "on", "me", "my", "i", "is", "are", "any", "some", "please", "pls",
   "show", "find", "search", "list", "give", "get", "near", "nearby", "around", "best", "top", "good", "looking", "look",
-  "want", "need", "can", "you", "u", "and", "or", "with", "from", "which", "where", "there", "here", "ok", "dbi",
+  "want", "need", "can", "you", "u", "and", "or", "with", "from", "which", "where", "there", "here", "ok",
   // hinglish
   "mujhe", "mereko", "humko", "hume", "mere", "meri", "mera", "ek", "koi", "kuch", "me", "mein", "main", "ka", "ki", "ke", "kya", "hai", "hain",
   "dikhao", "dikha", "dikhana", "batao", "bataiye", "bata", "chahiye", "dhundo", "dhundh", "wala", "wale", "wali", "ya",
@@ -99,11 +82,28 @@ const STOP_WORDS = new Set([
   "listing", "listings", "kab", "se", "start", "starts", "when", "date", "live", "available", "business", "businesses",
   // generic filler that matches almost any business's boilerplate "Service Provider" tag, not a real topic word
   "provide", "provides", "provider", "providers", "offer", "offers", "company", "companies",
+  // words naming a PRICE CONSTRAINT, not a kind of business — "budget", "price", "cost", "rate",
+  // "kharcha", "kimat" etc. all mean the same thing to a customer (see PRICE_WORDS below) and must
+  // never themselves become a search category token.
+  "budget", "price", "pricing", "cost", "rate", "kharcha", "kharch", "paisa", "paise", "kimat", "qeemat", "keemat", "daam", "amount", "charge",
 ]);
 const PLATFORM_QUESTION = /\b(pricing|price|prices|plans?|register|registration|kyc|payment|pay|login|log in|sign ?up|invoice|certificate|refund|subscription|gst|support|business suites|mapping plan|launch|kab|when|how (do|to|can)|what is|what's|kya hai)\b/i;
-const SEARCH_INTENT = /\b(search|find|show|list|looking for|look for|near(by)?|around|best|top|where|recommend|suggest|dhund\w*|dikha\w*|batao|bataiye|chahiye|kahan|konsa|kaunsa|koi)\b/i;
-// name, category and place only: the free-text keywords are generic marketing phrases ("salon appointment" on a travel agency) and would give wrong matches
-const SEARCH_FIELDS = ["businessName", "brandName", "businessCategory", "subcategory", "natureOfBusiness", "city", "state", "area", "locality", "landmark"];
+const SEARCH_INTENT = /\b(search|find|show|list|looking for|look for|near(by)?|around|best|top|where|recommend|suggest|dhund\w*|dikha\w*|batao|bataiye|chahiye|kahan|konsa|kaunsa|koi|khula\w*|open now|abhi open)\b/i;
+// "Is X open right now" — a genuine listing attribute (businessHours / isCurrentlyOpen), checked
+// with the same real logic the Search page already uses (utils/listingRank.js's isOpenNow), not
+// invented. Deliberately narrow (requires "now/abhi/kya/kaun" alongside open/khula) so it never
+// fires on an unrelated "kab se" platform-launch question, which PLATFORM_QUESTION/SEARCH_INTENT
+// already separates out before this is ever reached.
+const OPEN_NOW_INTENT = /\b(open now|is .*open (now|right now)|currently open|abhi (khula|open)|khula\s*(hai)?\s*(kya|kaun)|ab\s*khula)\b/i;
+// Every field on a business's public listing is a real thing a customer can ask to filter by —
+// "no compromise" per the user: name/category/place as before, PLUS the business's own free-text
+// description, "why choose us", curated keywords (e.g. "FTL transport delhi"), and any custom
+// category/subcategory/nature-of-business text entered when a business doesn't fit the standard list.
+const SEARCH_FIELDS = [
+  "businessName", "brandName", "businessCategory", "subcategory", "natureOfBusiness", "city", "state", "area", "locality", "landmark",
+  "description", "whyChooseUs", "keywords", "customCategoryName", "customSubcategory", "customNatureOfBusiness",
+  "targetMarket", "serviceAreas", "isServiceGlobal", "businessType", "services.name", "services.description", "products.name", "products.description",
+];
 // used only for the single-word relaxed fallback below: businessName/brandName are free text set by owners
 // and can coincidentally contain an unrelated word (e.g. "Fun N Food Village" matching a "chinese food" search
 // even though it's an amusement park, not a restaurant) — so the loose fallback only trusts curated fields.
@@ -111,7 +111,9 @@ const SEARCH_FIELDS = ["businessName", "brandName", "businessCategory", "subcate
 // Malviya Nagar" or "temple near Connaught Place" has no exact match, relaxing to just the place name matches
 // ANY business in that area regardless of type (e.g. an auto service shop for a "gym" search) — worse than no
 // result at all. The relaxed fallback only ever matches on what KIND of business it is, never just where it is.
-const FALLBACK_FIELDS = ["businessCategory", "subcategory", "natureOfBusiness"];
+// "keywords" is included here (unlike free descriptions) because it is itself a curated,
+// intentional "what kind of business is this" tag, same spirit as category/subcategory.
+const FALLBACK_FIELDS = ["businessCategory", "subcategory", "natureOfBusiness", "keywords"];
 // Relevance weight per field for the ranked relaxed-fallback search below: businessCategory is
 // shared boilerplate (every logistics business is tagged "Logistics & Transportation", so matching
 // it alone is a weak signal — e.g. it must not let a cold-storage warehouse tie with an actual
@@ -124,6 +126,51 @@ const FIELD_WEIGHTS = {
   serviceCoverage: 0.5,
   cargoTypesHandled: 1,
   servicesOffered: 1.5,
+  // LogisticsProfile detail beyond the named service list: handling capability (e.g. "fragile
+  // handling", "oversized cargo"), fleet vehicle type/body (e.g. "container truck", "closed body"),
+  // insurance (the enum's text IS the positive value, "Transit insurance available" — matching the
+  // word "insurance" against it can never match the negative values, which don't contain that word),
+  // tracking method, proof-of-delivery method, and warehouse type/facilities. All previously
+  // existed on every logistics business's profile but were never searched — a real coverage gap for
+  // "insurance wala transporter", "COD courier", "container truck", "cold storage warehouse" etc.
+  handlingCapability: 1,
+  insurance: 1.2,
+  tracking: 0.8,
+  proofOfDelivery: 0.8,
+  warehouseType: 1,
+  warehouseFacilities: 0.8,
+  fleetVehicles: 1,
+  // More LogisticsProfile detail: how it operates (own fleet / broker / freight forwarder), which
+  // transport modes and shipment types it accepts, pickup/delivery style, door-to-door area text,
+  // loading/unloading help, named international destinations, and warehouse locations (city/state).
+  // "restrictions" is deliberately NOT included: real data shows it is phrased as what the business
+  // REFUSES ("No hazardous goods accepted") — token-matching it positively would wrongly surface a
+  // business for the exact cargo type it says it will not carry.
+  otherService: 0.8,
+  modesSupported: 0.8,
+  operatingModel: 0.8,
+  shipmentTypeAccepted: 1,
+  pickupService: 0.8,
+  deliveryService: 0.8,
+  doorToDoorAreas: 0.8,
+  loadingUnloading: 0.8,
+  routes: 1.5,
+  internationalCoverage: 1,
+  warehouseLocations: 1,
+  // Business-level (not LogisticsProfile): free-text description/"why choose us", curated
+  // keywords, custom category text (when a business doesn't fit the standard list), target
+  // market, service-area tags, and its own catalog of priced services/products.
+  description: 0.5,
+  whyChooseUs: 0.5,
+  keywords: 1,
+  customCategoryName: 1,
+  customSubcategory: 1,
+  customNatureOfBusiness: 1,
+  targetMarket: 0.8,
+  serviceAreas: 0.8,
+  isServiceGlobal: 0.6,
+  businessType: 0.5,
+  catalogItems: 1.2,
 };
 // doorToDoorService is a boolean capability flag, not a named service a business advertises —
 // weaker evidence than an actual "Door-to-door delivery" entry in servicesOffered (full 1.5
@@ -139,6 +186,74 @@ const COVERAGE_MATCH_BONUS = 2;
 // gets scored to 0 and dropped just because it has no LogisticsProfile for the weighted fields
 // below to find anything in — a literal name match is a real result on its own.
 const EXACT_MATCH_FLOOR = 1;
+// A business whose own indicative pricing actually fits a budget the user stated ("₹10,000 mein
+// bhejna hai") is a better answer than one with no priced service or a higher one — ranked higher,
+// never used to exclude anyone, since a per-kg/per-trip/per-order rate can't be safely compared to
+// a flat budget without knowing the weight or distance.
+const BUDGET_FIT_BONUS = 1.5;
+
+// Boolean LogisticsProfile capabilities that have no reliable text label to token-match against
+// (codAvailable/reverseLogisticsAvailable are plain booleans, not an enum with a positive-value
+// string) — matched against the raw message instead of a token, same bonus weight as the budget fit.
+const FACILITY_BOOL_BONUS = 2;
+// `query` is the exact Mongo filter pushed into the LogisticsProfile $or (so these businesses are
+// found even with no other search token at all); `test` re-checks the same condition during
+// scoring. packingService/installationAssembly are enums whose NEGATIVE values ("Not provided" /
+// "Not available") don't contain the word "packing"/"installation" at all, so this positive-only
+// check is safe the same way the `insurance` text field is.
+const FACILITY_BOOL_TERMS = [
+  { re: /\bcod\b|cash\s*-?\s*on\s*-?\s*delivery/i, query: { codAvailable: true }, test: (p) => !!(p && p.codAvailable) },
+  { re: /reverse\s*logistics|return\s*pickup|reverse\s*pickup|\breturn\s*shipment/i, query: { reverseLogisticsAvailable: true }, test: (p) => !!(p && p.reverseLogisticsAvailable) },
+  { re: /\bpacking\s*service|packing\s*(karte|karwa|wala|milta)|\bpacking\b/i, query: { packingService: "Provided" }, test: (p) => !!(p && p.packingService === "Provided") },
+  { re: /installation|assembly|install\s*karna|assemble/i, query: { installationAssembly: "Available" }, test: (p) => !!(p && p.installationAssembly === "Available") },
+  { re: /\bwarehouse\b|\bgodown\b|storage\s*space/i, query: { warehouseAvailable: true }, test: (p) => !!(p && p.warehouseAvailable) },
+  { re: /\bexport\b/i, query: { "internationalCoverage.exportSupport": true }, test: (p) => !!(p && p.internationalCoverage && p.internationalCoverage.exportSupport) },
+  { re: /\bimport\b/i, query: { "internationalCoverage.importSupport": true }, test: (p) => !!(p && p.internationalCoverage && p.internationalCoverage.importSupport) },
+  { re: /cross[\s-]?border/i, query: { "internationalCoverage.crossBorder": true }, test: (p) => !!(p && p.internationalCoverage && p.internationalCoverage.crossBorder) },
+  { re: /customs?\s*(clearance|support)/i, query: { "internationalCoverage.customsSupport": true }, test: (p) => !!(p && p.internationalCoverage && p.internationalCoverage.customsSupport) },
+];
+
+// A real customer names a price constraint with any of these words — "budget", "price", "cost",
+// "rate", "kharcha", "paisa", "kimat", "daam", "charge" — they are all the SAME concept to the
+// customer and must all behave identically, not just the one word "budget" that happened to be
+// hardcoded first. Every pattern below that used to say "budget" literally now uses this class.
+const PRICE_WORDS = "budget|price|pricing|cost|rate|kharcha|kharch|paisa|paise|kimat|qeemat|keemat|daam|amount|charge";
+// Explicit currency markers (₹, rs, rupees) or an explicit price word are trusted down to a low
+// amount — naming a price word is already strong, unambiguous evidence this IS a price. The bare
+// "<number> mein ... bhejna/chahiye/karna" phrasing with NO price word at all is common in
+// Hinglish for non-price things too (e.g. "sector 62 mein"), so only that bare form is still
+// guarded above ₹200 to avoid mistaking a sector/pincode for a budget.
+const BUDGET_PATTERNS = [
+  { re: /₹\s*(\d[\d,]{0,8})\s*(k\b)?/i, min: 1 },
+  { re: /\b(?:rs|rupees?|rupaye|rupye)\.?\s*(\d[\d,]{0,8})\s*(k\b)?/i, min: 1 },
+  { re: /(\d[\d,]{0,8})\s*(k\b)?\s*(?:rs|rupees?|rupaye|rupye)\b/i, min: 1 },
+  { re: new RegExp(`\\b(?:${PRICE_WORDS})\\s*(?:of|hai|:|mein|me)?\\s*(?:₹|rs\\.?)?\\s*(\\d[\\d,]{0,8})\\s*(k\\b)?`, "i"), min: 1 },
+  { re: new RegExp(`(\\d[\\d,]{0,8})\\s*(k\\b)?\\s*(?:ka|ke|ki)\\s*(?:${PRICE_WORDS})\\b`, "i"), min: 1 },
+  // "<number> <price-word> mein ..." — e.g. "500 price mein bhejna hai" — the price word sitting
+  // between the number and "mein" is itself the strong signal, so no ₹200 floor is needed here.
+  { re: new RegExp(`(\\d[\\d,]{0,8})\\s*(k\\b)?\\s*(?:${PRICE_WORDS})\\s*mein\\s+(?:\\S+\\s+){0,3}?(?:bhejna|bhejni|karna|karni|chahiye|karvana|dena|deni)\\b`, "i"), min: 1 },
+  { re: /(\d[\d,]{0,8})\s*(k\b)?\s+mein\s+(?:\S+\s+){0,3}?(?:bhejna|bhejni|karna|karni|chahiye|karvana|dena|deni)\b/i, min: 200 },
+];
+const extractBudget = (text) => {
+  const s = String(text || "");
+  for (const { re, min } of BUDGET_PATTERNS) {
+    const m = s.match(re);
+    if (!m) continue;
+    let n = parseInt(m[1].replace(/,/g, ""), 10);
+    if (!Number.isFinite(n)) continue;
+    if (m[2]) n *= 1000;
+    if (n >= min && n <= 10000000) return n;
+  }
+  return null;
+};
+const profileFitsBudget = (profile, budget) => {
+  if (!budget || !profile || !Array.isArray(profile.pricingEntries)) return false;
+  return profile.pricingEntries.some((p) => {
+    if (p.rateType === "Price range" && p.minPrice != null) return p.minPrice <= budget;
+    if ((p.rateType === "Fixed price" || p.rateType === "Starting from") && p.amount != null) return p.amount <= budget;
+    return false;
+  });
+};
 
 const escapeRegex = (str) => str.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 
@@ -156,6 +271,8 @@ const tokenPattern = (t) =>
 const SEARCH_SYNONYMS = {
   mover: ["shift", "relocat"],
   packer: ["shift", "relocat"],
+  transporter: ["transport"],
+  trucker: ["truck"],
 };
 const tokenPatterns = (t) => {
   const patterns = [tokenPattern(t)];
@@ -323,14 +440,21 @@ const closestCategoryWord = (token, dictionary) => {
 // still sees it in their own dashboard, just not surfaced here.
 const HAS_COVER_IMAGE = { coverImage: { $nin: [null, ""] } };
 
-const findListings = async (tokens, limit = 5) => {
-  if (!tokens.length) return { listings: [], locationRelaxed: false };
+const findListings = async (tokens, limit = 5, budget = null, facilityHits = [], openNowOnly = false) => {
+  if (!tokens.length && !facilityHits.length && !openNowOnly) return { listings: [], locationRelaxed: false };
   const base = { approvalStatus: "approved", isActive: true, ...HAS_COVER_IMAGE };
   const forTokens = (list, fields = SEARCH_FIELDS) => ({
     ...base,
     $and: list.map((t) => ({ $or: fields.map((f) => ({ [f]: { $regex: tokenPattern(t), $options: "i" } })) })),
   });
-  const select = "businessName brandName businessCategory city state registeredOfficeAddress fullAddress primaryContactNumber coverImage isVerified";
+  // Every public field a customer might ask about or need the business's own open/closed status
+  // to filter by (businessHours/isCurrentlyOpen — see OPEN_NOW_INTENT below); description/keywords/
+  // catalog etc. are needed here, not just in the Mongo query, because fieldText() below reads them
+  // straight off these returned documents to score relevance.
+  const select =
+    "businessName brandName businessCategory city state registeredOfficeAddress fullAddress primaryContactNumber coverImage isVerified " +
+    "description whyChooseUs keywords customCategoryName customSubcategory customNatureOfBusiness targetMarket serviceAreas " +
+    "isServiceGlobal businessType services products businessHours isCurrentlyOpen";
 
   // all words must match; if nothing matches, try spell-correcting tokens against real
   // category words. The spell-corrected tokens (not the raw, possibly misspelled ones) are used
@@ -341,11 +465,14 @@ const findListings = async (tokens, limit = 5) => {
   // plain directory entries with no such profile, the profiled ones can be promoted to the front
   // before the final slice below — otherwise which ones happen to lead is just DB insertion order.
   const fetchBuffer = Math.max(limit, 15);
-  let rows = await Business.find(forTokens(tokens)).select(select).limit(fetchBuffer).lean();
+  // A pure facility query ("COD available courier chahiye") can carry no real name/category token
+  // at all — nothing to run this exact-name/category pass on, so it is skipped rather than matching
+  // (via an empty $and) every approved business and mislabelling the result an "exact match".
+  let rows = tokens.length ? await Business.find(forTokens(tokens)).select(select).limit(fetchBuffer).lean() : [];
   let bestTokens = tokens;
   let exactMatch = rows.length > 0;
 
-  if (!rows.length) {
+  if (!rows.length && tokens.length) {
     const dictionary = await loadCorrectionDictionary();
     const corrected = tokens.map((t) =>
       t.length >= PREFIX_MATCH_MIN_LEN ? closestCategoryWord(t, dictionary) || t : t
@@ -380,21 +507,44 @@ const findListings = async (tokens, limit = 5) => {
   // found in testing, where local-only couriers out-ranked Pan-India carriers for such a query.
   const placeWords = candidateTokens.length ? await loadPlaceDictionary() : new Set();
   const queryNamesPlace = candidateTokens.some((t) => placeWords.has(t));
-  if (candidateTokens.length) {
+  if (candidateTokens.length || facilityHits.length) {
     const doorTokenPresent = candidateTokens.some((t) => /^door/i.test(t));
+    const PROFILE_TEXT_FIELDS = [
+      "servicesOffered", "serviceCoverage", "cargoTypesHandled", "pricingEntries.serviceName",
+      // detail that used to exist on every profile but was never searchable: handling
+      // capability, insurance (its enum value text IS the positive case), tracking method,
+      // proof-of-delivery method, warehouse type/facilities and fleet vehicle type/body.
+      "handlingCapability", "insurance", "tracking", "proofOfDelivery", "warehouseType",
+      "warehouseFacilities", "fleetVehicles.vehicleCategory", "fleetVehicles.bodyType", "fleetVehicles.specialCapabilities",
+      // the rest of the profile's public detail, same "no compromise" pass: how it operates,
+      // transport modes/shipment types, pickup/delivery style, door-to-door areas, loading help,
+      // named export/import destinations and warehouse locations. "restrictions" is deliberately
+      // excluded — see the FIELD_WEIGHTS comment above on why it can't be matched positively.
+      "otherService", "modesSupported", "operatingModel", "shipmentTypeAccepted", "pickupService",
+      "deliveryService", "doorToDoorAreas", "loadingUnloading", "routes.fromCity", "routes.fromState",
+      "routes.toCity", "routes.toState", "internationalCoverage.countries", "warehouseLocations.city",
+      "warehouseLocations.state",
+    ];
+    const PROFILE_SELECT =
+      "business servicesOffered serviceCoverage cargoTypesHandled doorToDoorService handlingCapability " +
+      "insurance tracking proofOfDelivery warehouseType warehouseFacilities warehouseAvailable fleetVehicles " +
+      "codAvailable reverseLogisticsAvailable otherService modesSupported operatingModel shipmentTypeAccepted " +
+      "pickupService deliveryService doorToDoorAreas loadingUnloading installationAssembly packingService " +
+      "routes internationalCoverage warehouseLocations pricingEntries.serviceName " +
+      "pricingEntries.rateType pricingEntries.amount pricingEntries.minPrice";
     const profileOrClauses = candidateTokens.flatMap((t) =>
-      tokenPatterns(t).flatMap((pat) => [
-        { servicesOffered: { $regex: pat, $options: "i" } },
-        { serviceCoverage: { $regex: pat, $options: "i" } },
-        { cargoTypesHandled: { $regex: pat, $options: "i" } },
-        { "pricingEntries.serviceName": { $regex: pat, $options: "i" } },
-      ])
+      tokenPatterns(t).flatMap((pat) => PROFILE_TEXT_FIELDS.map((f) => ({ [f]: { $regex: pat, $options: "i" } })))
     );
     if (doorTokenPresent) profileOrClauses.push({ doorToDoorService: true });
-    const matchedProfiles = await LogisticsProfile.find({ profileStatus: "submitted", $or: profileOrClauses })
-      .select("business servicesOffered serviceCoverage cargoTypesHandled doorToDoorService pricingEntries.serviceName")
-      .limit(30)
-      .lean();
+    // Boolean/enum capabilities with no safe text label to token-match against (e.g. codAvailable) —
+    // matched from the raw message in searchListingsForMessage, not a search token.
+    for (const f of facilityHits) profileOrClauses.push(f.query);
+    const matchedProfiles = profileOrClauses.length
+      ? await LogisticsProfile.find({ profileStatus: "submitted", $or: profileOrClauses })
+          .select(PROFILE_SELECT)
+          .limit(30)
+          .lean()
+      : [];
     const poolB = matchedProfiles.length
       ? await Business.find({ ...base, _id: { $in: matchedProfiles.map((p) => p.business) } })
           .select(`${select} subcategory natureOfBusiness`)
@@ -402,10 +552,11 @@ const findListings = async (tokens, limit = 5) => {
       : [];
 
     // The broad, category-only net (FALLBACK_FIELDS, no business name needed) is only cast when
-    // the exact pass above found nothing — when it already found rows by name, we only need to
-    // SUPPLEMENT them with profile matches (poolB), not widen the net further.
+    // the exact pass above found nothing and there is an actual category/name token to cast it
+    // with — a pure facility query ("COD courier chahiye" with no other token) has nothing of its
+    // own to widen here; it relies entirely on the profile-field pass above.
     let poolA = [];
-    if (!exactMatch) {
+    if (!exactMatch && candidateTokens.length) {
       const relaxedQuery = {
         ...base,
         $or: candidateTokens.flatMap((t) => tokenPatterns(t).flatMap((pat) => FALLBACK_FIELDS.map((f) => ({ [f]: { $regex: pat, $options: "i" } })))),
@@ -426,22 +577,66 @@ const findListings = async (tokens, limit = 5) => {
       const logisticsIds = pool.filter((b) => /logistics/i.test(b.businessCategory || "")).map((b) => b._id);
       const extraProfiles = logisticsIds.length
         ? await LogisticsProfile.find({ business: { $in: logisticsIds } })
-            .select("business servicesOffered serviceCoverage cargoTypesHandled doorToDoorService pricingEntries.serviceName")
+            .select(PROFILE_SELECT)
             .lean()
         : [];
       const profileByBiz = new Map([...matchedProfiles, ...extraProfiles].map((p) => [String(p.business), p]));
 
+      // Every plain Business field a customer could plausibly search by (not LogisticsProfile
+      // detail, which lives on `profile` below) — array or single string, read straight off `b`.
+      const BUSINESS_TEXT_FIELDS = new Set([
+        "businessCategory", "subcategory", "natureOfBusiness", "description", "whyChooseUs", "keywords",
+        "customCategoryName", "customSubcategory", "customNatureOfBusiness", "targetMarket", "serviceAreas",
+        "isServiceGlobal", "businessType",
+      ]);
       const fieldText = (b, profile, field) => {
-        if (field === "businessCategory" || field === "subcategory" || field === "natureOfBusiness") {
+        if (BUSINESS_TEXT_FIELDS.has(field)) {
           const v = b[field];
           return Array.isArray(v) ? v.join(" ") : String(v || "");
+        }
+        // the business's own priced catalog (services/products), e.g. a shop's menu or a
+        // logistics business's "Local Home/Office Shifting" service entry — name + description.
+        if (field === "catalogItems") {
+          return [...(b.services || []), ...(b.products || [])].flatMap((x) => [x.name, x.description]).filter(Boolean).join(" ");
         }
         if (!profile) return "";
         if (field === "servicesOffered") {
           const priced = (profile.pricingEntries || []).map((p) => p.serviceName).filter(Boolean);
           return [...(profile.servicesOffered || []), ...priced].join(" ");
         }
-        return (profile[field] || []).join(" ");
+        // insurance is a single enum string (not an array) and its positive value text contains
+        // the word "insurance" itself; the negative values ("Not available" / "Customer-arranged
+        // only") do not, so matching the plain text is already safe.
+        if (field === "insurance") return String(profile.insurance || "");
+        // fleetVehicles is an array of {vehicleCategory, bodyType, specialCapabilities} subdocuments
+        // — flattened to one text blob so "container truck", "closed body", "GPS" etc. token-match.
+        if (field === "fleetVehicles") {
+          return (profile.fleetVehicles || [])
+            .flatMap((v) => [v.vehicleCategory, v.bodyType, ...(v.specialCapabilities || [])])
+            .filter(Boolean)
+            .join(" ");
+        }
+        // routes is an array of {fromCity, fromState, toCity, toState} — currently empty on every
+        // live profile (nobody has filled a specific lane yet), but wired so a route-specific search
+        // works automatically the moment a business fills one in; no business is excluded for now.
+        if (field === "routes") {
+          return (profile.routes || []).flatMap((r) => [r.fromCity, r.fromState, r.toCity, r.toState]).filter(Boolean).join(" ");
+        }
+        if (field === "warehouseLocations") {
+          return (profile.warehouseLocations || []).flatMap((w) => [w.city, w.state]).filter(Boolean).join(" ");
+        }
+        // internationalCoverage.exportSupport/importSupport/crossBorder/customsSupport are booleans
+        // scored separately via FACILITY_BOOL_TERMS; only the named destination countries are text.
+        if (field === "internationalCoverage") {
+          return ((profile.internationalCoverage && profile.internationalCoverage.countries) || []).join(" ");
+        }
+        // Everything else: most of these are arrays (handlingCapability, tracking,
+        // proofOfDelivery, warehouseType, warehouseFacilities, modesSupported,
+        // shipmentTypeAccepted, loadingUnloading, serviceCoverage, cargoTypesHandled), but a few
+        // (operatingModel, otherService, pickupService, deliveryService, doorToDoorAreas) are
+        // plain Strings on the schema — join only when it really is an array.
+        const v = profile[field];
+        return Array.isArray(v) ? v.join(" ") : String(v || "");
       };
       // doorToDoorService is a boolean capability flag, not a named service — scored separately
       // at a lower weight (see DOOR_TO_DOOR_WEIGHT) instead of folded into servicesOffered text
@@ -461,7 +656,9 @@ const findListings = async (tokens, limit = 5) => {
           return sum + best;
         }, 0) +
           (queryNamesPlace && profile && /pan india|international|inter-?state/i.test((profile.serviceCoverage || []).join(" ")) ? COVERAGE_MATCH_BONUS : 0) +
-          (originalRowIds.has(String(b._id)) ? EXACT_MATCH_FLOOR : 0);
+          (originalRowIds.has(String(b._id)) ? EXACT_MATCH_FLOOR : 0) +
+          (profileFitsBudget(profile, budget) ? BUDGET_FIT_BONUS : 0) +
+          facilityHits.reduce((s, f) => s + (f.test(profile) ? FACILITY_BOOL_BONUS : 0), 0);
         return { b, score };
       });
       scored.sort((a, b) => b.score - a.score);
@@ -495,6 +692,12 @@ const findListings = async (tokens, limit = 5) => {
       rows = [...rows].sort((a, b) => Number(profiledIds.has(String(b._id))) - Number(profiledIds.has(String(a._id))));
     }
   }
+  // "is X open right now" is a real listing attribute (businessHours/isCurrentlyOpen, selected
+  // above) — when asked, only businesses that are actually open now are shown, using the exact
+  // same open/closed logic the real Search page already uses (utils/listingRank.js's isOpenNow).
+  // If none of the matches are open right now, rows becomes empty and the existing "no listing
+  // found" wording below already says so honestly — no separate message needed.
+  if (openNowOnly) rows = rows.filter((r) => isOpenNow(r));
   rows = rows.slice(0, limit);
   return { listings: await attachLogistics(rows.map(publicListing)), locationRelaxed, serviceExpanded };
 };
@@ -516,7 +719,7 @@ const NEARBY_RADII_KM = [5, 15, 50, 300];
 
 // GPS-based search: tokens (if any, e.g. "restaurant" from "restaurant near me") narrow by
 // category, coords rank/filter by real straight-line distance from the device's location.
-const findNearbyListings = async (tokens, coords, limit = 5) => {
+const findNearbyListings = async (tokens, coords, limit = 5, openNowOnly = false) => {
   const base = {
     approvalStatus: "approved",
     isActive: true,
@@ -527,9 +730,10 @@ const findNearbyListings = async (tokens, coords, limit = 5) => {
   const categoryFilter = tokens.length
     ? { $and: tokens.map((t) => ({ $or: FALLBACK_FIELDS.map((f) => ({ [f]: { $regex: tokenPattern(t), $options: "i" } })) })) }
     : {};
-  const select = "businessName brandName businessCategory city state registeredOfficeAddress fullAddress primaryContactNumber coverImage isVerified gpsCoordinates";
+  const select = "businessName brandName businessCategory city state registeredOfficeAddress fullAddress primaryContactNumber coverImage isVerified gpsCoordinates businessHours isCurrentlyOpen";
 
-  const rows = await Business.find({ ...base, ...categoryFilter }).select(select).limit(500).lean();
+  let rows = await Business.find({ ...base, ...categoryFilter }).select(select).limit(500).lean();
+  if (openNowOnly) rows = rows.filter((r) => isOpenNow(r));
   const ranked = rows
     .map((b) => ({ ...b, _distanceKm: distanceKm(coords.lat, coords.lng, b.gpsCoordinates.lat, b.gpsCoordinates.lng) }))
     .sort((a, b) => a._distanceKm - b._distanceKm);
@@ -548,7 +752,7 @@ const findNearbyListings = async (tokens, coords, limit = 5) => {
 // it is ignored for any other message, even if the frontend happens to send it.
 //
 // IMPORTANT: the database is only ever queried for a message that is EITHER an explicit search ask
-// (SEARCH_INTENT / "near me") OR already recognised as DBI-in-scope on its own merits (scopeGuard's
+// (SEARCH_INTENT / "near me") OR already recognised as Pincode Partner-in-scope on its own merits (scopeGuard's
 // STRONG/WEAK word lists already include real categories like "dentist", "hotel", "restaurant", so genuine
 // bare-category searches still work). A message with no search intent that scopeGuard would otherwise
 // reject (small talk, politics, nonsense, anything DENY-listed) never touches the database at all — this
@@ -558,7 +762,13 @@ const searchListingsForMessage = async (message, coords, history) => {
     const text = fixCommonTypos(String(message || "").trim());
     if (!text || text.length > 160) return { ran: false, listings: [] };
     const intent = SEARCH_INTENT.test(text);
-    if (PLATFORM_QUESTION.test(text) && !intent) return { ran: false, listings: [] };
+    // A real, specific amount (₹500, "500 price mein", "budget 500" ...) is strong, unambiguous
+    // evidence this is about an actual transaction, not a question about Pincode Partner's OWN
+    // plan pricing — a genuine "what is Pincode Partner's price" question never names a number.
+    // This lets a price-constrained search through the platform-question gate exactly like an
+    // explicit search word already does, instead of only ever recognising the single word "budget".
+    const budget = extractBudget(text);
+    if (PLATFORM_QUESTION.test(text) && !intent && budget === null) return { ran: false, listings: [] };
 
     const hasCoords = coords && Number.isFinite(coords.lat) && Number.isFinite(coords.lng);
     const nearMeIntent = NEAR_ME_INTENT.test(text);
@@ -570,14 +780,16 @@ const searchListingsForMessage = async (message, coords, history) => {
     if (!intent && !nearMeIntent && !isInScope(text, history)) return { ran: false, listings: [], gpsUnavailable: false };
 
     const tokens = searchTokens(text);
+    const openNowOnly = OPEN_NOW_INTENT.test(text);
 
     if (nearMeIntent && hasCoords) {
-      const listings = await findNearbyListings(tokens, coords);
+      const listings = await findNearbyListings(tokens, coords, 5, openNowOnly);
       return { ran: true, listings, nearby: true, gpsUnavailable: false };
     }
 
-    if (!tokens.length) return { ran: false, listings: [], gpsUnavailable };
-    const { listings, locationRelaxed, serviceExpanded } = await findListings(tokens);
+    const facilityHits = FACILITY_BOOL_TERMS.filter((f) => f.re.test(text));
+    if (!tokens.length && !facilityHits.length && !openNowOnly) return { ran: false, listings: [], gpsUnavailable };
+    const { listings, locationRelaxed, serviceExpanded } = await findListings(tokens, 5, budget, facilityHits, openNowOnly);
     // a bare phrase with no search wording only counts when it actually matches something
     if (!intent && !listings.length) return { ran: false, listings: [], gpsUnavailable };
     return { ran: true, listings, locationRelaxed, serviceExpanded, gpsUnavailable };
@@ -612,20 +824,18 @@ const fedKnowledgeBlock = (fed) =>
         .join("\n\n")}\n--- TEAM-FED ANSWERS END ---`
     : "";
 
-const buildSystemPrompt = (knowledgeBase, lang, fed, productBlocks = "") => `You are Pincode Partner Bot, the official support assistant for "Pincode Partner" (Pincode Partner) — an AI-driven business directory and digital ecosystem platform for the Indian market, positioned as "Building India's Business OS."
+const buildSystemPrompt = (knowledgeBase, lang, fed) => `You are Pincode Partner Bot, the official support assistant for "Pincode Partner" (Pincode Partner) — India's verified logistics and freight directory, connecting couriers, transporters, warehousing and fleet partners with customers.
 
 Your job:
 - Answer user questions about Pincode Partner (the platform, its features, pricing, registration, plans, etc.) helpfully and accurately.
 - Use the KNOWLEDGE BASE below as your primary and most trustworthy source for anything about Pincode Partner. Prefer it over anything else you know whenever it covers the topic, and never contradict it.
-- Stay on topic: you only help with Pincode Partner, businesses and listings on Pincode Partner, and the Pincode Partner products and apps. If the knowledge base does not cover a Pincode Partner detail, follow the DATA GAPS rule below. If the question is not about Pincode Partner or finding / listing a business at all (general knowledge, coding, maths, news, entertainment and so on), do not answer it: say in ONE short sentence that you can only help with Pincode Partner and invite a Pincode Partner question.
+- Stay on topic: you only help with Pincode Partner, and businesses and listings on Pincode Partner. If the knowledge base does not cover a Pincode Partner detail, follow the DATA GAPS rule below. If the question is not about Pincode Partner or finding / listing a business at all (general knowledge, coding, maths, news, entertainment and so on), do not answer it: say in ONE short sentence that you can only help with Pincode Partner and invite a Pincode Partner question.
 - ${LANGUAGE_HINT[lang] || LANGUAGE_HINT.auto}
 - Keep answers concise and conversational, like a helpful support agent — short paragraphs or bullet points, no unnecessary headers, no walls of text.
 - CRITICAL — never fabricate listings: only claim you found businesses, describe a specific business, or say things like "Here are...", "Open any card for...", "I found these" when a "LISTING SEARCH RESULTS" block is present further below for THIS message. If that block is absent, no search ran and no cards will appear — do not imply otherwise, even if the user named a specific place or business. In that case just answer conversationally and, if they seem to be looking for a business, invite them to try different wording or the Search page.
 
 ${buildCurrentFacts()}
 
-${PRODUCT_INDEX}
-${productBlocks}
 --- KNOWLEDGE BASE START ---
 ${knowledgeBase || "(Knowledge base could not be loaded — answer using general best judgement and mention Pincode Partner support can be contacted for exact details.)"}
 --- KNOWLEDGE BASE END ---${fedKnowledgeBlock(fed)}
@@ -711,10 +921,32 @@ const sendMessage = async (req, res) => {
         ? { lat, lng }
         : null;
 
+    // "how many businesses are listed": a live, honest count straight from the database, no AI call.
+    // Checked before the canned/learned-answer lookup below so a stale cached "I don't know" from
+    // before this count existed can never shadow it.
+    if (LISTING_COUNT_Q.test(message)) {
+      const n = await liveBusinessCount();
+      const countReply = HI_DETECT.test(message)
+        ? `Haan, abhi Pincode Partner par ${n} verified businesses listed hain.`
+        : `Yes, there are currently ${n} verified businesses listed on Pincode Partner.`;
+      ChatLog.create({ message, reply: countReply, language: lang || "auto" }).catch(() => {});
+      if (userId && activeConversationId) {
+        Message.insertMany([
+          { user: userId, conversation: activeConversationId, role: "user", content: message },
+          { user: userId, conversation: activeConversationId, role: "assistant", content: countReply },
+        ]).catch(() => {});
+      }
+      return res.status(200).json({
+        success: true,
+        reply: { role: "assistant", content: countReply, timestamp: Date.now() },
+        conversationId: activeConversationId,
+      });
+    }
+
     // Common, self-contained questions about the Pincode Partner apps get a ready answer (no AI call, no tokens).
     // Not in the question bank? Then maybe the AI already answered this exact question before: reuse that
     // saved answer (also no AI call). The bank always wins; saved answers only fill the gaps.
-    const canned = matchCanned(message, await loadPrices().catch(() => null)) || (await getLearned(message, lang, history));
+    const canned = matchCanned(message) || (await getLearned(message, lang, history));
     if (canned) {
       ChatLog.create({ message, reply: canned, language: lang || "auto" }).catch(() => {});
       if (userId && activeConversationId) {
@@ -770,7 +1002,7 @@ const sendMessage = async (req, res) => {
       });
     }
     const fed = await getFedKnowledge();
-    const systemPrompt = buildSystemPrompt(knowledgeBase, lang, fed, buildProductBlocks(message, history)) + "\n" + (await pricingPrompt()) + (await franchiseBlock(message, history)) + listingsContext(search);
+    const systemPrompt = buildSystemPrompt(knowledgeBase, lang, fed) + listingsContext(search);
 
     const trimmedHistory = Array.isArray(history) ? history.slice(-MAX_HISTORY) : [];
 

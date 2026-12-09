@@ -21,7 +21,6 @@ import Link from "next/link";
 import { useAskDbi } from "@/components/ask/useAskDbi";
 import AskListingCards from "@/components/ask/AskListingCards";
 import { CHIP_QUESTIONS } from "@/lib/chipQuestions";
-import { PRODUCT_LINKS, productsIn, type ProductLink } from "@/lib/productLinks";
 import {
     AnimatedIndiaRouteMap,
     LogisticsPhoneMock,
@@ -49,29 +48,6 @@ const CHIP_ICONS = [
     <Navigation key="e" size={14} className="text-cyan-600" />,
     <Search key="f" size={14} className="text-rose-500" />,
 ];
-
-// A button that opens a product page (external ones in a new tab)
-function ProductButton({ p, open = false }: { p: ProductLink; open?: boolean }) {
-    const cls = open
-        ? "inline-flex items-center gap-1.5 rounded-full bg-[#1d4ed8] px-3.5 py-1.5 text-xs font-bold text-white shadow-sm hover:bg-[#1e40af]"
-        : "inline-flex shrink-0 items-center gap-1 rounded-full border border-slate-200 bg-white px-3 py-1 text-[11px] font-semibold text-slate-700 shadow-sm hover:border-blue-300 hover:text-blue-700";
-    const label = open ? (
-        <>
-            Open {p.name} <ArrowRight size={13} />
-        </>
-    ) : (
-        p.name
-    );
-    return p.external ? (
-        <a href={p.href} target="_blank" rel="noopener noreferrer" className={cls}>
-            {label}
-        </a>
-    ) : (
-        <Link href={p.href} className={cls}>
-            {label}
-        </Link>
-    );
-}
 
 // Real SVG flag: the flag emoji shows as the letters "IN" on Windows
 function IndiaFlag() {
@@ -385,16 +361,6 @@ export default function HeroSection() {
                             </button>
                         </div>
 
-                        {/* Open any product directly */}
-                        <div className="border-b border-slate-200 bg-white/80 px-4 py-2 sm:px-6">
-                            <div className="mx-auto flex max-w-3xl items-center gap-2 overflow-x-auto pb-0.5 [scrollbar-width:none]">
-                                <span className="shrink-0 text-[10px] font-black uppercase tracking-wider text-slate-400">Open directly</span>
-                                {PRODUCT_LINKS.map((p) => (
-                                    <ProductButton key={p.name} p={p} />
-                                ))}
-                            </div>
-                        </div>
-
                         <div className="flex-1 overflow-y-auto">
                             <div className="mx-auto w-full max-w-3xl space-y-4 px-4 py-6 text-left sm:px-6">
                                 {messages.map((m, i) => (
@@ -421,17 +387,6 @@ export default function HeroSection() {
                                                     <MapPin className="h-3.5 w-3.5" /> {m.mapLink.label}
                                                 </Link>
                                             )}
-                                            {m.role === "assistant" && (() => {
-                                                const asked = messages[i - 1]?.role === "user" ? messages[i - 1].content : "";
-                                                const related = productsIn(asked, m.content);
-                                                return related.length > 0 ? (
-                                                    <div className="mt-2 flex flex-wrap gap-2">
-                                                        {related.map((p) => (
-                                                            <ProductButton key={p.name} p={p} open />
-                                                        ))}
-                                                    </div>
-                                                ) : null;
-                                            })()}
                                             {m.role === "assistant" && m.listings && m.listings.length > 0 && (
                                                 <div className="w-full sm:w-[34rem]">
                                                     <AskListingCards listings={m.listings} />

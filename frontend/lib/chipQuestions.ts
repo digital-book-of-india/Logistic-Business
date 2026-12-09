@@ -15,7 +15,6 @@ export const CHIP_QUESTIONS: string[] = [
     "Do partners offer E-POD and live GPS tracking?",
     "Is transit insurance available with carriers?",
     "How do I request a freight quotation?",
-    "What is the Logistics Franchise program?",
     "How does Logistics Map route search work?",
     "Can I search for carriers by voice?",
     "Which languages does Logistics support?",

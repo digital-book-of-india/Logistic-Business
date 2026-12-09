@@ -13,11 +13,9 @@ const { fixCommonTypos } = require("./textNormalize");
 const re = (words) => new RegExp("\\b(" + words.join("|") + ")", "i");
 
 const STRONG = re([
-    "dbi", "Pincode Partner", "digitalbook", "listing", "listed", "list my", "list your", "business", "dukan", "vyapar", "vyapari",
+    "Pincode Partner", "listing", "listed", "list my", "list your", "business", "dukan", "vyapar", "vyapari",
     "regist", "sign ?up", "kyc", "verif", "certificate", "visiting card", "digilocker", "razorpay", "invoice", "approv",
-    "franchis", "partner", "staffypie", "staffy", "hrms", "payroll", "attendance", "counter ?guard", "watch ?guard", "cctv",
-    "rakshak", "her ?care", "medi ?mate", "trip ?khata", "yaad ?dilao", "marketplace", "market place", "creator", "collab",
-    "everyday app", "dbi app", "voice search", "ai search", "near me", "around me", "nearby",
+    "voice search", "ai search", "near me", "around me", "nearby",
 ]);
 
 const DENY = re([
@@ -45,6 +43,23 @@ const WEAK = re([
     // like "door-to-door delivery", "parcel", "truck rental", "packers and movers".
     "delivery", "parcel", "shipment", "shipping", "cargo", "freight", "logistic", "transport", "relocation", "shifting",
     "packer", "mover", "warehous", "consignment", "pickup", "door", "trucking", "fleet",
+    // facility / capability words a real customer names when searching ("insurance wala
+    // transporter", "COD courier", "tracking milta hai", "container truck", "FTL/PTL load") —
+    // these now have real searchable data on LogisticsProfile but were missing from scope.
+    "insur", "\\bcod\\b", "cash on delivery", "\\btrack", "proof of delivery", "\\bpod\\b",
+    "reverse logistic", "return pickup", "refrigerat", "reefer", "cold storage", "cold chain",
+    "container", "trailer", "flatbed", "closed body", "open body", "mini truck", "tata ace",
+    "two.?wheeler", "three.?wheeler", "\\bftl\\b", "\\bptl\\b", "full truck", "part truck",
+    "full load", "part load", "bulk cargo", "palletised", "palletized", "oversized", "odc",
+    "fragile", "temperature.?controlled", "temperature.?sensitive", "hazardous goods",
+    "custom clearance", "customs clearance", "import", "export", "cross.?border", "multimodal",
+    "air freight", "sea freight", "rail freight", "freight forward", "own fleet", "broker",
+    "aggregator", "3pl", "cross.?dock", "e-commerce logistic", "fulfilment", "fulfillment",
+    "bonded warehouse", "rfq", "quotation",
+    // business listing detail that is not a facility per se but still a real, askable attribute —
+    // open/closed status, catalog/products, business description, service area tags.
+    "khula", "khuli", "band hai", "open now", "working hours", "timing", "business hours",
+    "menu", "product", "description", "keyword", "service area", "turnover", "established",
 ]);
 
 const wordCount = (s) => String(s || "").trim().split(" ").filter(Boolean).length;
