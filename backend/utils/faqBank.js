@@ -6,6 +6,7 @@
 const { PLANS, GST_RATE, getPlan } = require("../config/plans");
 const { fixCommonTypos } = require("./textNormalize");
 const planFeatures = require("./planFeatures");
+const { registrationStepsText } = require("./registrationFacts");
 
 const rupees = (n) => "₹" + Number(n).toLocaleString("en-IN");
 const total = (b) => rupees(Math.round(b * (1 + GST_RATE)));
@@ -100,14 +101,16 @@ const BANK = [
   E("Is Pincode Partner live right now?", "launch (ho gaya|hua)|launch (kab|when)|kab launch|launched when|when (will|do|did) (the )?(listings?|platform|website) (go |become |start )?(live|launch)|listings? (kab|when) (se )?(live|dikhengi|public)",
     "Yes, Pincode Partner is live. Approved business listings are publicly visible and searchable right now on the home page search, the Search page and the Search-on-Map page.",
     "Haan, Pincode Partner live hai. Approved listings abhi home page search, Search page aur Search-on-Map par sabko dikhti hain."),
+  // Both entries below render from the SAME shared phase data (utils/registrationFacts.js) — no
+  // more separate hand-typed alt-phrasing that could compress or drop a phase (that's exactly what
+  // caused a real user-reported bug: one random variant here read as only 2 things instead of the
+  // real 3 phases + final profile step).
   E("How do I register my business?", "how (do i|to|can i) (register|list)( my)? (business|shop)|business (register|list) kaise|(business|shop|apna|mera)?\\s?register\\w*.{0,15}(karna|karne|kare|karu|karein|chahta|chahti|chahte)|register\\w*.{0,15}(business|shop) (karna|karne|kare|karu|karein)",
-    ["Setting up your business on Pincode Partner has 3 phases: 1) fill your basic business details (Identity and Contact, 2 steps), 2) payment — choose a plan, accept the Terms and pay (your basic listing is created and an email with the GST invoice and a KYC link comes to you), 3) KYC — Operations, Verification, Documents, Face Verification, Gallery and Community, which our team approves in 3 to 4 days. After approval, log in and complete your Logistics Partner Profile (services, coverage, pricing) — that's when your business setup is fully complete. Start at Register Your Business on the home page.",
-     "Click Register Your Business, verify your phone with OTP, fill your identity and contact details, pick a plan and pay. After that you complete KYC (verification, documents, face check, gallery) and our team approves the listing in 3 to 4 days. Once approved, log in and fill your Logistics Partner Profile to finish the setup."],
-    ["Pincode Partner par business setup karne ke 3 phases hain: 1) apna basic business details bhariye (Identity aur Contact, 2 steps), 2) payment — plan chuniye, Terms accept karke pay kariye (aapki basic listing ban jaati hai aur GST invoice aur KYC link ka email aata hai), 3) KYC — Operations, Verification, Documents, Face Verification, Gallery aur Community, jise hamari team 3 se 4 din mein approve karti hai. Approval ke baad, login karke apna Logistics Partner Profile (services, coverage, pricing) complete kariye — tabhi aapka business setup poora hota hai. Shuru karne ke liye home page par Register Your Business dabaiye.",
-     "Register Your Business par click karo, phone OTP se verify karo, identity aur contact bharo, plan chunke payment karo. Uske baad KYC (verification, documents, face check, gallery) poora karo aur hamari team 3 se 4 din mein listing approve karti hai. Approve hone ke baad login karke Logistics Partner Profile bhar do, tabhi setup poora hota hai."]),
+    () => registrationStepsText(false),
+    () => registrationStepsText(true)),
   E("What are the steps to register?", "(registration|register)\\w*.{0,25}(steps|process)|steps.{0,25}(to |for )?register\\w*|kitne steps|registration (kaise|process)|register(ing)? process|process batao|registration kya hai|register\\w*.{0,20}(karna|karne|kare|karu|karein).{0,15}steps",
-    "Setting up has 3 phases, then one more step: Phase 1) Basic business details — Identity, Contact. Phase 2) Payment — choose a plan and pay. Phase 3) KYC — Operations, Verification (DigiLocker/Aadhaar), Additional Documents (PAN/GST), Face Verification, Gallery, Community — approved in 3 to 4 days. Then: log in and complete your Logistics Partner Profile (services, coverage, pricing) to finish the setup.",
-    "Setup ke 3 phases hain, phir ek aur step: Phase 1) Basic business details — Identity, Contact. Phase 2) Payment — plan chuniye aur pay kariye. Phase 3) KYC — Operations, Verification (DigiLocker/Aadhaar), Additional Documents (PAN/GST), Face Verification, Gallery, Community — 3 se 4 din mein approve hoti hai. Phir: login karke apna Logistics Partner Profile (services, coverage, pricing) bhariye, tabhi setup poora hota hai."),
+    () => registrationStepsText(false),
+    () => registrationStepsText(true)),
   E("What documents do I need to register?", "documents?.{0,20}(needed|required|chahiye|lagenge|lagega|lagte|chahiyen|mangenge|mangta)|what documents|(kaun|kaunse|kaunse|kya|konse|kon se) se? documents?",
     "You need your Aadhaar through DigiLocker for verification, your PAN and GST details as additional documents, a live face verification, and photos of your business for the gallery.",
     "Aapko verification ke liye DigiLocker se Aadhaar, additional documents mein PAN aur GST details, live face verification aur gallery ke liye business ki photos chahiye."),
@@ -288,14 +291,27 @@ exports.faqEntryQ = (raw) => {
 // NOTE: "me" is deliberately NOT in this list \u2014 it is a very common standalone ENGLISH word ("tell me",
 // "show me"), and including it made plain English questions get mistaken for Hindi/Hinglish.
 const HINGLISH = /[\u0900-\u097F]|\b(kya|hai|hain|ka|ki|ke|ko|mein|se|kaise|kaun|kitna|kitne|kitni|nahi|nhi|chahiye|milega|milta|hota|hoti|hote|karta|karti|karte|kare|karo|kar|deta|sakta|sakte|lagta|batao|bataiye|raat|aur|pehle|baad|wala|wali|liye)\b/i;
-exports.faqAnswer = (raw, isHindi) => {
-  const e = findEntry(String(raw || ""));
-  if (!e) return null;
+const renderEntry = (e, raw, isHindi) => {
   isHindi = isHindi || e.forceHi || HINGLISH.test(String(raw || ""));
   const lang = isHindi ? "hi" : "en";
   const core = render(pickOf(e[lang]), isHindi);
   if (e.plain) return core;
   return pickOf(LEAD[lang]) + core + pickOf(TAIL[lang]);
+};
+exports.faqAnswer = (raw, isHindi) => {
+  const e = findEntry(String(raw || ""));
+  if (!e) return null;
+  return renderEntry(e, raw, isHindi);
+};
+
+// Renders a KNOWN bank entry by its exact question text, bypassing the regex lookup entirely — used
+// by utils/faqSemanticMatch.js once the AI (or its cache) has already decided WHICH entry a
+// differently-worded/misspelled message means. Returns null if qText no longer names a real entry
+// (e.g. the bank changed since a match was cached), so the caller can treat it as a cache miss.
+exports.answerByQuestion = (qText, raw, isHindi) => {
+  const e = byQ.get(norm(String(qText || "")));
+  if (!e) return null;
+  return renderEntry(e, raw, isHindi);
 };
 
 exports.FAQ_COUNT = BANK.length;

@@ -1,0 +1,25 @@
+
+> india-glow-hub@0.1.0 dev
+> next dev
+
+   ▲ Next.js 15.5.12
+   - Local:        http://localhost:3000
+   - Network:      http://10.210.131.233:3000
+   - Environments: .env.local, .env
+
+ ✓ Starting...
+ ✓ Ready in 6.7s
+ ○ Compiling /middleware ...
+ ✓ Compiled /middleware in 1141ms (114 modules)
+ ○ Compiling / ...
+ ✓ Compiled / in 11.7s (1975 modules)
+ GET / 200 in 18579ms
+ ○ Compiling /manifest.webmanifest ...
+ ✓ Compiled /manifest.webmanifest in 6.5s (1997 modules)
+ GET /manifest.webmanifest 200 in 7368ms
+ GET / 200 in 2409ms
+ GET / 200 in 955ms
+ GET / 200 in 254ms
+ GET /manifest.webmanifest 200 in 138ms
+ GET / 200 in 1835ms
+ GET / 200 in 1240ms

@@ -85,6 +85,14 @@ const TYPO_FIX = {
   budjet: "budget",
   qoutation: "quotation",
   quotaion: "quotation",
+  // real user-reported bug: "vedio" (video) broke the registration-video FAQ match entirely,
+  // since that regex requires the literal word "video" — fixCommonTypos runs before the FAQ bank,
+  // so fixing the typo here is enough; no FAQ-bank regex change needed.
+  vedio: "video",
+  vidio: "video",
+  veido: "video",
+  viedo: "video",
+  vedeo: "video",
 };
 
 exports.fixCommonTypos = (text) =>

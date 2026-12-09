@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import MappingPlans from "@/components/MappingPlans";
+import ErpQuoteSection from "@/components/ErpQuoteSection";
 
 import CursorGlow from "@/components/CursorGlow";
 import { SITE_URL, organizationRef } from "@/lib/schema";
@@ -50,7 +51,7 @@ export default function MappingPlansPage() {
 
             <main className="pt-16">
                 <MappingPlans />
-
+                <ErpQuoteSection />
             </main>
 
             <Footer />

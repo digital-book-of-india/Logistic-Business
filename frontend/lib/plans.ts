@@ -24,11 +24,11 @@ export type PlanFamilyInfo = {
 
 /** The 5 basic features of every plan. All of them are live today. */
 export const BASIC_FEATURES = [
-    "Verified business listing",
+    "Verified logistics & transport business listing",
     "Aadhaar/DigiLocker, PAN/GST and Face Verification",
     "Digital certificate and visiting card after approval",
     "GST invoice on your email",
-    "Found in search, voice, map and AI chat",
+    "Found in pincode-wise search, voice, map and AI chat",
 ];
 
 export const PLAN_FAMILIES: PlanFamilyInfo[] = [
@@ -40,11 +40,11 @@ export const PLAN_FAMILIES: PlanFamilyInfo[] = [
         monthly: 189,
         yearly: 1590,
         advanced: [
-            "Scheme and loan info alerts (MSME, MUDRA, CGTMSE, PMEGP) with official links",
+            "Vehicle & permit document expiry reminders (RC, Insurance, Permit, PUC, Fitness)",
             "Udyam registration reminder",
-            "GST and ITR due-date reminders",
-            "Profile score with tips",
-            "Review-request QR and printable standee",
+            "GST and e-way bill due-date reminders",
+            "Serviceable pincodes & delivery routes shown on listing",
+            "Review-request QR and printable standee for your vehicle or office",
         ],
     },
     {
@@ -57,10 +57,10 @@ export const PLAN_FAMILIES: PlanFamilyInfo[] = [
         alsoIncludes: "Everything in IMEs Plan",
         advanced: [
             "Monthly listing report (views, calls, directions)",
-            "Customer enquiry inbox with WhatsApp or email alerts",
-            "Digital catalog of services",
-            "Publish offers and deals",
-            "Certificate renewal reminder",
+            "Shipment & freight enquiry inbox with WhatsApp or email alerts",
+            "Digital freight rate card (per-kg / per-km pricing)",
+            "Publish empty truck & vehicle availability, plus offers",
+            "Fleet document renewal reminders (RC, insurance, permit)",
         ],
     },
     {
@@ -72,10 +72,10 @@ export const PLAN_FAMILIES: PlanFamilyInfo[] = [
         yearly: 8310,
         alsoIncludes: "Everything in Micro Enterprises",
         advanced: [
-            "Higher position in category search",
-            "Tender and B2B enquiry alerts",
-            "Join Community B2B trading tools",
-            "More photos and videos",
+            "Higher position in pincode & route search",
+            "Bulk freight, courier tie-up and B2B tender alerts",
+            "Join Community load-board: post loads, find trucks",
+            "More photos and videos of fleet, warehouse and hub",
             "Featured badge on the listing",
         ],
     },
@@ -88,11 +88,11 @@ export const PLAN_FAMILIES: PlanFamilyInfo[] = [
         yearly: 17990,
         alsoIncludes: "Everything in Small Enterprises",
         advanced: [
-            "Business health score",
-            "Monthly leads report you can export",
+            "Fleet health and compliance score",
+            "Monthly shipment & bookings report you can export",
             "Priority support",
-            "Invoice and GST bill tool",
-            "UPI payment link on the listing",
+            "Invoice, GST bill and e-way bill generation tool",
+            "UPI payment link on the listing for freight collection",
         ],
     },
     {

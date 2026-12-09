@@ -9,10 +9,13 @@ const LogisticsProfile = require("../models/LogisticsProfile");
 const { PLANS, GST_RATE, getPlan } = require("../config/plans");
 const planFeatures = require("../utils/planFeatures");
 const { getLearned, saveLearned } = require("../utils/learnedAnswers");
+const { getCachedTerm, learnTerm } = require("../utils/searchTermLearning");
+const { semanticFaqAnswer } = require("../utils/faqSemanticMatch");
 const { matchCanned, searchReply, outOfScopeReply } = require("../utils/cannedAnswers");
-const { isInScope } = require("../utils/scopeGuard");
+const { isInScope, isInScopeAI } = require("../utils/scopeGuard");
 const { takeAiBudget } = require("../utils/aiBudget");
 const { fixCommonTypos } = require("../utils/textNormalize");
+const { PHASES: REGISTRATION_PHASES, FINAL_STEP: REGISTRATION_FINAL_STEP } = require("../utils/registrationFacts");
 const { isOpenNow } = require("../utils/listingRank");
 
 const TITLE_MAX_LEN = 60;
@@ -25,6 +28,12 @@ const MAX_HISTORY = 6; // earlier messages are rarely needed and every one is pa
 // The model appends this when a Pincode Partner-specific question is not covered by the data it was given,
 // so the question lands in the team's "unanswered" list. It is stripped before the user sees it.
 const NO_DATA_MARKER = "[[NO_DATA]]";
+// The model appends this when it judges — from context, not a fixed keyword — that the user genuinely
+// wants to buy/request an ERP or business-management software solution (see the ERP_INTENT instruction
+// in buildSystemPrompt). Stripped before the user sees it; its presence instead attaches a "Request ERP
+// Quote" button (mapLink) pointing to the Mapping Plans page, the same way NO_DATA_MARKER drives logUnanswered.
+const ERP_LINK_MARKER = "[[ERP_LINK]]";
+const ERP_QUOTE_LINK = { href: "/mapping-plans", label: "Request ERP Quote" };
 
 const LANGUAGE_HINT = {
   en: "Reply in English only.",
@@ -45,20 +54,19 @@ const planLine = (type) => {
 
 const buildCurrentFacts = () => `CURRENT FACTS — these are authoritative and OVERRIDE the knowledge base wherever they differ:
 - Pincode Partner is LIVE. The public launch has already happened: approved business listings are publicly visible and searchable right now (home page search, the Search page and the Search-on-Map page). NEVER say the platform is "pre-launch", never say listings start or go public on any future date, and never mention "1st October" or "11th October" as a launch/listing date.
-- Setting up a business on Pincode Partner has 3 phases, then one more step after approval:
-  1) Basic business details: fill Identity + Contact (2 steps).
-  2) Payment: choose a plan, accept the Terms & Conditions and pay. A basic listing is created and an email with the GST invoice and a "complete your KYC" link is sent.
-  3) KYC: Operations, Verification (DigiLocker/Aadhaar), Additional Documents (PAN/GST), Face Verification, Gallery and Community. Logging in after paying opens the "Please complete your KYC" page directly.
-  After the KYC is submitted our team verifies the details and the approval is done within 3 to 4 days. Until the listing is approved the business cannot log in; the certificate and the digital visiting card are provided after approval.
-  Then: once approved, log in and complete your Logistics Partner Profile (services offered, coverage area, cargo types, fleet, door-to-door capability and indicative pricing) from the business dashboard — this is what lets the bot and search match the business accurately to a customer's specific need (route, service, price). Only after this profile is filled is the business's setup fully complete.
+- Setting up a business on Pincode Partner has 3 phases, then one more step after approval (this is the single authoritative list — see utils/registrationFacts.js, also used by the FAQ bank's registration answers, so these never drift apart):
+  ${REGISTRATION_PHASES.map((p, i) => `${i + 1}) ${p.en}`).join("\n  ")}
+  Logging in after paying opens the "Please complete your KYC" page directly. Until the listing is approved the business cannot log in; the certificate and the digital visiting card are provided after approval.
+  ${REGISTRATION_FINAL_STEP.en} This is filled from the business dashboard and is what lets the bot and search match the business accurately to a customer's specific need (route, service, price).
 - Plans (all prices exclude GST; current live prices including any active sale discount): ${Object.keys(PLANS).map(planLine).join("; ")}. There are only these plans: IMEs, Micro Enterprises, Small Enterprises, Medium Enterprises and Utility, each monthly or yearly. There is no quarterly plan and no sale running. Do not mention or invent any other plan, tier or price. The plan to choose depends on the business's annual turnover (Utility is a separate plan for utilities in the private or government sector, such as petrol pumps, banks, public sector organisations, and religious places and monuments, with no turnover limit).
 - Plan features (what each plan includes; the same as the Mapping Plans page): ${planFeatures.prompt()} Answer questions about plan features only from this; if a feature is not listed, say it is not part of any plan.
-- Customers can search any listing for free. If a user asks you to find or show businesses (for example "restaurants in Delhi", "hotels near Connaught Place", or a business name), the app shows matching listings as cards under your reply when it finds any.`;
+- Customers can search any listing for free. If a user asks you to find or show businesses (for example "restaurants in Delhi", "hotels near Connaught Place", or a business name), the app shows matching listings as cards under your reply when it finds any.
+- Pincode Partner also offers a full ERP solution for logistics businesses (fleet, freight, dispatch, billing and compliance). Anyone wanting to buy/request it submits their requirements on the Mapping Plans page using the "Request ERP Quote" form; the team then sends a tailored quote. This is not one of the 5 listing plans above and has no fixed price — never invent an ERP price.`;
 
 // "how many businesses/listings are there in total" — answered with a live count straight from the
 // database (no AI call), never a guessed or stale number. Cached briefly so repeated asks in a short
 // window don't all hit Mongo.
-const LISTING_COUNT_Q = /\b(how many|total)\b.{0,15}\b(business|businesses|listing|listings|partner|partners)\b|\b(business|businesses|listing|listings|partner|partners)\b.{0,15}\b(how many|total|count)\b|\b(kitne|kitni)\b.{0,15}\b(business|businesses|listing|listings|partner|partners)\b|\b(business|businesses|listing|listings|partner|partners)\b.{0,15}\b(kitne|kitni)\b/i;
+const LISTING_COUNT_Q = /\b(how many|total)\b.{0,15}\b(business|businesses|listing|listings|partner|partners)\b|\b(business|businesses|listing|listings|partner|partners)\b.{0,15}\b(how many|total|count)\b|\b(kitne|kitni|kitna)\b.{0,15}\b(business|businesses|listing|listings|partner|partners)\b|\b(business|businesses|listing|listings|partner|partners)\b.{0,15}\b(kitne|kitni|kitna)\b/i;
 let listingCountCache = { n: null, ts: 0 };
 const LISTING_COUNT_TTL_MS = 5 * 60 * 1000;
 const liveBusinessCount = async () => {
@@ -68,7 +76,24 @@ const liveBusinessCount = async () => {
   listingCountCache = { n, ts: now };
   return n;
 };
-const HI_DETECT = /[ऀ-ॿ]|\b(kitne|kitni|hai|hain|kya)\b/i;
+const HI_DETECT = /[ऀ-ॿ]|\b(kitne|kitni|kitna|hai|hain|kya)\b/i;
+
+// ── ERP Quote intent: a visitor interested in buying/requesting an ERP or business-management
+// software solution (NOT the literal word "ERP" alone — deliberately matches the wider family of
+// ways people ask for this, in English, Hindi or Hinglish, per the real examples that were tested:
+// "I want to buy ERP", "how can I get ERP for my business", "price of your ERP software", "I need
+// an ERP solution", "can you provide ERP for my company", "interested in purchasing ERP", "request
+// an ERP quotation", "I want software to manage my entire business", "business management software").
+// Messages this regex does NOT catch (indirect/creative phrasing with no ERP/software/management
+// word at all) still reach the AI, which is separately instructed (see buildSystemPrompt) to
+// recognise the same intent from context and emit ERP_LINK_MARKER itself — this regex is only the
+// free, instant fast-path for the common phrasings, not the only detector.
+const ERP_INTENT_RE =
+  /\berp\b|enterprise\s*resource\s*planning|business\s*management\s*software|management\s*software|(software|system|solution|tool)\b.{0,25}(to\s+)?(manage|run|handle|automate|chalane|chalan|sambhal)\w*.{0,20}\b(business|company|logistics|operations|fleet|vyapar|kaam)\b|\b(manage|chalane|sambhal)\w*.{0,20}\b(business|company|vyapar)\b.{0,20}(software|system|solution)|business\s*software\s*(chahiye|milta)/i;
+const erpQuoteReply = (hi) =>
+  hi
+    ? "Haan, hum logistics businesses ke liye poora ERP solution dete hain — fleet, freight, dispatch, billing aur compliance sab ek hi system mein. Apni requirements Mapping Plans page par \"Request ERP Quote\" form se bhariye, hamari team aapko tailored quote bhej degi."
+    : "Yes — we offer a complete ERP solution for logistics businesses, covering fleet, freight, dispatch, billing and compliance in one system. Please share your requirements on the Mapping Plans page using the \"Request ERP Quote\" form, and our team will send you a tailored quote.";
 
 // ── Live listing search (public, approved listings only) ─────────────────────────────────────────────
 const STOP_WORDS = new Set([
@@ -274,9 +299,15 @@ const SEARCH_SYNONYMS = {
   transporter: ["transport"],
   trucker: ["truck"],
 };
-const tokenPatterns = (t) => {
+// `extraSynonyms` (optional) is the per-request learned-term widening (see utils/searchTermLearning.js):
+// same shape and same spirit as SEARCH_SYNONYMS above — it only widens which of a business's
+// EXISTING services a token is allowed to match, never invents one. Kept separate from the static
+// SEARCH_SYNONYMS dict (merged here, not replacing it) since it is built fresh per request from the
+// AI/cache, not hardcoded.
+const tokenPatterns = (t, extraSynonyms = {}) => {
   const patterns = [tokenPattern(t)];
-  if (SEARCH_SYNONYMS[t]) patterns.push(`\\b(${SEARCH_SYNONYMS[t].map(escapeRegex).join("|")})\\w*\\b`);
+  const syn = [...(SEARCH_SYNONYMS[t] || []), ...(extraSynonyms[t] || [])];
+  if (syn.length) patterns.push(`\\b(${syn.map(escapeRegex).join("|")})\\w*\\b`);
   return patterns;
 };
 
@@ -440,7 +471,7 @@ const closestCategoryWord = (token, dictionary) => {
 // still sees it in their own dashboard, just not surfaced here.
 const HAS_COVER_IMAGE = { coverImage: { $nin: [null, ""] } };
 
-const findListings = async (tokens, limit = 5, budget = null, facilityHits = [], openNowOnly = false) => {
+const findListings = async (tokens, limit = 5, budget = null, facilityHits = [], openNowOnly = false, extraSynonyms = {}) => {
   if (!tokens.length && !facilityHits.length && !openNowOnly) return { listings: [], locationRelaxed: false };
   const base = { approvalStatus: "approved", isActive: true, ...HAS_COVER_IMAGE };
   const forTokens = (list, fields = SEARCH_FIELDS) => ({
@@ -533,7 +564,7 @@ const findListings = async (tokens, limit = 5, budget = null, facilityHits = [],
       "routes internationalCoverage warehouseLocations pricingEntries.serviceName " +
       "pricingEntries.rateType pricingEntries.amount pricingEntries.minPrice";
     const profileOrClauses = candidateTokens.flatMap((t) =>
-      tokenPatterns(t).flatMap((pat) => PROFILE_TEXT_FIELDS.map((f) => ({ [f]: { $regex: pat, $options: "i" } })))
+      tokenPatterns(t, extraSynonyms).flatMap((pat) => PROFILE_TEXT_FIELDS.map((f) => ({ [f]: { $regex: pat, $options: "i" } })))
     );
     if (doorTokenPresent) profileOrClauses.push({ doorToDoorService: true });
     // Boolean/enum capabilities with no safe text label to token-match against (e.g. codAvailable) —
@@ -559,7 +590,7 @@ const findListings = async (tokens, limit = 5, budget = null, facilityHits = [],
     if (!exactMatch && candidateTokens.length) {
       const relaxedQuery = {
         ...base,
-        $or: candidateTokens.flatMap((t) => tokenPatterns(t).flatMap((pat) => FALLBACK_FIELDS.map((f) => ({ [f]: { $regex: pat, $options: "i" } })))),
+        $or: candidateTokens.flatMap((t) => tokenPatterns(t, extraSynonyms).flatMap((pat) => FALLBACK_FIELDS.map((f) => ({ [f]: { $regex: pat, $options: "i" } })))),
       };
       poolA = await Business.find(relaxedQuery).select(`${select} subcategory natureOfBusiness`).limit(30).lean();
     }
@@ -645,7 +676,7 @@ const findListings = async (tokens, limit = 5, budget = null, facilityHits = [],
       const scored = pool.map((b) => {
         const profile = profileByBiz.get(String(b._id));
         const score = candidateTokens.reduce((sum, t) => {
-          const patterns = tokenPatterns(t).map((pat) => new RegExp(pat, "i"));
+          const patterns = tokenPatterns(t, extraSynonyms).map((pat) => new RegExp(pat, "i"));
           let best = /^door/i.test(t) && profile && profile.doorToDoorService ? DOOR_TO_DOOR_WEIGHT : 0;
           for (const [field, weight] of Object.entries(FIELD_WEIGHTS)) {
             if (weight > best) {
@@ -757,7 +788,7 @@ const findNearbyListings = async (tokens, coords, limit = 5, openNowOnly = false
 // bare-category searches still work). A message with no search intent that scopeGuard would otherwise
 // reject (small talk, politics, nonsense, anything DENY-listed) never touches the database at all — this
 // is what stops an unrelated question from ever silently returning business listings instead of a refusal.
-const searchListingsForMessage = async (message, coords, history) => {
+const searchListingsForMessage = async (message, coords, history, req) => {
   try {
     const text = fixCommonTypos(String(message || "").trim());
     if (!text || text.length > 160) return { ran: false, listings: [] };
@@ -777,7 +808,7 @@ const searchListingsForMessage = async (message, coords, history) => {
     // explicitly, otherwise it silently answers as if nothing went wrong.
     const gpsUnavailable = nearMeIntent && !hasCoords;
 
-    if (!intent && !nearMeIntent && !isInScope(text, history)) return { ran: false, listings: [], gpsUnavailable: false };
+    if (!intent && !nearMeIntent && !(await isInScopeAI(text, history, req))) return { ran: false, listings: [], gpsUnavailable: false };
 
     const tokens = searchTokens(text);
     const openNowOnly = OPEN_NOW_INTENT.test(text);
@@ -789,7 +820,48 @@ const searchListingsForMessage = async (message, coords, history) => {
 
     const facilityHits = FACILITY_BOOL_TERMS.filter((f) => f.re.test(text));
     if (!tokens.length && !facilityHits.length && !openNowOnly) return { ran: false, listings: [], gpsUnavailable };
-    const { listings, locationRelaxed, serviceExpanded } = await findListings(tokens, 5, budget, facilityHits, openNowOnly);
+    let { listings, locationRelaxed, serviceExpanded } = await findListings(tokens, 5, budget, facilityHits, openNowOnly);
+
+    // The free paths above (SEARCH_SYNONYMS, TYPO_FIX, the DB-driven category-typo correction) found
+    // NO useful match for this query at all — before giving up, consult the learned search-term
+    // cache (instant, free Mongo read) for each real candidate token, and on a cache MISS make one
+    // small, aiBudget-gated FAST_MODEL call per distinct word to judge whether it is a genuine
+    // typo/synonym of a domain word (see utils/searchTermLearning.js — this needs semantic
+    // judgement, an edit-distance pass cannot tell a typo from an unrelated real word). Every word
+    // learned this way is cached forever, so only the very first person to type it ever pays for
+    // this; every later user (same word) is served from cache with zero AI cost. This never runs
+    // for a message scopeGuard would have rejected — isInScope already gated this message above.
+    if (!listings.length && tokens.length && req) {
+      const learnable = tokens.filter((t) => t.length >= PREFIX_MATCH_MIN_LEN);
+      if (learnable.length) {
+        const correctedTokens = [...tokens];
+        const extraSynonyms = {};
+        for (const t of learnable) {
+          let learned = await getCachedTerm(t);
+          if (!learned) learned = await learnTerm(t, req);
+          if (learned && learned.relevant) {
+            const corrected = learned.correctedWord || t;
+            if (corrected !== t) {
+              const idx = tokens.indexOf(t);
+              if (idx !== -1) correctedTokens[idx] = corrected;
+            }
+            if (Array.isArray(learned.synonyms) && learned.synonyms.length) {
+              extraSynonyms[corrected] = learned.synonyms;
+            }
+          }
+        }
+        const tokensChanged = correctedTokens.some((t, i) => t !== tokens[i]);
+        if (tokensChanged || Object.keys(extraSynonyms).length) {
+          const retry = await findListings(correctedTokens, 5, budget, facilityHits, openNowOnly, extraSynonyms);
+          if (retry.listings.length) {
+            listings = retry.listings;
+            locationRelaxed = retry.locationRelaxed;
+            serviceExpanded = retry.serviceExpanded;
+          }
+        }
+      }
+    }
+
     // a bare phrase with no search wording only counts when it actually matches something
     if (!intent && !listings.length) return { ran: false, listings: [], gpsUnavailable };
     return { ran: true, listings, locationRelaxed, serviceExpanded, gpsUnavailable };
@@ -841,6 +913,7 @@ ${knowledgeBase || "(Knowledge base could not be loaded — answer using general
 --- KNOWLEDGE BASE END ---${fedKnowledgeBlock(fed)}
 - ROUTES & DIRECTIONS: Pincode Partner has its own live map that draws routes from the user's GPS location. For any "route / directions / take me / how to reach <place>" request, NEVER tell the user to open Google Maps or any other app. Tell them to type it like "I want to go to <place>" (the Pincode Partner map then opens with the route) and make sure Location is ON. Never invent distances or travel times.
 - DATA GAPS: if the user asks something specific about Pincode Partner (the platform, its policies, prices, features, processes) that is NOT covered by the knowledge base, CURRENT FACTS or the team-fed answers, do NOT guess. Say honestly that you don't have that information yet and that the Pincode Partner team can help, then add the exact token ${NO_DATA_MARKER} at the very end of your reply. Never add that token for general-knowledge questions, greetings or business searches.
+- ERP INTENT: judge this from context and meaning, not a fixed keyword — the user may never say the word "ERP" at all (e.g. "I want software to manage my entire business", "I need something to handle my whole operation digitally", or the same idea in Hindi/Hinglish or any other phrasing). Whenever the user is genuinely expressing interest in buying, requesting, pricing or getting an ERP / business-management software solution, politely tell them (in their language) that Pincode Partner offers this, and that they can share their requirements on the Mapping Plans page using the "Request ERP Quote" form, where the team will send them a tailored quote — then add the exact token ${ERP_LINK_MARKER} at the very end of your reply, after everything else (including after ${NO_DATA_MARKER} if that is also present). Never add this token for anything else — not for the 5 listing plans, not for general software/tech questions unrelated to running their own business, and not merely because the word "software" or "system" appeared.
 (Where the knowledge base above mentions a pre-launch phase, a launch date such as 1st October 2026, or the old Mini Plan price/one-time fee, follow CURRENT FACTS instead.)`;
 
 // Cheap-first routing: the fast model handles normal questions; these need the strong one up front —
@@ -943,6 +1016,28 @@ const sendMessage = async (req, res) => {
       });
     }
 
+    // ERP purchase/interest intent (buy/request/price an ERP or business-management software solution):
+    // answered instantly, no AI call, with a "Request ERP Quote" button to the Mapping Plans page.
+    // Checked before the canned/learned-answer lookup so it always wins over any stale learned answer.
+    // This only catches the common, explicit phrasings (see ERP_INTENT_RE above) — creative/indirect
+    // phrasing that does not match falls through to the AI, which is separately instructed to recognise
+    // the same intent from context (see the ERP INTENT rule in buildSystemPrompt) and emit ERP_LINK_MARKER.
+    if (ERP_INTENT_RE.test(message)) {
+      const erpReply = erpQuoteReply(HI_DETECT.test(message));
+      ChatLog.create({ message, reply: erpReply, language: lang || "auto" }).catch(() => {});
+      if (userId && activeConversationId) {
+        Message.insertMany([
+          { user: userId, conversation: activeConversationId, role: "user", content: message },
+          { user: userId, conversation: activeConversationId, role: "assistant", content: erpReply },
+        ]).catch(() => {});
+      }
+      return res.status(200).json({
+        success: true,
+        reply: { role: "assistant", content: erpReply, timestamp: Date.now(), mapLink: ERP_QUOTE_LINK },
+        conversationId: activeConversationId,
+      });
+    }
+
     // Common, self-contained questions about the Pincode Partner apps get a ready answer (no AI call, no tokens).
     // Not in the question bank? Then maybe the AI already answered this exact question before: reuse that
     // saved answer (also no AI call). The bank always wins; saved answers only fill the gaps.
@@ -963,10 +1058,10 @@ const sendMessage = async (req, res) => {
     }
 
     // The listing search only reads the database (no AI), and the checks below need its result.
-    const search = await searchListingsForMessage(message, coords, history);
+    const search = await searchListingsForMessage(message, coords, history, req);
 
     // Not about Pincode Partner at all (and not in the question bank, not a business search): do not pay the AI to answer it.
-    if (!search.ran && !search.gpsUnavailable && !isInScope(message, history)) {
+    if (!search.ran && !search.gpsUnavailable && !(await isInScopeAI(message, history, req))) {
       const refusal = outOfScopeReply(message);
       ChatLog.create({ message, reply: refusal, language: lang || "auto" }).catch(() => {});
       if (userId && activeConversationId) {
@@ -980,6 +1075,32 @@ const sendMessage = async (req, res) => {
         reply: { role: "assistant", content: refusal, timestamp: Date.now() },
         conversationId: activeConversationId,
       });
+    }
+
+    // Not a listing/location search, and not already answered by the literal FAQ-bank regex or a
+    // previously-learned full AI answer above: it may still be one of our ready FAQ questions,
+    // just worded differently, misspelled, or in a synonym the regex bank never anticipated (e.g.
+    // "is there any vedio for guide to how to register" meaning the same thing as "is there a
+    // video showing how to register?"). Cache-first, one small AI call on a genuine first-time
+    // miss (see utils/faqSemanticMatch.js) — cheaper and more reliable than hand-adding every
+    // possible phrasing/typo to the regex bank by hand. Only tried once the message is already
+    // confirmed in-scope above, same discipline as every other AI path in this bot.
+    if (!search.ran && !search.gpsUnavailable) {
+      const semanticFaq = await semanticFaqAnswer(message, req);
+      if (semanticFaq) {
+        ChatLog.create({ message, reply: semanticFaq, language: lang || "auto" }).catch(() => {});
+        if (userId && activeConversationId) {
+          Message.insertMany([
+            { user: userId, conversation: activeConversationId, role: "user", content: message },
+            { user: userId, conversation: activeConversationId, role: "assistant", content: semanticFaq },
+          ]).catch(() => {});
+        }
+        return res.status(200).json({
+          success: true,
+          reply: { role: "assistant", content: semanticFaq, timestamp: Date.now() },
+          conversationId: activeConversationId,
+        });
+      }
     }
 
     const knowledgeBase = await knowledgeFor(message, history);
@@ -1027,7 +1148,10 @@ const sendMessage = async (req, res) => {
 
     const rawContent = await answerWithRouting(messages, message, trimmedHistory);
     const hadGap = !!rawContent && rawContent.includes(NO_DATA_MARKER);
-    const content = rawContent ? rawContent.split(NO_DATA_MARKER).join("").trim() : rawContent;
+    const hadErpIntent = !!rawContent && rawContent.includes(ERP_LINK_MARKER);
+    const content = rawContent
+      ? rawContent.split(NO_DATA_MARKER).join("").split(ERP_LINK_MARKER).join("").trim()
+      : rawContent;
     if (hadGap) logUnanswered(message);
     // remember this answer so the same question next time costs nothing
     if (content) saveLearned({ message, lang, history, answer: content, search, hadGap });
@@ -1044,6 +1168,7 @@ const sendMessage = async (req, res) => {
       content,
       timestamp: Date.now(),
       ...(search.listings.length ? { listings: search.listings } : {}),
+      ...(hadErpIntent ? { mapLink: ERP_QUOTE_LINK } : {}),
     };
 
     // Fire-and-forget anonymous log
