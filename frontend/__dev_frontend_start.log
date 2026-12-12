@@ -8,18 +8,21 @@
    - Environments: .env.local, .env
 
  ✓ Starting...
- ✓ Ready in 6.7s
+ ✓ Ready in 43.1s
  ○ Compiling /middleware ...
- ✓ Compiled /middleware in 1141ms (114 modules)
+ ✓ Compiled /middleware in 1987ms (114 modules)
  ○ Compiling / ...
- ✓ Compiled / in 11.7s (1975 modules)
- GET / 200 in 18579ms
+ ✓ Compiled / in 26.3s (1975 modules)
+ GET / 200 in 32916ms
+ GET / 200 in 8305ms
  ○ Compiling /manifest.webmanifest ...
- ✓ Compiled /manifest.webmanifest in 6.5s (1997 modules)
- GET /manifest.webmanifest 200 in 7368ms
- GET / 200 in 2409ms
- GET / 200 in 955ms
- GET / 200 in 254ms
- GET /manifest.webmanifest 200 in 138ms
- GET / 200 in 1835ms
- GET / 200 in 1240ms
+ ✓ Compiled /manifest.webmanifest in 21.5s (1997 modules)
+ GET /manifest.webmanifest 200 in 22681ms
+
+[1m[33mwarn[39m[22m - The class `duration-[1.5s]` is ambiguous and matches multiple utilities.
+[1m[33mwarn[39m[22m - If this is content and not a class, replace it with `duration-&lsqb;1.5s&rsqb;` to silence this warning.
+ ✓ Compiled in 11s (1990 modules)
+ GET / 200 in 1443ms
+ ○ Compiling /manifest.webmanifest ...
+ ✓ Compiled /manifest.webmanifest in 1546ms (1084 modules)
+ GET /manifest.webmanifest 200 in 2108ms

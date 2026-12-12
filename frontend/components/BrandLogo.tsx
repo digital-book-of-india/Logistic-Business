@@ -6,7 +6,7 @@ import Image from "next/image";
 export function BrandLogo() {
     return (
         <Image
-            src="/assets/pincode-partner-logo.webp"
+            src="/assets/pincode-partner-logo-new.webp"
             alt="Pincode Partner"
             width={800}
             height={170}
